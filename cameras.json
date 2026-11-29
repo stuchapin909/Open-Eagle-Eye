@@ -438557,24 +438557,6 @@
     }
   },
   {
-    "id": "us-minnesota-mndot-C30060",
-    "name": "U.S.169 SB @ T.H.41 (Co Rd 78 - MP 106.5)",
-    "url": "https://public.carsprogram.org/cameras/MN/C30060",
-    "city": "2 miles south of Chaska",
-    "country": "US",
-    "location": "MN 41, Minnesota",
-    "category": "highway",
-    "timezone": "America/Chicago",
-    "coordinates": {
-      "lat": 44.766012,
-      "lng": -93.578856
-    },
-    "verified": true,
-    "auth": {
-      "required": false
-    }
-  },
-  {
     "id": "us-minnesota-mndot-C4945",
     "name": "T.H.149 NB @ Opperman Dr",
     "url": "https://public.carsprogram.org/cameras/MN/C4945",
