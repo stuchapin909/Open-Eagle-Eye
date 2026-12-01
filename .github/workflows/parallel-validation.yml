@@ -70,7 +70,7 @@ jobs:
           node-version: '20'
 
       - name: Download all shard results
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           path: .shard-results
           pattern: shard-*
