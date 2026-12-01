@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Registry
+- **30,724 → 40,283 cameras.** All 11,893 removed or re-imported candidates were re-tested from GitHub's runners with the nightly rules; 9,559 passed and were restored, 2,334 stay in `removed-cameras.json` for weekly re-checks. Largest gains: Spain DGT 1,932 · 511NY 1,820 · Oregon TripCheck 1,186 · NYC DOT 974 · North Carolina 876 (DriveNC) · Minnesota 870 · Finland 432 · Wisconsin 339 · Georgia 244 · Alberta 201
+- `docs/coverage-map.svg` redrawn from real camera coordinates (was 11 hard-coded country dots)
+
 ### Fixed
 - Nightly validator no longer wipes whole providers during outages: a **safety brake** holds cameras when more than max(25, 10%) of one provider's cameras, or more than 3% of the registry, become due for removal on the same night; held cameras are removed only after 7 consecutive failed nights. (Between April and November 2026 single nights removed all of Oregon, all of New York state, Minnesota's 403 burst, and more — about 3,850 of those cameras still worked.)
 - Liveness check rejects the 511-platform "no image" placeholder PNG, which was being counted as a live camera (~1,100 registry entries estimated by sampling)

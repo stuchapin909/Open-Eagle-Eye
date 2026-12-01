@@ -63,33 +63,20 @@ for (const feature of geo.features) {
 const landPathStr = landPaths.join(" ");
 console.log("Land paths:", landPaths.length, "combined:", landPathStr.length, "chars");
 
-// Country data for camera dots
-const countryData = {
-  US: { lat: 39.8, lng: -98.5, labelDx: 45, labelDy: 5 },
-  CA: { lat: 56.0, lng: -106.0, labelDx: 0, labelDy: 24 },
-  FI: { lat: 64.0, lng: 26.0, labelDx: 0, labelDy: 22 },
-  GB: { lat: 54.0, lng: -2.0, labelDx: 0, labelDy: -20 },
-  IE: { lat: 53.3, lng: -10.0, labelDx: -30, labelDy: -14 },
-  HK: { lat: 22.3, lng: 114.2, labelDx: 0, labelDy: -20 },
-  SG: { lat: 1.3, lng: 103.8, labelDx: 0, labelDy: 20 },
-  JP: { lat: 36.0, lng: 138.0, labelDx: 0, labelDy: 22 },
-  AU: { lat: -25.0, lng: 134.0, labelDx: 0, labelDy: 0 },
-  NZ: { lat: -41.0, lng: 174.0, labelDx: 0, labelDy: 22 },
-  BR: { lat: -15.0, lng: -47.0, labelDx: 0, labelDy: 0 },
-};
-
-const colors = {
-  US: "#3B82F6", CA: "#EF4444", FI: "#8B5CF6", GB: "#10B981",
-  IE: "#14B8A6", HK: "#F59E0B", SG: "#A855F7", JP: "#EC4899",
-  AU: "#F97316", NZ: "#06B6D4", BR: "#22C55E",
-};
-
+// Per-country totals (labels) and 1°×1° cells (dots) from real camera coordinates
 const counts = {};
-cameras.forEach(c => { counts[c.country] = (counts[c.country] || 0) + 1; });
-
-function radius(count) {
-  return Math.max(3, Math.log10(count + 1) * 7);
+const cells = new Map();
+const byCountry = {};
+for (const c of cameras) {
+  if (c.country) counts[c.country] = (counts[c.country] || 0) + 1;
+  const lat = c.coordinates?.lat;
+  const lng = c.coordinates?.lng;
+  if (typeof lat !== "number" || typeof lng !== "number" || (lat === 0 && lng === 0)) continue;
+  const key = `${Math.floor(lat)},${Math.floor(lng)}`;
+  cells.set(key, (cells.get(key) || 0) + 1);
+  if (c.country) (byCountry[c.country] ??= []).push([lat, lng]);
 }
+const median = (xs) => xs.slice().sort((p, q) => p - q)[Math.floor(xs.length / 2)];
 
 // Build SVG
 let svg = '';
@@ -107,28 +94,25 @@ svg += `      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/>
 svg += `    </filter>\n`;
 svg += `  </defs>\n`;
 
-// Camera dots (sorted by count, largest first)
-const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+// Camera dots: one per 1°×1° cell, size and brightness by camera count
+for (const [key, n] of cells) {
+  const [lat, lng] = key.split(",").map(Number);
+  const [x, y] = project(lat + 0.5, lng + 0.5);
+  const r = Math.min(6, 1.2 + Math.log10(n + 1) * 1.8);
+  const op = Math.min(0.95, 0.35 + Math.log10(n + 1) * 0.25);
+  svg += `  <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="#38BDF8" opacity="${op.toFixed(2)}"/>
+`;
+}
 
-sorted.forEach(([country, count]) => {
-  const d = countryData[country];
-  if (!d) return;
-  const [x, y] = project(d.lat, d.lng);
-  const r = radius(count);
-  const color = colors[country] || "#64748B";
-
-  // Glow
-  svg += `  <circle cx="${x}" cy="${y}" r="${r + 3}" fill="${color}" opacity="0.15"/>\n`;
-  // Dot
-  svg += `  <circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="0.85" filter="url(#glow)"/>\n`;
-  
-  // Label
-  const lx = x + (d.labelDx || 0);
-  const ly = y - r - 5 + (d.labelDy || 0);
-  const label = `${country} ${count.toLocaleString()}`;
-  const anchor = (d.labelDx > 20) ? "start" : ((d.labelDx < -20) ? "end" : "middle");
-  svg += `  <text x="${lx}" y="${ly}" text-anchor="${anchor}" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500">${label}</text>\n`;
-});
+// Labels for the ten largest countries, at the median camera location
+const top = Object.entries(counts).sort((p, q) => q[1] - p[1]).slice(0, 10);
+for (const [country, count] of top) {
+  const pts = byCountry[country];
+  if (!pts || !pts.length) continue;
+  const [x, y] = project(median(pts.map((p) => p[0])), median(pts.map((p) => p[1])));
+  svg += `  <text x="${x.toFixed(1)}" y="${(y - 10).toFixed(1)}" text-anchor="middle" fill="#F1F5F9" stroke="#0F172A" stroke-width="3" paint-order="stroke" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">${country} ${count.toLocaleString()}</text>
+`;
+}
 
 // Title
 svg += `  <text x="${WIDTH / 2}" y="24" text-anchor="middle" fill="#F1F5F9" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">Open Eagle Eye -- Global Camera Coverage</text>\n`;
