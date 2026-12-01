@@ -50,6 +50,7 @@
     "index.js",
     "server.js",
     "src/",
+    "!src/**/*.test.js",
     "sources/catalog.json",
     "README.md",
     "LICENSE",
