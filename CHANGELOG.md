@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 - 273 remote cameras (mostly Alaska, Ontario, Alberta) had no timezone because no town lies within 25 km. `fill-location-metadata.mjs` now takes their timezone from the nearest camera of the same provider within 150 km (same state/province), falling back to the nearest town in the same country; town lookups no longer cross borders. Blank timezones: 455 → 182 (the rest have no coordinates).
+- Upload-time check (`validate-registry.js`) no longer deletes cameras for a blank city (now a warning — remote cameras have none) or for a one-off image failure when only metadata changed (left to the nightly validator and its safety brake). Found when this PR's 273 timezone fixes would otherwise have removed 271 cameras on merge.
 
 ## [Unreleased — provider connectors]
 

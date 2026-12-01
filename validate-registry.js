@@ -57,6 +57,14 @@ function saveLog(data) {
   fs.writeFileSync(LOG_PATH, JSON.stringify(compactState(data), null, 2));
 }
 
+/** Soft problems: reported on PRs, never a reason to reject or remove a camera. */
+export function schemaWarnings(entry) {
+  const warnings = [];
+  // Remote cameras (no town within 25 km) legitimately have no city.
+  if (!entry.city || typeof entry.city !== "string") warnings.push(`Missing 'city'`);
+  return warnings;
+}
+
 export function validateSchema(entry) {
   const errors = [];
   if (!entry.name || typeof entry.name !== "string") errors.push(`Missing 'name'`);
@@ -69,7 +77,6 @@ export function validateSchema(entry) {
     }
   }
   if (!entry.location || typeof entry.location !== "string") errors.push(`Missing 'location'`);
-  if (!entry.city || typeof entry.city !== "string") errors.push(`Missing 'city'`);
   if (!entry.timezone || typeof entry.timezone !== "string") errors.push(`Missing 'timezone'`);
   if (entry.category && !VALID_CATEGORIES.includes(entry.category)) errors.push(`Invalid category: ${entry.category}`);
   if (entry.coordinates) {
@@ -95,7 +102,10 @@ async function postPRComment(body) {
   }
 }
 
-/** Cameras that are new or whose url/timezone/city changed versus master. */
+/**
+ * Cameras that are new or whose url/timezone/city changed versus master.
+ * Each returned camera is paired with whether its image URL is new (new camera or URL changed).
+ */
 async function findChangedCameras(allCameras) {
   try {
     console.log(`Fetching upstream baseline to identify changed cameras...`);
@@ -106,16 +116,17 @@ async function findChangedCameras(allCameras) {
     });
     const upstreamMap = new Map();
     if (Array.isArray(resp.data)) for (const c of resp.data) upstreamMap.set(c.id, c);
-    const changed = allCameras.filter((c) => {
+    const changed = [];
+    for (const c of allCameras) {
       const up = upstreamMap.get(c.id);
-      if (!up) return true;
-      return up.url !== c.url || up.timezone !== c.timezone || up.city !== c.city;
-    });
+      if (!up) changed.push({ entry: c, newUrl: true });
+      else if (up.url !== c.url || up.timezone !== c.timezone || up.city !== c.city) changed.push({ entry: c, newUrl: up.url !== c.url });
+    }
     console.log(`Found ${changed.length} changed or new camera(s) to validate.`);
     return changed;
   } catch (e) {
     console.log(`Failed to fetch upstream baseline: ${e.message}`);
-    return allCameras; // fallback; the MAX_PUSH_VALIDATIONS cap below still applies
+    return allCameras.map((entry) => ({ entry, newUrl: false })); // fallback: report only, never remove
   }
 }
 
@@ -149,7 +160,7 @@ async function main() {
   const now = () => new Date().toISOString();
 
   for (let i = 0; i < toValidate.length; i++) {
-    const entry = toValidate[i];
+    const { entry, newUrl } = toValidate[i];
     const id = entry.id || `entry-${i}`;
     console.log(`CHECK ${id}...`);
 
@@ -163,12 +174,19 @@ async function main() {
     }
 
     const r = await checkCamera(entry);
+    if (r.status === "fail" && !newUrl) {
+      // Same image URL as on master (metadata-only change): a one-off fetch failure is the
+      // nightly validator's call (2+ failed nights, safety brake), not a reason to delete here.
+      results.push({ id, name: entry.name, status: "pass", details: `metadata change accepted; image check failed this time (${r.reason}) — left to the nightly validator` });
+      continue;
+    }
     if (r.status === "fail") {
       results.push({ id, name: entry.name, status: "reject", details: r.reason });
       log[id] = { status: "offline", last_checked: r.checked_at, consecutive_failures: REJECTED_FAILURE_COUNT, last_failure_reason: r.reason };
       rejected.add(entry);
     } else {
-      results.push({ id, name: entry.name, status: "pass", details: `OK (${r.size} bytes)` });
+      const warn = schemaWarnings(entry);
+      results.push({ id, name: entry.name, status: "pass", details: `OK (${r.size} bytes)${warn.length ? `; warning: ${warn.join("; ")}` : ""}` });
       log[id] = { status: "active", last_checked: r.checked_at, consecutive_failures: 0 };
     }
   }

@@ -48,3 +48,16 @@ describe("one set of liveness rules (#51, #55)", () => {
     assert.equal(detectImageType(jpeg), "image/jpeg");
   });
 });
+
+import { validateSchema, schemaWarnings } from "../validate-registry.js";
+describe("upload-time schema", () => {
+  const base = { name: "n", url: "https://x.org/a.jpg", location: "l", timezone: "America/Anchorage", coordinates: { lat: 61, lng: -150 } };
+  it("a missing city is a warning, never a rejection (remote cameras have none)", () => {
+    assert.deepEqual(validateSchema({ ...base, city: "" }), []);
+    assert.deepEqual(schemaWarnings({ ...base, city: "" }), ["Missing 'city'"]);
+  });
+  it("a missing timezone or URL is still a rejection", () => {
+    assert.ok(validateSchema({ ...base, timezone: "" }).length > 0);
+    assert.ok(validateSchema({ ...base, url: "" }).length > 0);
+  });
+});
