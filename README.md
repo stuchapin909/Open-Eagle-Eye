@@ -193,3 +193,5 @@ See [SECURITY.md](SECURITY.md) for answers to common questions about surveillanc
 ## License
 
 MIT
+
+Some camera city, country, and timezone fields are derived from [GeoNames](https://www.geonames.org/) data, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see `scripts/fill-location-metadata.mjs`).
