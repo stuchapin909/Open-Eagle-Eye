@@ -1,12 +1,20 @@
+#!/usr/bin/env node
+// Draws docs/coverage-map.svg (shown in the README) from cameras.json.
+// Usage: npm run coverage-map
 import fs from "fs";
-import { execSync } from "child_process";
+import path from "path";
+import { fileURLToPath } from "url";
 
-// Download GeoJSON
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const OUT = path.join(root, "docs", "coverage-map.svg");
+
+// Country outlines (public GeoJSON)
 const url = "https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json";
-execSync(`curl -s -L --max-time 15 "${url}" -o /tmp/world.geo.json`, { stdio: "pipe" });
-const geo = JSON.parse(fs.readFileSync("/tmp/world.geo.json", "utf8"));
+const geoResp = await fetch(url, { signal: AbortSignal.timeout(15000) });
+if (!geoResp.ok) throw new Error(`world GeoJSON: HTTP ${geoResp.status}`);
+const geo = await geoResp.json();
 
-const cameras = JSON.parse(fs.readFileSync("/root/projects/open-public-cam/cameras.json", "utf8"));
+const cameras = JSON.parse(fs.readFileSync(path.join(root, "cameras.json"), "utf8"));
 
 const WIDTH = 1000;
 const HEIGHT = 500;
@@ -132,6 +140,6 @@ svg += `  <text x="${WIDTH / 2}" y="${HEIGHT - 10}" text-anchor="middle" fill="#
 
 svg += `</svg>`;
 
-fs.writeFileSync("/root/projects/open-public-cam/docs/coverage-map.svg", svg);
-const size = fs.statSync("/root/projects/open-public-cam/docs/coverage-map.svg").size;
+fs.writeFileSync(OUT, svg);
+const size = fs.statSync(OUT).size;
 console.log("Wrote coverage-map.svg:", size, "bytes");

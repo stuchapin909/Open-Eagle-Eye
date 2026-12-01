@@ -20,6 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Removed
 - Vision AI re-check (GitHub Models GPT-4o-mini) from the nightly and push validators: it returned no verdict on any of the 52 failures in the last four nightly runs and only ran on cameras that had already failed. Replaced by a same-night retry and placeholder fingerprints.
 - Unused cron mode of `validate-registry.js` (the workflow only runs it on push/PR); it also removed cameras without the safety brake
+- 37 leftover one-off script and state files from `scripts/` (discovery state, ad-hoc test scripts, Python probes, scripts hard-coded to `/root/projects/...`); all remain in git history
 
 ### Changed
 - `validate-registry.js` (push/PR) uses the shared `src/liveness.js` rules and only comments on PRs that add or change cameras
