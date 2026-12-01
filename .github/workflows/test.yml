@@ -2,17 +2,20 @@ name: Tests
 
 on:
   push:
-    paths: ['src/**', 'server.js', 'index.js', 'package.json', 'testdata/**', '.github/workflows/test.yml']
+    paths: ['src/**', 'server.js', 'index.js', 'package.json', 'package-lock.json', 'testdata/**', 'scripts/run-tests.mjs', '.github/workflows/test.yml']
   pull_request:
-    paths: ['src/**', 'server.js', 'index.js', 'package.json', 'testdata/**', '.github/workflows/test.yml']
+    paths: ['src/**', 'server.js', 'index.js', 'package.json', 'package-lock.json', 'testdata/**', 'scripts/run-tests.mjs', '.github/workflows/test.yml']
 
 jobs:
   unit:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: ['20', '22']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: ${{ matrix.node-version }}
       - run: npm ci
       - run: npm test

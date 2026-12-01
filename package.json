@@ -9,7 +9,7 @@
   },
   "scripts": {
     "start": "node index.js",
-    "test": "node --test \"src/*.test.js\"",
+    "test": "node scripts/run-tests.mjs",
     "bench:search": "node scripts/bench-search.mjs",
     "manifest": "node scripts/build-registry-manifest.js",
     "backfill": "node scripts/backfill-metadata.mjs",
