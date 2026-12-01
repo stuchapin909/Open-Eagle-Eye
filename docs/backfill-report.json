@@ -1,0 +1,19 @@
+{
+  "total": 30724,
+  "source_id_attached": 12857,
+  "country_filled": 0,
+  "timezone_filled": 0,
+  "zero_coords_cleared": 427,
+  "unchanged": 17455,
+  "by_method": {
+    "source_id:prefix": 12857,
+    "coordinates:clear_zero": 427
+  },
+  "remaining": {
+    "city": 428,
+    "country": 142,
+    "timezone": 148,
+    "coordinates": 427,
+    "verified_false": 1653
+  }
+}

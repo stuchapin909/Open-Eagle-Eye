@@ -18,7 +18,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const CAMERAS_PATH = path.join(__dirname, "cameras.json");
+const CAMERAS_PATH = path.join(__dirname, "..", "cameras.json");
 
 // Rough bounding boxes per country code [minLat, maxLat, minLng, maxLng]
 // Generous bounds — just catch obvious errors like US cameras in Europe
@@ -47,7 +47,12 @@ const COUNTRY_BOUNDS = {
   CZ: [48.5, 51.1, 11.9, 18.9],
 };
 
-const VALID_CATEGORIES = ["city", "park", "highway", "airport", "port", "weather", "nature", "landmark", "other"];
+// Keep in sync with src/security.js VALID_CATEGORIES
+const VALID_CATEGORIES = [
+  "city", "park", "highway", "airport", "port", "weather", "nature", "landmark", "other",
+  "beach", "volcano", "wildlife", "aurora", "ferry", "dam", "stadium", "construction",
+  "ski_resort", "traffic",
+];
 
 const REQUIRED_FIELDS = [
   { name: "id", type: "string" },
@@ -60,7 +65,8 @@ const REQUIRED_FIELDS = [
   { name: "city", type: "string" },
   { name: "coordinates", type: "object" },
   { name: "verified", type: "boolean" },
-  { name: "auth", type: "boolean" },
+  // auth: boolean false, or object with key_required (see CONTRIBUTING.md)
+  { name: "auth", type: "any" },
 ];
 
 const errors = [];
@@ -83,6 +89,21 @@ function checkSchema(entry, index) {
       error(`Missing required field: ${field.name}`, id);
       continue;
     }
+    if (field.name === "auth") {
+      const a = entry.auth;
+      const validObj =
+        a &&
+        typeof a === "object" &&
+        !Array.isArray(a) &&
+        Object.keys(a).length > 0 &&
+        typeof a.key_required === "boolean" &&
+        !("required" in a);
+      if (typeof a !== "boolean" && !validObj) {
+        error(`Field 'auth' should be boolean or an object with boolean key_required (not null/empty/legacy required)`, id);
+      }
+      continue;
+    }
+    if (field.type === "any") continue;
     if (typeof entry[field.name] !== field.type) {
       error(`Field '${field.name}' should be ${field.type}, got ${typeof entry[field.name]}`, id);
     }
