@@ -634614,6 +634614,10 @@
     "verified": true,
     "auth": {
       "required": false
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -634632,6 +634636,10 @@
     "verified": true,
     "auth": {
       "required": false
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -634650,6 +634658,10 @@
     "verified": true,
     "auth": {
       "required": false
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -638916,6 +638928,10 @@
     "verified": true,
     "auth": {
       "required": false
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -638934,6 +638950,10 @@
     "verified": true,
     "auth": {
       "required": false
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -638952,6 +638972,10 @@
     "verified": true,
     "auth": {
       "required": false
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -638970,6 +638994,10 @@
     "verified": true,
     "auth": {
       "required": false
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -638988,6 +639016,10 @@
     "verified": true,
     "auth": {
       "required": false
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -827997,7 +828029,7 @@
     "url": "https://www.fl511.com/map/Cctv/5628",
     "category": "highway",
     "location": "I-75, Collier, Florida, USA",
-    "timezone": "",
+    "timezone": "America/New_York",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -828010,8 +828042,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -842766,7 +842797,7 @@
     "url": "https://udottraffic.utah.gov/map/Cctv/170826",
     "category": "highway",
     "location": "US-6, Utah, USA",
-    "timezone": "",
+    "timezone": "America/Denver",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -842779,8 +842810,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -843945,7 +843975,7 @@
     "url": "https://udottraffic.utah.gov/map/Cctv/178812",
     "category": "highway",
     "location": "I-15, Utah, USA",
-    "timezone": "",
+    "timezone": "America/Denver",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -843958,8 +843988,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -843969,7 +843998,7 @@
     "url": "https://udottraffic.utah.gov/map/Cctv/178931",
     "category": "highway",
     "location": "US 50, Utah, USA",
-    "timezone": "",
+    "timezone": "America/Denver",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -843982,8 +844011,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -844056,7 +844084,7 @@
     "url": "https://udottraffic.utah.gov/map/Cctv/179725",
     "category": "highway",
     "location": "US-6, Utah, USA",
-    "timezone": "",
+    "timezone": "America/Denver",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -844069,8 +844097,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -846958,7 +846985,7 @@
     "url": "https://az511.com/map/Cctv/703",
     "category": "highway",
     "location": "SR-64, Coconino, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "Flagstaff",
     "coordinates": {
@@ -846969,10 +846996,8 @@
     "verified": true,
     "auth": false,
     "completeness": {
-      "level": "partial",
-      "missing": [
-        "timezone"
-      ]
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -846981,7 +847006,7 @@
     "url": "https://az511.com/map/Cctv/709",
     "category": "highway",
     "location": "US-89, Coconino, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "Flagstaff",
     "coordinates": {
@@ -846992,10 +847017,8 @@
     "verified": true,
     "auth": false,
     "completeness": {
-      "level": "partial",
-      "missing": [
-        "timezone"
-      ]
+      "level": "full",
+      "missing": []
     }
   },
   {
@@ -847151,7 +847174,7 @@
     "url": "https://az511.com/map/Cctv/1386",
     "category": "highway",
     "location": "US-93, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -847164,8 +847187,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -847175,7 +847197,7 @@
     "url": "https://az511.com/map/Cctv/1388",
     "category": "highway",
     "location": "I-40, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -847188,8 +847210,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -847199,7 +847220,7 @@
     "url": "https://az511.com/map/Cctv/1390",
     "category": "highway",
     "location": "I-40, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -847212,8 +847233,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -847307,7 +847327,7 @@
     "url": "https://az511.com/map/Cctv/1402",
     "category": "highway",
     "location": "I-40, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -847320,8 +847340,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -847394,7 +847413,7 @@
     "url": "https://az511.com/map/Cctv/1410",
     "category": "highway",
     "location": "I-40, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -847407,8 +847426,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -847460,7 +847478,7 @@
     "url": "https://az511.com/map/Cctv/1416",
     "category": "highway",
     "location": "I-10, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -847473,8 +847491,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -847484,7 +847501,7 @@
     "url": "https://az511.com/map/Cctv/1418",
     "category": "highway",
     "location": "I-10, Arizona, USA",
-    "timezone": "",
+    "timezone": "America/Phoenix",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -847497,8 +847514,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -848222,7 +848238,7 @@
     "url": "https://www.nvroads.com/map/Cctv/7332",
     "category": "highway",
     "location": "US6 EB Coaldale Junction, Nevada, USA",
-    "timezone": "",
+    "timezone": "America/Los_Angeles",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -848235,8 +848251,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852417,7 +852432,7 @@
     "url": "https://511on.ca/map/Cctv/105",
     "category": "highway",
     "location": "Highway 11, Nipissing, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852430,8 +852445,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852441,7 +852455,7 @@
     "url": "https://511on.ca/map/Cctv/106",
     "category": "highway",
     "location": "Highway 11, Nipissing, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852454,8 +852468,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852549,7 +852562,7 @@
     "url": "https://511on.ca/map/Cctv/117",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852562,8 +852575,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852573,7 +852585,7 @@
     "url": "https://511on.ca/map/Cctv/118",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852586,8 +852598,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852723,7 +852734,7 @@
     "url": "https://511on.ca/map/Cctv/129",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852736,8 +852747,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852747,7 +852757,7 @@
     "url": "https://511on.ca/map/Cctv/130",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852760,8 +852770,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852813,7 +852822,7 @@
     "url": "https://511on.ca/map/Cctv/135",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852826,8 +852835,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852837,7 +852845,7 @@
     "url": "https://511on.ca/map/Cctv/136",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852850,8 +852858,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852861,7 +852868,7 @@
     "url": "https://511on.ca/map/Cctv/138",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852874,8 +852881,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852885,7 +852891,7 @@
     "url": "https://511on.ca/map/Cctv/139",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852898,8 +852904,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852909,7 +852914,7 @@
     "url": "https://511on.ca/map/Cctv/141",
     "category": "highway",
     "location": "Highway 11, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852922,8 +852927,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -852933,7 +852937,7 @@
     "url": "https://511on.ca/map/Cctv/142",
     "category": "highway",
     "location": "Highway 11, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -852946,8 +852950,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853041,7 +853044,7 @@
     "url": "https://511on.ca/map/Cctv/150",
     "category": "highway",
     "location": "Highway 11, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853054,8 +853057,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853065,7 +853067,7 @@
     "url": "https://511on.ca/map/Cctv/151",
     "category": "highway",
     "location": "Highway 11, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853078,8 +853080,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853131,7 +853132,7 @@
     "url": "https://511on.ca/map/Cctv/156",
     "category": "highway",
     "location": "Highway 11, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853144,8 +853145,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853155,7 +853155,7 @@
     "url": "https://511on.ca/map/Cctv/157",
     "category": "highway",
     "location": "Highway 11, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853168,8 +853168,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853221,7 +853220,7 @@
     "url": "https://511on.ca/map/Cctv/162",
     "category": "highway",
     "location": "Highway 11, Rainy River, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853234,8 +853233,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853245,7 +853243,7 @@
     "url": "https://511on.ca/map/Cctv/163",
     "category": "highway",
     "location": "Highway 11, Rainy River, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853258,8 +853256,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853479,7 +853476,7 @@
     "url": "https://511on.ca/map/Cctv/180",
     "category": "highway",
     "location": "Highway 17, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853492,8 +853489,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853503,7 +853499,7 @@
     "url": "https://511on.ca/map/Cctv/181",
     "category": "highway",
     "location": "Highway 17, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853516,8 +853512,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853527,7 +853522,7 @@
     "url": "https://511on.ca/map/Cctv/189",
     "category": "highway",
     "location": "Highway 17, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853540,8 +853535,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853551,7 +853545,7 @@
     "url": "https://511on.ca/map/Cctv/190",
     "category": "highway",
     "location": "Highway 17, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853564,8 +853558,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853575,7 +853568,7 @@
     "url": "https://511on.ca/map/Cctv/192",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853588,8 +853581,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853599,7 +853591,7 @@
     "url": "https://511on.ca/map/Cctv/193",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853612,8 +853604,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853707,7 +853698,7 @@
     "url": "https://511on.ca/map/Cctv/201",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853720,8 +853711,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853731,7 +853721,7 @@
     "url": "https://511on.ca/map/Cctv/202",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853744,8 +853734,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853755,7 +853744,7 @@
     "url": "https://511on.ca/map/Cctv/205",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853768,8 +853757,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853779,7 +853767,7 @@
     "url": "https://511on.ca/map/Cctv/206",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853792,8 +853780,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853803,7 +853790,7 @@
     "url": "https://511on.ca/map/Cctv/208",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853816,8 +853803,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853827,7 +853813,7 @@
     "url": "https://511on.ca/map/Cctv/209",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853840,8 +853826,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853851,7 +853836,7 @@
     "url": "https://511on.ca/map/Cctv/211",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853864,8 +853849,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853875,7 +853859,7 @@
     "url": "https://511on.ca/map/Cctv/212",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853888,8 +853872,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853899,7 +853882,7 @@
     "url": "https://511on.ca/map/Cctv/214",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853912,8 +853895,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853923,7 +853905,7 @@
     "url": "https://511on.ca/map/Cctv/215",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853936,8 +853918,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853947,7 +853928,7 @@
     "url": "https://511on.ca/map/Cctv/217",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853960,8 +853941,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853971,7 +853951,7 @@
     "url": "https://511on.ca/map/Cctv/218",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -853984,8 +853964,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -853995,7 +853974,7 @@
     "url": "https://511on.ca/map/Cctv/220",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -854008,8 +853987,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -854019,7 +853997,7 @@
     "url": "https://511on.ca/map/Cctv/221",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -854032,8 +854010,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -854085,7 +854062,7 @@
     "url": "https://511on.ca/map/Cctv/226",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -854098,8 +854075,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -854109,7 +854085,7 @@
     "url": "https://511on.ca/map/Cctv/227",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -854122,8 +854098,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -854511,7 +854486,7 @@
     "url": "https://511on.ca/map/Cctv/259",
     "category": "highway",
     "location": "Highway 17, Renfrew, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -854524,8 +854499,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -854535,7 +854509,7 @@
     "url": "https://511on.ca/map/Cctv/260",
     "category": "highway",
     "location": "Highway 17, Renfrew, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -854548,8 +854522,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855147,7 +855120,7 @@
     "url": "https://511on.ca/map/Cctv/307",
     "category": "highway",
     "location": "Highway 28, Peterborough, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855160,8 +855133,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855171,7 +855143,7 @@
     "url": "https://511on.ca/map/Cctv/308",
     "category": "highway",
     "location": "Highway 28, Peterborough, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855184,8 +855156,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855321,7 +855292,7 @@
     "url": "https://511on.ca/map/Cctv/319",
     "category": "highway",
     "location": "Highway 41, Lennox and Addington, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855334,8 +855305,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855345,7 +855315,7 @@
     "url": "https://511on.ca/map/Cctv/320",
     "category": "highway",
     "location": "Highway 41, Lennox and Addington, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855358,8 +855328,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855369,7 +855338,7 @@
     "url": "https://511on.ca/map/Cctv/322",
     "category": "highway",
     "location": "Highway 60, Nipissing, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855382,8 +855351,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855393,7 +855361,7 @@
     "url": "https://511on.ca/map/Cctv/323",
     "category": "highway",
     "location": "Highway 60, Nipissing, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855406,8 +855374,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855417,7 +855384,7 @@
     "url": "https://511on.ca/map/Cctv/325",
     "category": "highway",
     "location": "Highway 60, Nipissing, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855430,8 +855397,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855441,7 +855407,7 @@
     "url": "https://511on.ca/map/Cctv/326",
     "category": "highway",
     "location": "Highway 60, Nipissing, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855454,8 +855420,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855465,7 +855430,7 @@
     "url": "https://511on.ca/map/Cctv/328",
     "category": "highway",
     "location": "Highway 60, Renfrew, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855478,8 +855443,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855489,7 +855453,7 @@
     "url": "https://511on.ca/map/Cctv/329",
     "category": "highway",
     "location": "Highway 60, Renfrew, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855502,8 +855466,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855681,7 +855644,7 @@
     "url": "https://511on.ca/map/Cctv/343",
     "category": "highway",
     "location": "Highway 62, Hastings, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855694,8 +855657,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855705,7 +855667,7 @@
     "url": "https://511on.ca/map/Cctv/344",
     "category": "highway",
     "location": "Highway 62, Hastings, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855718,8 +855680,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855729,7 +855690,7 @@
     "url": "https://511on.ca/map/Cctv/346",
     "category": "highway",
     "location": "Highway 66, Timiskaming, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855742,8 +855703,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855753,7 +855713,7 @@
     "url": "https://511on.ca/map/Cctv/347",
     "category": "highway",
     "location": "Highway 66, Timiskaming, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855766,8 +855726,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855777,7 +855736,7 @@
     "url": "https://511on.ca/map/Cctv/350",
     "category": "highway",
     "location": "Highway 69, Parry Sound, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855790,8 +855749,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855801,7 +855759,7 @@
     "url": "https://511on.ca/map/Cctv/351",
     "category": "highway",
     "location": "Highway 69, Parry Sound, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855814,8 +855772,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855825,7 +855782,7 @@
     "url": "https://511on.ca/map/Cctv/354",
     "category": "highway",
     "location": "Highway 71, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855838,8 +855795,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855849,7 +855805,7 @@
     "url": "https://511on.ca/map/Cctv/355",
     "category": "highway",
     "location": "Highway 71, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855862,8 +855818,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855957,7 +855912,7 @@
     "url": "https://511on.ca/map/Cctv/365",
     "category": "highway",
     "location": "Highway 101, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855970,8 +855925,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -855981,7 +855935,7 @@
     "url": "https://511on.ca/map/Cctv/366",
     "category": "highway",
     "location": "Highway 101, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -855994,8 +855948,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -856005,7 +855958,7 @@
     "url": "https://511on.ca/map/Cctv/368",
     "category": "highway",
     "location": "Highway 105, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -856018,8 +855971,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -856029,7 +855981,7 @@
     "url": "https://511on.ca/map/Cctv/369",
     "category": "highway",
     "location": "Highway 105, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -856042,8 +855994,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -856200,7 +856151,7 @@
     "url": "https://511on.ca/map/Cctv/383",
     "category": "highway",
     "location": "Highway 144, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -856213,8 +856164,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -856224,7 +856174,7 @@
     "url": "https://511on.ca/map/Cctv/384",
     "category": "highway",
     "location": "Highway 144, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -856237,8 +856187,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -856248,7 +856197,7 @@
     "url": "https://511on.ca/map/Cctv/386",
     "category": "highway",
     "location": "Highway 144, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -856261,8 +856210,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -856272,7 +856220,7 @@
     "url": "https://511on.ca/map/Cctv/387",
     "category": "highway",
     "location": "Highway 144, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -856285,8 +856233,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -858039,7 +857986,7 @@
     "url": "https://511on.ca/map/Cctv/517",
     "category": "highway",
     "location": "Highway 522, Parry Sound, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -858052,8 +857999,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -858063,7 +858009,7 @@
     "url": "https://511on.ca/map/Cctv/518",
     "category": "highway",
     "location": "Highway 522, Parry Sound, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -858076,8 +858022,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -858087,7 +858032,7 @@
     "url": "https://511on.ca/map/Cctv/521",
     "category": "highway",
     "location": "Highway 527, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -858100,8 +858045,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -858111,7 +858055,7 @@
     "url": "https://511on.ca/map/Cctv/522",
     "category": "highway",
     "location": "Highway 527, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -858124,8 +858068,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -858135,7 +858078,7 @@
     "url": "https://511on.ca/map/Cctv/525",
     "category": "highway",
     "location": "Highway 542, Manitoulin, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -858148,8 +858091,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -858159,7 +858101,7 @@
     "url": "https://511on.ca/map/Cctv/526",
     "category": "highway",
     "location": "Highway 542, Manitoulin, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -858172,8 +858114,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -858225,7 +858166,7 @@
     "url": "https://511on.ca/map/Cctv/536",
     "category": "highway",
     "location": "Highway 637, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -858238,8 +858179,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -858249,7 +858189,7 @@
     "url": "https://511on.ca/map/Cctv/537",
     "category": "highway",
     "location": "Highway 637, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -858262,8 +858202,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -859659,7 +859598,7 @@
     "url": "https://511on.ca/map/Cctv/1092",
     "category": "highway",
     "location": "Highway 6, Bruce, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -859672,8 +859611,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -859683,7 +859621,7 @@
     "url": "https://511on.ca/map/Cctv/1093",
     "category": "highway",
     "location": "Highway 6, Bruce, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -859696,8 +859634,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861324,7 +861261,7 @@
     "url": "https://511on.ca/map/Cctv/1246",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861337,8 +861274,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861432,7 +861368,7 @@
     "url": "https://511on.ca/map/Cctv/1254",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861445,8 +861381,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861456,7 +861391,7 @@
     "url": "https://511on.ca/map/Cctv/1255",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861469,8 +861404,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861501,7 +861435,7 @@
     "url": "https://511on.ca/map/Cctv/1262",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861514,8 +861448,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861525,7 +861458,7 @@
     "url": "https://511on.ca/map/Cctv/1263",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861538,8 +861471,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861738,7 +861670,7 @@
     "url": "https://511on.ca/map/Cctv/1284",
     "category": "highway",
     "location": "Highway 65, Timiskaming, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861751,8 +861683,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861762,7 +861693,7 @@
     "url": "https://511on.ca/map/Cctv/1288",
     "category": "highway",
     "location": "Highway 69, Parry Sound, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861775,8 +861706,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861786,7 +861716,7 @@
     "url": "https://511on.ca/map/Cctv/1289",
     "category": "highway",
     "location": "Highway 69, Parry Sound, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861799,8 +861729,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861810,7 +861739,7 @@
     "url": "https://511on.ca/map/Cctv/1291",
     "category": "highway",
     "location": "Highway 69, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861823,8 +861752,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861834,7 +861762,7 @@
     "url": "https://511on.ca/map/Cctv/1292",
     "category": "highway",
     "location": "Highway 69, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861847,8 +861775,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861858,7 +861785,7 @@
     "url": "https://511on.ca/map/Cctv/1294",
     "category": "highway",
     "location": "Highway 69, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861871,8 +861798,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861882,7 +861808,7 @@
     "url": "https://511on.ca/map/Cctv/1295",
     "category": "highway",
     "location": "Highway 69, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -861895,8 +861821,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -861990,7 +861915,7 @@
     "url": "https://511on.ca/map/Cctv/1312",
     "category": "highway",
     "location": "Highway 400, Muskoka, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862003,8 +861928,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862014,7 +861938,7 @@
     "url": "https://511on.ca/map/Cctv/1315",
     "category": "highway",
     "location": "Highway 556, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862027,8 +861951,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862038,7 +861961,7 @@
     "url": "https://511on.ca/map/Cctv/1317",
     "category": "highway",
     "location": "Highway 17, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862051,8 +861974,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862062,7 +861984,7 @@
     "url": "https://511on.ca/map/Cctv/1318",
     "category": "highway",
     "location": "Highway 17, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862075,8 +861997,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862149,7 +862070,7 @@
     "url": "https://511on.ca/map/Cctv/1324",
     "category": "highway",
     "location": "Highway 17, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862162,8 +862083,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862173,7 +862093,7 @@
     "url": "https://511on.ca/map/Cctv/1325",
     "category": "highway",
     "location": "Highway 17, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862186,8 +862106,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862239,7 +862158,7 @@
     "url": "https://511on.ca/map/Cctv/1349",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862252,8 +862171,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862263,7 +862181,7 @@
     "url": "https://511on.ca/map/Cctv/1350",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862276,8 +862194,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862287,7 +862204,7 @@
     "url": "https://511on.ca/map/Cctv/1352",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862300,8 +862217,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862311,7 +862227,7 @@
     "url": "https://511on.ca/map/Cctv/1353",
     "category": "highway",
     "location": "Highway 17, Thunder Bay, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862324,8 +862240,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862335,7 +862250,7 @@
     "url": "https://511on.ca/map/Cctv/1355",
     "category": "highway",
     "location": "Highway 71, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862348,8 +862263,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862359,7 +862273,7 @@
     "url": "https://511on.ca/map/Cctv/1356",
     "category": "highway",
     "location": "Highway 71, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862372,8 +862286,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862383,7 +862296,7 @@
     "url": "https://511on.ca/map/Cctv/1358",
     "category": "highway",
     "location": "Highway 105, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862396,8 +862309,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862407,7 +862319,7 @@
     "url": "https://511on.ca/map/Cctv/1359",
     "category": "highway",
     "location": "Highway 105, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862420,8 +862332,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862473,7 +862384,7 @@
     "url": "https://511on.ca/map/Cctv/1364",
     "category": "highway",
     "location": "Highway 671, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862486,8 +862397,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862497,7 +862407,7 @@
     "url": "https://511on.ca/map/Cctv/1365",
     "category": "highway",
     "location": "Highway 671, Kenora, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862510,8 +862420,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -862710,7 +862619,7 @@
     "url": "https://511on.ca/map/Cctv/2122",
     "category": "highway",
     "location": "Highway 69, Parry Sound, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -862723,8 +862632,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -863616,7 +863524,7 @@
     "url": "https://511on.ca/map/Cctv/2577",
     "category": "highway",
     "location": "Highway 101, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -863629,8 +863537,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -863640,7 +863547,7 @@
     "url": "https://511on.ca/map/Cctv/2578",
     "category": "highway",
     "location": "Highway 101, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -863653,8 +863560,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865155,7 +865061,7 @@
     "url": "https://511on.ca/map/Cctv/2695",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865168,8 +865074,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865179,7 +865084,7 @@
     "url": "https://511on.ca/map/Cctv/2696",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865192,8 +865097,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865266,7 +865170,7 @@
     "url": "https://511on.ca/map/Cctv/2703",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865279,8 +865183,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865290,7 +865193,7 @@
     "url": "https://511on.ca/map/Cctv/2704",
     "category": "highway",
     "location": "Highway 11, Cochrane, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865303,8 +865206,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865314,7 +865216,7 @@
     "url": "https://511on.ca/map/Cctv/2706",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865327,8 +865229,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865338,7 +865239,7 @@
     "url": "https://511on.ca/map/Cctv/2707",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865351,8 +865252,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865362,7 +865262,7 @@
     "url": "https://511on.ca/map/Cctv/2709",
     "category": "highway",
     "location": "Highway 17, Algoma, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865375,8 +865275,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865386,7 +865285,7 @@
     "url": "https://511on.ca/map/Cctv/2711",
     "category": "highway",
     "location": "Highway 17, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865399,8 +865298,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865410,7 +865308,7 @@
     "url": "https://511on.ca/map/Cctv/2712",
     "category": "highway",
     "location": "Highway 17, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865423,8 +865321,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865539,7 +865436,7 @@
     "url": "https://511on.ca/map/Cctv/2723",
     "category": "highway",
     "location": "Highway 101, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865552,8 +865449,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -865563,7 +865459,7 @@
     "url": "https://511on.ca/map/Cctv/2724",
     "category": "highway",
     "location": "Highway 101, Sudbury, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -865576,8 +865472,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -867288,7 +867183,7 @@
     "url": "https://511on.ca/map/Cctv/2892",
     "category": "highway",
     "location": "Highway 11, Nipissing, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -867301,8 +867196,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -867312,7 +867206,7 @@
     "url": "https://511on.ca/map/Cctv/2893",
     "category": "highway",
     "location": "Highway 11, Nipissing, Ontario, Canada",
-    "timezone": "",
+    "timezone": "America/Toronto",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -867325,8 +867219,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -867651,7 +867544,7 @@
     "url": "https://511.alberta.ca/map/Cctv/48",
     "category": "highway",
     "location": "Hwy 13, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -867664,8 +867557,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -867843,7 +867735,7 @@
     "url": "https://511.alberta.ca/map/Cctv/664",
     "category": "highway",
     "location": "Hwy 16, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -867856,8 +867748,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -867867,7 +867758,7 @@
     "url": "https://511.alberta.ca/map/Cctv/665",
     "category": "highway",
     "location": "Hwy 16, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -867880,8 +867771,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -867891,7 +867781,7 @@
     "url": "https://511.alberta.ca/map/Cctv/672",
     "category": "highway",
     "location": "Hwy 16, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -867904,8 +867794,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -867915,7 +867804,7 @@
     "url": "https://511.alberta.ca/map/Cctv/673",
     "category": "highway",
     "location": "Hwy 16, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -867928,8 +867817,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -867981,7 +867869,7 @@
     "url": "https://511.alberta.ca/map/Cctv/293",
     "category": "highway",
     "location": "Hwy 22, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -867994,8 +867882,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868005,7 +867892,7 @@
     "url": "https://511.alberta.ca/map/Cctv/299",
     "category": "highway",
     "location": "Hwy 43, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868018,8 +867905,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868029,7 +867915,7 @@
     "url": "https://511.alberta.ca/map/Cctv/300",
     "category": "highway",
     "location": "Hwy 43, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868042,8 +867928,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868053,7 +867938,7 @@
     "url": "https://511.alberta.ca/map/Cctv/670",
     "category": "highway",
     "location": "Hwy 43, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868066,8 +867951,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868077,7 +867961,7 @@
     "url": "https://511.alberta.ca/map/Cctv/671",
     "category": "highway",
     "location": "Hwy 43, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868090,8 +867974,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868101,7 +867984,7 @@
     "url": "https://511.alberta.ca/map/Cctv/323",
     "category": "highway",
     "location": "Hwy 63, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868114,8 +867997,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868125,7 +868007,7 @@
     "url": "https://511.alberta.ca/map/Cctv/324",
     "category": "highway",
     "location": "Hwy 63, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868138,8 +868020,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868149,7 +868030,7 @@
     "url": "https://511.alberta.ca/map/Cctv/327",
     "category": "highway",
     "location": "Hwy 63, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868162,8 +868043,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868425,7 +868305,7 @@
     "url": "https://511.alberta.ca/map/Cctv/506",
     "category": "highway",
     "location": "Hwy 1, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868438,8 +868318,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868449,7 +868328,7 @@
     "url": "https://511.alberta.ca/map/Cctv/507",
     "category": "highway",
     "location": "Hwy 1, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868462,8 +868341,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868473,7 +868351,7 @@
     "url": "https://511.alberta.ca/map/Cctv/509",
     "category": "highway",
     "location": "Hwy 1, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868486,8 +868364,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868497,7 +868374,7 @@
     "url": "https://511.alberta.ca/map/Cctv/510",
     "category": "highway",
     "location": "Hwy 1, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868510,8 +868387,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868920,7 +868796,7 @@
     "url": "https://511.alberta.ca/map/Cctv/571",
     "category": "highway",
     "location": "Hwy 9, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868933,8 +868809,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -868944,7 +868819,7 @@
     "url": "https://511.alberta.ca/map/Cctv/572",
     "category": "highway",
     "location": "Hwy 9, Alberta, Canada",
-    "timezone": "",
+    "timezone": "America/Edmonton",
     "country": "CA",
     "city": "",
     "coordinates": {
@@ -868957,8 +868832,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -869892,7 +869766,7 @@
     "url": "https://511.alaska.gov/map/Cctv/63",
     "category": "highway",
     "location": "Seward Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -869905,8 +869779,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -869916,7 +869789,7 @@
     "url": "https://511.alaska.gov/map/Cctv/64",
     "category": "highway",
     "location": "Seward Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -869929,8 +869802,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -869940,7 +869812,7 @@
     "url": "https://511.alaska.gov/map/Cctv/65",
     "category": "highway",
     "location": "Seward Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -869953,8 +869825,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -869964,7 +869835,7 @@
     "url": "https://511.alaska.gov/map/Cctv/66",
     "category": "highway",
     "location": "Seward Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -869977,8 +869848,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -869988,7 +869858,7 @@
     "url": "https://511.alaska.gov/map/Cctv/67",
     "category": "highway",
     "location": "Seward Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870001,8 +869871,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870012,7 +869881,7 @@
     "url": "https://511.alaska.gov/map/Cctv/68",
     "category": "highway",
     "location": "Seward Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870025,8 +869894,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870036,7 +869904,7 @@
     "url": "https://511.alaska.gov/map/Cctv/69",
     "category": "highway",
     "location": "Seward Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870049,8 +869917,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870228,7 +870095,7 @@
     "url": "https://511.alaska.gov/map/Cctv/93",
     "category": "highway",
     "location": "Haines Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870241,8 +870108,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870252,7 +870118,7 @@
     "url": "https://511.alaska.gov/map/Cctv/94",
     "category": "highway",
     "location": "Haines Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870265,8 +870131,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870276,7 +870141,7 @@
     "url": "https://511.alaska.gov/map/Cctv/95",
     "category": "highway",
     "location": "Haines Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870289,8 +870154,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870300,7 +870164,7 @@
     "url": "https://511.alaska.gov/map/Cctv/96",
     "category": "highway",
     "location": "Haines Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870313,8 +870177,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870324,7 +870187,7 @@
     "url": "https://511.alaska.gov/map/Cctv/97",
     "category": "highway",
     "location": "Haines Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870337,8 +870200,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870348,7 +870210,7 @@
     "url": "https://511.alaska.gov/map/Cctv/98",
     "category": "highway",
     "location": "Haines Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870361,8 +870223,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870372,7 +870233,7 @@
     "url": "https://511.alaska.gov/map/Cctv/99",
     "category": "highway",
     "location": "Haines Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870385,8 +870246,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870396,7 +870256,7 @@
     "url": "https://511.alaska.gov/map/Cctv/101",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870409,8 +870269,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870420,7 +870279,7 @@
     "url": "https://511.alaska.gov/map/Cctv/102",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870433,8 +870292,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870444,7 +870302,7 @@
     "url": "https://511.alaska.gov/map/Cctv/103",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870457,8 +870315,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870468,7 +870325,7 @@
     "url": "https://511.alaska.gov/map/Cctv/104",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870481,8 +870338,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870492,7 +870348,7 @@
     "url": "https://511.alaska.gov/map/Cctv/105",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870505,8 +870361,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870516,7 +870371,7 @@
     "url": "https://511.alaska.gov/map/Cctv/106",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870529,8 +870384,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870540,7 +870394,7 @@
     "url": "https://511.alaska.gov/map/Cctv/107",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870553,8 +870407,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870564,7 +870417,7 @@
     "url": "https://511.alaska.gov/map/Cctv/112",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870577,8 +870430,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870588,7 +870440,7 @@
     "url": "https://511.alaska.gov/map/Cctv/113",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870601,8 +870453,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870612,7 +870463,7 @@
     "url": "https://511.alaska.gov/map/Cctv/114",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870625,8 +870476,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870636,7 +870486,7 @@
     "url": "https://511.alaska.gov/map/Cctv/115",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870649,8 +870499,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870660,7 +870509,7 @@
     "url": "https://511.alaska.gov/map/Cctv/116",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870673,8 +870522,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870684,7 +870532,7 @@
     "url": "https://511.alaska.gov/map/Cctv/117",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870697,8 +870545,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870708,7 +870555,7 @@
     "url": "https://511.alaska.gov/map/Cctv/118",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870721,8 +870568,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870753,7 +870599,7 @@
     "url": "https://511.alaska.gov/map/Cctv/121",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870766,8 +870612,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870777,7 +870622,7 @@
     "url": "https://511.alaska.gov/map/Cctv/122",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870790,8 +870635,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870801,7 +870645,7 @@
     "url": "https://511.alaska.gov/map/Cctv/123",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870814,8 +870658,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870825,7 +870668,7 @@
     "url": "https://511.alaska.gov/map/Cctv/124",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870838,8 +870681,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870849,7 +870691,7 @@
     "url": "https://511.alaska.gov/map/Cctv/125",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870862,8 +870704,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870873,7 +870714,7 @@
     "url": "https://511.alaska.gov/map/Cctv/126",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870886,8 +870727,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870897,7 +870737,7 @@
     "url": "https://511.alaska.gov/map/Cctv/127",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870910,8 +870750,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870921,7 +870760,7 @@
     "url": "https://511.alaska.gov/map/Cctv/129",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870934,8 +870773,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870945,7 +870783,7 @@
     "url": "https://511.alaska.gov/map/Cctv/130",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870958,8 +870796,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870969,7 +870806,7 @@
     "url": "https://511.alaska.gov/map/Cctv/131",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -870982,8 +870819,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -870993,7 +870829,7 @@
     "url": "https://511.alaska.gov/map/Cctv/133",
     "category": "highway",
     "location": "Tok Cutoff, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871006,8 +870842,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871017,7 +870852,7 @@
     "url": "https://511.alaska.gov/map/Cctv/134",
     "category": "highway",
     "location": "Tok Cutoff, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871030,8 +870865,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871041,7 +870875,7 @@
     "url": "https://511.alaska.gov/map/Cctv/135",
     "category": "highway",
     "location": "Tok Cutoff, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871054,8 +870888,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871065,7 +870898,7 @@
     "url": "https://511.alaska.gov/map/Cctv/136",
     "category": "highway",
     "location": "Tok Cutoff, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871078,8 +870911,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871089,7 +870921,7 @@
     "url": "https://511.alaska.gov/map/Cctv/137",
     "category": "highway",
     "location": "Tok Cutoff, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871102,8 +870934,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871113,7 +870944,7 @@
     "url": "https://511.alaska.gov/map/Cctv/138",
     "category": "highway",
     "location": "Tok Cutoff, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871126,8 +870957,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871137,7 +870967,7 @@
     "url": "https://511.alaska.gov/map/Cctv/139",
     "category": "highway",
     "location": "Tok Cutoff, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871150,8 +870980,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871161,7 +870990,7 @@
     "url": "https://511.alaska.gov/map/Cctv/149",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871174,8 +871003,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871185,7 +871013,7 @@
     "url": "https://511.alaska.gov/map/Cctv/150",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871198,8 +871026,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871209,7 +871036,7 @@
     "url": "https://511.alaska.gov/map/Cctv/151",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871222,8 +871049,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871233,7 +871059,7 @@
     "url": "https://511.alaska.gov/map/Cctv/152",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871246,8 +871072,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871257,7 +871082,7 @@
     "url": "https://511.alaska.gov/map/Cctv/153",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871270,8 +871095,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871281,7 +871105,7 @@
     "url": "https://511.alaska.gov/map/Cctv/154",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871294,8 +871118,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871305,7 +871128,7 @@
     "url": "https://511.alaska.gov/map/Cctv/155",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871318,8 +871141,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871497,7 +871319,7 @@
     "url": "https://511.alaska.gov/map/Cctv/194",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871510,8 +871332,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871521,7 +871342,7 @@
     "url": "https://511.alaska.gov/map/Cctv/196",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871534,8 +871355,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871545,7 +871365,7 @@
     "url": "https://511.alaska.gov/map/Cctv/197",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871558,8 +871378,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871569,7 +871388,7 @@
     "url": "https://511.alaska.gov/map/Cctv/198",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871582,8 +871401,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871593,7 +871411,7 @@
     "url": "https://511.alaska.gov/map/Cctv/199",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871606,8 +871424,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871617,7 +871434,7 @@
     "url": "https://511.alaska.gov/map/Cctv/201",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871630,8 +871447,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871641,7 +871457,7 @@
     "url": "https://511.alaska.gov/map/Cctv/202",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871654,8 +871470,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871665,7 +871480,7 @@
     "url": "https://511.alaska.gov/map/Cctv/203",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871678,8 +871493,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871689,7 +871503,7 @@
     "url": "https://511.alaska.gov/map/Cctv/204",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871702,8 +871516,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871713,7 +871526,7 @@
     "url": "https://511.alaska.gov/map/Cctv/205",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871726,8 +871539,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871737,7 +871549,7 @@
     "url": "https://511.alaska.gov/map/Cctv/206",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871750,8 +871562,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871761,7 +871572,7 @@
     "url": "https://511.alaska.gov/map/Cctv/207",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871774,8 +871585,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871785,7 +871595,7 @@
     "url": "https://511.alaska.gov/map/Cctv/209",
     "category": "highway",
     "location": "Parks Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871798,8 +871608,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871809,7 +871618,7 @@
     "url": "https://511.alaska.gov/map/Cctv/210",
     "category": "highway",
     "location": "Parks Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871822,8 +871631,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871833,7 +871641,7 @@
     "url": "https://511.alaska.gov/map/Cctv/211",
     "category": "highway",
     "location": "Parks Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871846,8 +871654,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871857,7 +871664,7 @@
     "url": "https://511.alaska.gov/map/Cctv/212",
     "category": "highway",
     "location": "Parks Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871870,8 +871677,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871881,7 +871687,7 @@
     "url": "https://511.alaska.gov/map/Cctv/213",
     "category": "highway",
     "location": "Parks Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871894,8 +871700,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871905,7 +871710,7 @@
     "url": "https://511.alaska.gov/map/Cctv/214",
     "category": "highway",
     "location": "Parks Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871918,8 +871723,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871929,7 +871733,7 @@
     "url": "https://511.alaska.gov/map/Cctv/215",
     "category": "highway",
     "location": "Parks Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871942,8 +871746,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871974,7 +871777,7 @@
     "url": "https://511.alaska.gov/map/Cctv/227",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -871987,8 +871790,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -871998,7 +871800,7 @@
     "url": "https://511.alaska.gov/map/Cctv/228",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872011,8 +871813,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872022,7 +871823,7 @@
     "url": "https://511.alaska.gov/map/Cctv/229",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872035,8 +871836,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872046,7 +871846,7 @@
     "url": "https://511.alaska.gov/map/Cctv/230",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872059,8 +871859,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872070,7 +871869,7 @@
     "url": "https://511.alaska.gov/map/Cctv/231",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872083,8 +871882,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872094,7 +871892,7 @@
     "url": "https://511.alaska.gov/map/Cctv/232",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872107,8 +871905,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872118,7 +871915,7 @@
     "url": "https://511.alaska.gov/map/Cctv/233",
     "category": "highway",
     "location": "Glenn Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872131,8 +871928,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872268,7 +872064,7 @@
     "url": "https://511.alaska.gov/map/Cctv/244",
     "category": "highway",
     "location": "Sterling Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872281,8 +872077,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872292,7 +872087,7 @@
     "url": "https://511.alaska.gov/map/Cctv/245",
     "category": "highway",
     "location": "Sterling Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872305,8 +872100,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872316,7 +872110,7 @@
     "url": "https://511.alaska.gov/map/Cctv/246",
     "category": "highway",
     "location": "Sterling Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872329,8 +872123,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872340,7 +872133,7 @@
     "url": "https://511.alaska.gov/map/Cctv/247",
     "category": "highway",
     "location": "Sterling Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872353,8 +872146,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872364,7 +872156,7 @@
     "url": "https://511.alaska.gov/map/Cctv/248",
     "category": "highway",
     "location": "Sterling Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872377,8 +872169,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872388,7 +872179,7 @@
     "url": "https://511.alaska.gov/map/Cctv/249",
     "category": "highway",
     "location": "Sterling Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872401,8 +872192,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872412,7 +872202,7 @@
     "url": "https://511.alaska.gov/map/Cctv/250",
     "category": "highway",
     "location": "Sterling Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872425,8 +872215,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872688,7 +872477,7 @@
     "url": "https://511.alaska.gov/map/Cctv/278",
     "category": "highway",
     "location": "Camp Road, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872701,8 +872490,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872712,7 +872500,7 @@
     "url": "https://511.alaska.gov/map/Cctv/279",
     "category": "highway",
     "location": "Camp Road, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872725,8 +872513,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872736,7 +872523,7 @@
     "url": "https://511.alaska.gov/map/Cctv/280",
     "category": "highway",
     "location": "Camp Road, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872749,8 +872536,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872760,7 +872546,7 @@
     "url": "https://511.alaska.gov/map/Cctv/281",
     "category": "highway",
     "location": "Camp Road, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872773,8 +872559,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872784,7 +872569,7 @@
     "url": "https://511.alaska.gov/map/Cctv/282",
     "category": "highway",
     "location": "Camp Road, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872797,8 +872582,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872808,7 +872592,7 @@
     "url": "https://511.alaska.gov/map/Cctv/283",
     "category": "highway",
     "location": "Camp Road, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872821,8 +872605,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -872832,7 +872615,7 @@
     "url": "https://511.alaska.gov/map/Cctv/284",
     "category": "highway",
     "location": "Camp Road, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -872845,8 +872628,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -873948,7 +873730,7 @@
     "url": "https://511.alaska.gov/map/Cctv/366",
     "category": "highway",
     "location": "Klawock Hwy, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -873961,8 +873743,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -873972,7 +873753,7 @@
     "url": "https://511.alaska.gov/map/Cctv/367",
     "category": "highway",
     "location": "Klawock Hwy, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -873985,8 +873766,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -873996,7 +873776,7 @@
     "url": "https://511.alaska.gov/map/Cctv/368",
     "category": "highway",
     "location": "Klawock Hwy, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874009,8 +873789,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874020,7 +873799,7 @@
     "url": "https://511.alaska.gov/map/Cctv/369",
     "category": "highway",
     "location": "Klawock Hwy, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874033,8 +873812,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874044,7 +873822,7 @@
     "url": "https://511.alaska.gov/map/Cctv/370",
     "category": "highway",
     "location": "Klawock Hwy, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874057,8 +873835,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874068,7 +873845,7 @@
     "url": "https://511.alaska.gov/map/Cctv/371",
     "category": "highway",
     "location": "Klawock Hwy, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874081,8 +873858,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874092,7 +873868,7 @@
     "url": "https://511.alaska.gov/map/Cctv/372",
     "category": "highway",
     "location": "Klawock Hwy, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874105,8 +873881,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874116,7 +873891,7 @@
     "url": "https://511.alaska.gov/map/Cctv/373",
     "category": "highway",
     "location": "Klawock Hwy, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874129,8 +873904,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874287,7 +874061,7 @@
     "url": "https://511.alaska.gov/map/Cctv/399",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874300,8 +874074,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874311,7 +874084,7 @@
     "url": "https://511.alaska.gov/map/Cctv/400",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874324,8 +874097,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874335,7 +874107,7 @@
     "url": "https://511.alaska.gov/map/Cctv/401",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874348,8 +874120,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874359,7 +874130,7 @@
     "url": "https://511.alaska.gov/map/Cctv/402",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874372,8 +874143,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874383,7 +874153,7 @@
     "url": "https://511.alaska.gov/map/Cctv/403",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874396,8 +874166,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874407,7 +874176,7 @@
     "url": "https://511.alaska.gov/map/Cctv/404",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874420,8 +874189,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874431,7 +874199,7 @@
     "url": "https://511.alaska.gov/map/Cctv/405",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874444,8 +874212,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874761,7 +874528,7 @@
     "url": "https://511.alaska.gov/map/Cctv/492",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874774,8 +874541,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874785,7 +874551,7 @@
     "url": "https://511.alaska.gov/map/Cctv/493",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874798,8 +874564,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874809,7 +874574,7 @@
     "url": "https://511.alaska.gov/map/Cctv/494",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874822,8 +874587,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874833,7 +874597,7 @@
     "url": "https://511.alaska.gov/map/Cctv/495",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874846,8 +874610,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874857,7 +874620,7 @@
     "url": "https://511.alaska.gov/map/Cctv/496",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874870,8 +874633,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874881,7 +874643,7 @@
     "url": "https://511.alaska.gov/map/Cctv/497",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874894,8 +874656,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874905,7 +874666,7 @@
     "url": "https://511.alaska.gov/map/Cctv/498",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874918,8 +874679,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874929,7 +874689,7 @@
     "url": "https://511.alaska.gov/map/Cctv/499",
     "category": "highway",
     "location": "Alaska Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874942,8 +874702,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874953,7 +874712,7 @@
     "url": "https://511.alaska.gov/map/Cctv/500",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874966,8 +874725,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
@@ -874977,7 +874735,7 @@
     "url": "https://511.alaska.gov/map/Cctv/501",
     "category": "highway",
     "location": "Richardson Highway, Alaska, USA",
-    "timezone": "",
+    "timezone": "America/Anchorage",
     "country": "US",
     "city": "",
     "coordinates": {
@@ -874990,8 +874748,7 @@
     "completeness": {
       "level": "partial",
       "missing": [
-        "city",
-        "timezone"
+        "city"
       ]
     }
   },
