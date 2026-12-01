@@ -39,6 +39,8 @@ export const SOURCE_PREFIX_RULES = [
   ["tii-", "ie-tii"],
   ["cet-", "br-cet-sp"],
   ["za-", "za-itraffic"],
+  ["es-dgt-", "es-dgt"],
+  ["nc-", "us-north-carolina"],
   ["i-traffic-", "za-itraffic"],
 ];
 

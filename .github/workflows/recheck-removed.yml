@@ -1,0 +1,56 @@
+name: Weekly Re-check of Removed Cameras
+
+# Re-tests every camera in removed-cameras.json with the nightly liveness rules
+# and restores the ones that work again.
+
+on:
+  schedule:
+    - cron: '0 15 * * 0' # Sundays 15:00 UTC, well clear of the 03:00 nightly run
+  workflow_dispatch:
+    inputs:
+      recheck_max:
+        description: 'Max removed cameras to re-check this run'
+        required: false
+        default: '6000'
+
+concurrency:
+  group: parallel-validation # never overlaps the nightly validator's commit
+  cancel-in-progress: false
+
+jobs:
+  recheck:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Re-check removed cameras, update counts, and commit
+        env:
+          RECHECK_MAX: ${{ github.event.inputs.recheck_max || 6000 }}
+        run: |
+          node recheck-removed.js
+          RESTORED=$(node -e "process.stdout.write(String(require('./.recheck-summary.json').restored))")
+          CHECKED=$(node -e "process.stdout.write(String(require('./.recheck-summary.json').checked))")
+          node update-counts.js
+          node scripts/build-registry-manifest.js
+          git config --global user.name "registry-bot"
+          git config --global user.email "bot@openeagleeye.local"
+          git add cameras.json .registry-state.json removed-cameras.json README.md registry-manifest.json
+          git diff --cached --quiet || git commit -m "Re-check: restored $RESTORED of $CHECKED removed cameras"
+          git pull --rebase origin master || true
+          git push

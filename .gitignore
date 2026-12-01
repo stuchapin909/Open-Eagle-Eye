@@ -27,3 +27,8 @@ verification-evidence/
 # Temp files
 /tmp/*
 scripts/pipeline-state.json
+
+# Validator run artifacts
+.validation-summary.json
+.recheck-summary.json
+.shard-results/

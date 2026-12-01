@@ -110,3 +110,14 @@ Mixed: approximately 80% PNG, 20% JPEG. Both formats confirmed valid with proper
 | Refresh rate | Unknown |
 
 *Research conducted: 2026-03-31*
+
+## Update 2026-12-01: feed moved
+
+511NY moved to a new CARS-based site; `https://511ny.org/map/Cctv/{id}` now returns the web app HTML, and the
+nightly validator removed 1,839 cameras on 2026-06-04. Current sources:
+
+- **Camera list**: `https://api-511x-nysdot.carsprogram.org/cameras/map-features` (GeoJSON, 2,901 cameras:
+  1,825 NYSDOT + 1,076 NYC DOT on 2026-12-01)
+- **Images**: NYC DOT `STILL_IMAGE` views (`https://nyctmc.org/api/cameras/{uuid}/image`); NYSDOT video cameras
+  expose a still preview at `videoPreviewUrl` (`https://public.carsprogram.org/cameras/NYSDOT/{name}.flv.png`, JPEG)
+- Re-import with `node scripts/import-moved-providers.mjs --providers ny`

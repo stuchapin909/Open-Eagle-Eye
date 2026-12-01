@@ -83,3 +83,13 @@ Fields: fecha (last update), latitud/longitud (WGS84), sentido (direction: +/-/*
 - Batch 2: 500 cameras
 - Batch 3: 500 cameras
 - Batch 4: 287 cameras (total 1,787)
+
+## Update 2026-12-01: feed moved
+
+DGT retired `infocar.dgt.es/etraffic/data/camaras/{id}.jpg` (now a 302 to the eTraffic web app); the nightly
+validator removed 1,780 cameras on 2026-05-23 as a result. Current sources:
+
+- **Camera list**: DATEX II device publication on the DGT National Access Point —
+  `https://nap.dgt.es/datex2/v3/dgt/DevicePublication/camaras_datex2_v36.xml` (1,982 cameras on 2026-12-01)
+- **Image URL pattern**: `https://etraffic.dgt.es/camarasEtraffic/{id}.jpg` (same numeric ids as before)
+- Re-import with `node scripts/import-moved-providers.mjs --providers es`

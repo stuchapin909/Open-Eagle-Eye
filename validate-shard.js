@@ -15,7 +15,8 @@ import axios from "axios";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { detectImageType, safeHttpGet } from "./src/security.js";
+import { safeHttpGet } from "./src/security.js";
+import { checkCamera, runWithConcurrency, FETCH_HEADERS } from "./src/liveness.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CAMERAS_PATH = path.join(__dirname, "cameras.json");
@@ -25,71 +26,10 @@ const SHARD_INDEX = parseInt(process.env.SHARD_INDEX || "0", 10);
 const TOTAL_SHARDS = parseInt(process.env.TOTAL_SHARDS || "8", 10);
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || "";
 
-const ALLOWED_CONTENT_TYPES = ["image/jpeg", "image/png"];
-const MIN_IMAGE_SIZE = 1024;
-const FETCH_TIMEOUT = 12000;
 const MAX_CONCURRENT = 10;
 
-// Preserve proven validator User-Agent for nightly liveness checks
-const FETCH_HEADERS = {
-  "User-Agent": "open-public-cam-validator",
-  Accept: "image/jpeg,image/png,image/*;q=0.8,*/*;q=0.1",
-  "Cache-Control": "no-cache",
-};
-
-// --- Quick HTTP check (no vision AI for speed); redirects re-validated (#55) ---
-async function quickCheck(cam) {
-  try {
-    const fetched = await safeHttpGet(cam.url, {
-      timeout: FETCH_TIMEOUT,
-      headers: FETCH_HEADERS,
-      maxContentLength: 5 * 1024 * 1024,
-      maxRedirects: 1,
-    });
-    if (!fetched.ok) {
-      return {
-        id: cam.id,
-        status: "fail",
-        reason: `Security/HTTP: ${fetched.error}`,
-        checked_at: new Date().toISOString(),
-      };
-    }
-    let ct = fetched.headers["content-type"] || "";
-    const data = fetched.data;
-    let isImage = ALLOWED_CONTENT_TYPES.some((t) => ct.includes(t));
-    if (!isImage) {
-      const detected = detectImageType(data);
-      if (detected) {
-        isImage = true;
-        ct = detected;
-      }
-    }
-    if (!isImage) {
-      return {
-        id: cam.id,
-        status: "fail",
-        reason: `Rejected content-type: ${ct}`,
-        checked_at: new Date().toISOString(),
-      };
-    }
-    if (data.length < MIN_IMAGE_SIZE) {
-      return {
-        id: cam.id,
-        status: "fail",
-        reason: `Image too small (${data.length} bytes)`,
-        checked_at: new Date().toISOString(),
-      };
-    }
-    return { id: cam.id, status: "pass", size: data.length, checked_at: new Date().toISOString() };
-  } catch (e) {
-    return {
-      id: cam.id,
-      status: "fail",
-      reason: `HTTP ${e.response?.status || 0} — ${e.message.substring(0, 80)}`,
-      checked_at: new Date().toISOString(),
-    };
-  }
-}
+// Shared liveness rules (src/liveness.js): JPEG/PNG, >= 1 KB, not a known placeholder.
+const quickCheck = (cam) => checkCamera(cam);
 
 // --- Vision AI check for failures only ---
 async function visionRecheck(cam) {
@@ -129,23 +69,6 @@ async function visionRecheck(cam) {
   }
 }
 
-// --- Concurrency limiter ---
-async function runWithConcurrency(items, fn, maxConcurrent) {
-  const results = [];
-  let index = 0;
-
-  async function worker() {
-    while (index < items.length) {
-      const i = index++;
-      results[i] = await fn(items[i], i);
-    }
-  }
-
-  const workers = Array.from({ length: Math.min(maxConcurrent, items.length) }, () => worker());
-  await Promise.all(workers);
-  return results;
-}
-
 // --- Main ---
 async function main() {
   const allCameras = JSON.parse(fs.readFileSync(CAMERAS_PATH, "utf8"));
@@ -168,7 +91,7 @@ async function main() {
   }, MAX_CONCURRENT);
 
   // Phase 2: Vision AI recheck on failures (to avoid false positives from temporary outages)
-  const failures = results.filter(r => r.status === "fail");
+  const failures = results.filter(r => r.status === "fail" && !String(r.reason).startsWith("Placeholder image"));
   if (failures.length > 0 && GITHUB_TOKEN) {
     console.log(`\nRechecking ${failures.length} failures with vision AI...`);
     let rechecked = 0;
