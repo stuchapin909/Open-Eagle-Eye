@@ -39,7 +39,6 @@ jobs:
 
       - name: Validate shard ${{ matrix.shard }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SHARD_INDEX: ${{ matrix.shard }}
           TOTAL_SHARDS: ${{ github.event.inputs.total_shards || 8 }}
         run: node validate-shard.js

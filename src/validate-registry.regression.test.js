@@ -1,6 +1,6 @@
 /**
- * Regression guards for validate-registry.js
- * Run: node --test src/validate-registry.regression.test.js
+ * Regression guards for the registry validators.
+ * Run: npm test
  */
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
@@ -10,23 +10,37 @@ import { fileURLToPath } from "url";
 import { detectImageType } from "./security.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
 
-describe("validate-registry magic-byte path (#51)", () => {
-  it("declares content-type with let so reassignment is legal", () => {
-    const src = fs.readFileSync(path.join(root, "validate-registry.js"), "utf8");
-    // Must use let (not const) before any `ct = detected` reassignment
-    assert.match(src, /let ct = /);
-    assert.doesNotMatch(
-      src,
-      /const ct = [\s\S]{0,300}ct = detected/
-    );
+describe("one set of liveness rules (#51, #55)", () => {
+  it("upload-time, nightly, and weekly checks all use src/liveness.js checkCamera", () => {
+    for (const f of ["validate-registry.js", "validate-shard.js", "recheck-removed.js"]) {
+      assert.match(read(f), /import \{[^}]*checkCamera[^}]*\} from "\.\/src\/liveness\.js"/, f);
+    }
   });
 
-  it("uses safeHttpGet so redirect hops are re-validated (#55)", () => {
-    const src = fs.readFileSync(path.join(root, "validate-registry.js"), "utf8");
+  it("liveness uses safeHttpGet so redirect hops are re-validated (#55)", () => {
+    const src = read("src/liveness.js");
     assert.match(src, /safeHttpGet/);
-    // No blind axios auto-redirect on camera URLs
-    assert.doesNotMatch(src, /axios\.get\([^)]*maxRedirects:\s*1/);
+    assert.doesNotMatch(src, /axios\.get\(/);
+  });
+
+  it("liveness declares content-type with let so the magic-byte fallback can reassign it (#51)", () => {
+    const src = read("src/liveness.js");
+    assert.match(src, /let ct = /);
+    assert.doesNotMatch(src, /const ct = [\s\S]{0,300}ct = detected/);
+  });
+
+  it("no validator still calls the retired GitHub Models vision endpoint", () => {
+    for (const f of ["validate-registry.js", "validate-shard.js"]) {
+      assert.doesNotMatch(read(f), /models\.inference\.ai\.azure\.com/, f);
+    }
+  });
+
+  it("push-mode removal is by identity, never by diff-list index", () => {
+    const src = read("validate-registry.js");
+    assert.match(src, /rejected\.has\(allCameras\[i\]\)/);
+    assert.doesNotMatch(src, /allCameras\.splice\(i, 1\); i--/);
   });
 
   it("detectImageType recognizes JPEG when CDN content-type would lie", () => {
