@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
+import { McpServer } from "@modelcontextprotocol/server";
+import { StdioServerTransport } from "@modelcontextprotocol/server/stdio";
 import { z } from "zod";
 import fs from "fs";
 import path from "path";
@@ -169,7 +169,10 @@ export async function startServer(preloadedCameras = null) {
     };
   }
 
-  server.tool("get_snapshot", "Fetch a live image from a camera. Downloads the image to disk and returns the file path. Works on both upstream registry cameras and locally-added cameras. Use list_cameras or search_cameras first to find IDs.", {
+  const tool = (name, description, shape, fn) =>
+    server.registerTool(name, { description, ...(shape && Object.keys(shape).length ? { inputSchema: z.object(shape) } : {}) }, fn);
+
+  tool("get_snapshot", "Fetch a live image from a camera. Downloads the image to disk and returns the file path. Works on both upstream registry cameras and locally-added cameras. Use list_cameras or search_cameras first to find IDs.", {
     cam_id: z.string().describe("Camera ID (from list_cameras/search_cameras), or a direct image URL"),
   }, async ({ cam_id }) => {
     const cam = findWebcam(cam_id);
@@ -178,7 +181,7 @@ export async function startServer(preloadedCameras = null) {
     return res.error ? err(res.error, { camera: cam.name, id: cam.id }) : ok(res);
   });
 
-  server.tool("list_cameras", "Browse the camera registry. Returns cameras with id, name, city, country, location, category, coordinates, and source (upstream or local). Supports filtering by city, country, location, category, and completeness. Use limit/offset for pagination — the full registry is large. City/country aggregates are omitted by default (use cameras://stats or include_aggregates) to keep agent context small.", {
+  tool("list_cameras", "Browse the camera registry. Returns cameras with id, name, city, country, location, category, coordinates, and source (upstream or local). Supports filtering by city, country, location, category, and completeness. Use limit/offset for pagination — the full registry is large. City/country aggregates are omitted by default (use cameras://stats or include_aggregates) to keep agent context small.", {
     city: z.string().optional().describe("Filter by city name (e.g. 'London', 'New York', 'Sydney')"),
     country: z.string().optional().describe("Filter by country code or name (e.g. 'US', 'UK', 'Australia', 'JP')"),
     location: z.string().optional().describe("Filter by location string (e.g. 'Manhattan', 'Borough')"),
@@ -200,7 +203,7 @@ export async function startServer(preloadedCameras = null) {
     return ok(payload, true);
   });
 
-  server.tool("search_cameras", "Search cameras by text (inverted index). Matches against name, city, country, location, category, and id tokens. Use when looking for cameras in a specific place or of a specific type.", {
+  tool("search_cameras", "Search cameras by text (inverted index). Matches against name, city, country, location, category, and id tokens. Use when looking for cameras in a specific place or of a specific type.", {
     query: z.string().describe("Search term — matches camera name, city, country, location, and category"),
     limit: z.number().int().min(1).max(100).optional().describe("Max results to return (default 20, max 100)"),
   }, async ({ query, limit }) => {
@@ -211,7 +214,7 @@ export async function startServer(preloadedCameras = null) {
     return ok({ query, total, returned: mapped.length, cameras: mapped }, true);
   });
 
-  server.tool("get_camera_info", "Look up camera metadata by ID. Returns full details for a single camera without fetching a snapshot. Use this to check if an ID is valid or to get current metadata for a known camera.", {
+  tool("get_camera_info", "Look up camera metadata by ID. Returns full details for a single camera without fetching a snapshot. Use this to check if an ID is valid or to get current metadata for a known camera.", {
     cam_id: z.string().describe("Camera ID to look up"),
   }, async ({ cam_id }) => {
     const cam = findWebcam(cam_id);
@@ -219,7 +222,7 @@ export async function startServer(preloadedCameras = null) {
     return ok({ ...mapMeta(cam, readJson(LOG_PATH, {})), url: cam.url }, true);
   });
 
-  server.tool("nearby_cameras", "Find cameras within a geographic radius. Returns cameras sorted by distance from the given point. Use for spatial queries like 'webcams near Times Square' or 'cameras within 10km of the Opera House'.", {
+  tool("nearby_cameras", "Find cameras within a geographic radius. Returns cameras sorted by distance from the given point. Use for spatial queries like 'webcams near Times Square' or 'cameras within 10km of the Opera House'.", {
     lat: z.number().min(-90).max(90).describe("Latitude of the center point"),
     lng: z.number().min(-180).max(180).describe("Longitude of the center point"),
     radius_km: z.number().min(1).max(500).optional().describe("Search radius in kilometers (default 25, max 500)"),
@@ -233,7 +236,7 @@ export async function startServer(preloadedCameras = null) {
     return ok({ query: { lat, lng, radius_km: radius }, total: results.length, index: "bbox-v1", cameras: results }, true);
   });
 
-  server.tool("explore_cameras", "Get random cameras from the registry for discovery. Returns a surprise selection. Filter by city, country, or category to narrow the pool, or leave empty for a truly random pick.", {
+  tool("explore_cameras", "Get random cameras from the registry for discovery. Returns a surprise selection. Filter by city, country, or category to narrow the pool, or leave empty for a truly random pick.", {
     city: z.string().optional().describe("Filter pool to this city (e.g. 'Tokyo', 'Paris')"),
     country: z.string().optional().describe("Filter pool to this country (e.g. 'JP', 'France')"),
     category: z.string().optional().describe(`Filter by category: ${VALID_CATEGORIES.join(", ")}`),
@@ -251,7 +254,7 @@ export async function startServer(preloadedCameras = null) {
     return ok({ pool_size: pool.length, cameras: shuffled.slice(shuffled.length - num).map((c) => mapMeta(c, logs)) }, true);
   });
 
-  server.tool("get_snapshots", "Fetch live images from multiple cameras in one call. Returns all snapshot file paths. Use to compare several cameras at once or to monitor a set of favorites. Max 5 cameras per call.", {
+  tool("get_snapshots", "Fetch live images from multiple cameras in one call. Returns all snapshot file paths. Use to compare several cameras at once or to monitor a set of favorites. Max 5 cameras per call.", {
     cam_ids: z.array(z.string()).min(1).max(5).describe("Array of camera IDs (from list_cameras/search_cameras). Max 5."),
   }, async ({ cam_ids }) => {
     const results = [];
@@ -263,7 +266,7 @@ export async function startServer(preloadedCameras = null) {
     return ok({ requested: cam_ids.length, succeeded, failed: cam_ids.length - succeeded, snapshots: results }, true);
   });
 
-  server.tool("add_local_camera", "Add a camera to your local collection. Local cameras persist in ~/.openeagleeye/local-cameras.json and survive restarts and registry updates. They appear in list_cameras and search_cameras with source 'local'. Share upstream anytime with submit_local.", {
+  tool("add_local_camera", "Add a camera to your local collection. Local cameras persist in ~/.openeagleeye/local-cameras.json and survive restarts and registry updates. They appear in list_cameras and search_cameras with source 'local'. Share upstream anytime with submit_local.", {
     name: z.string().describe("Human-readable camera name"),
     url: z.string().url().describe("Direct image URL — must return JPEG or PNG on HTTP GET"),
     city: z.string().describe("City name (e.g. 'London', 'New York', 'Sydney')"),
@@ -298,7 +301,7 @@ export async function startServer(preloadedCameras = null) {
     return ok({ success: true, id, name: camFields.name, url: camFields.url, source: "local", auth_required: !!entry.auth?.key_required, message: "Camera added locally. Test with get_snapshot, share upstream with submit_local." });
   });
 
-  server.tool("list_local", "Show your locally-added cameras. These persist in ~/.openeagleeye/local-cameras.json and survive restarts and registry updates. They appear in list_cameras and search_cameras with source 'local'. Returns camera IDs, names, URLs, coordinates, and auth requirements.", {}, async () => {
+  tool("list_local", "Show your locally-added cameras. These persist in ~/.openeagleeye/local-cameras.json and survive restarts and registry updates. They appear in list_cameras and search_cameras with source 'local'. Returns camera IDs, names, URLs, coordinates, and auth requirements.", {}, async () => {
     if (!localCameras.length) return ok({ total: 0, cameras: [], message: "No local cameras. Use add_local_camera to add cameras." });
     return ok({
       total: localCameras.length,
@@ -310,7 +313,7 @@ export async function startServer(preloadedCameras = null) {
     }, true);
   });
 
-  server.tool("remove_local", "Delete a locally-added camera by ID. Removes it from ~/.openeagleeye/local-cameras.json and the in-memory merged view. The camera is also auto-removed from the merged list. Use after sharing upstream via submit_local, or when a URL stops working.", {
+  tool("remove_local", "Delete a locally-added camera by ID. Removes it from ~/.openeagleeye/local-cameras.json and the in-memory merged view. The camera is also auto-removed from the merged list. Use after sharing upstream via submit_local, or when a URL stops working.", {
     cam_id: z.string().describe("Local camera ID to remove (starts with 'local-')"),
   }, async ({ cam_id }) => {
     const idx = localCameras.findIndex((c) => c.id === cam_id);
@@ -322,7 +325,7 @@ export async function startServer(preloadedCameras = null) {
     return ok({ success: true, removed: { id: removed.id, name: removed.name } });
   });
 
-  server.tool("submit_local", "Share your locally-added cameras with the upstream Open Eagle Eye registry by filing a GitHub issue. Validates each camera URL, checks for duplicates, and embeds a snapshot preview. Requires the 'gh' CLI installed and authenticated (gh auth login). Your local cameras are not removed — use remove_local after they are accepted.", {}, async () => {
+  tool("submit_local", "Share your locally-added cameras with the upstream Open Eagle Eye registry by filing a GitHub issue. Validates each camera URL, checks for duplicates, and embeds a snapshot preview. Requires the 'gh' CLI installed and authenticated (gh auth login). Your local cameras are not removed — use remove_local after they are accepted.", {}, async () => {
     if (!localCameras.length) return err("No local cameras to submit. Use add_local_camera to add cameras first.");
     const authCheck = checkGhAuth();
     if (!authCheck.ok) return err(authCheck.message, { error_type: authCheck.type, fix: authCheck.fix, message: "Local cameras are saved. Fix gh CLI, then retry." });
@@ -378,7 +381,7 @@ export async function startServer(preloadedCameras = null) {
     }
   });
 
-  server.tool("report_camera", "Report a broken or low-quality camera. Files a GitHub issue with a snapshot showing the current state, and saves the report locally. If the camera is local with a broken link, it is automatically removed. Requires 'gh' CLI for GitHub issue creation.", {
+  tool("report_camera", "Report a broken or low-quality camera. Files a GitHub issue with a snapshot showing the current state, and saves the report locally. If the camera is local with a broken link, it is automatically removed. Requires 'gh' CLI for GitHub issue creation.", {
     cam_id: z.string().describe("Camera ID to report"),
     status: z.enum(["offline", "broken_link", "low_quality"]).describe("Type of issue"),
     notes: z.string().optional().describe("Additional details about the issue"),
@@ -426,7 +429,7 @@ export async function startServer(preloadedCameras = null) {
     }
   });
 
-  server.tool("check_config", "Show API key configuration status. Lists all cameras in the registry that require authentication, the provider name, whether a key is configured in ~/.openeagleeye/config.json, and the signup URL for each. Use when a snapshot fails with an API key error to see which keys are missing.", {}, async () => {
+  tool("check_config", "Show API key configuration status. Lists all cameras in the registry that require authentication, the provider name, whether a key is configured in ~/.openeagleeye/config.json, and the signup URL for each. Use when a snapshot fails with an API key error to see which keys are missing.", {}, async () => {
     const apiKeys = getUserConfig().api_keys || {};
     const status = cameras.filter((c) => c.auth?.key_required).map((c) => {
       const configKey = c.auth.config_key || c.auth.key_names?.[0];
@@ -435,7 +438,7 @@ export async function startServer(preloadedCameras = null) {
     return ok({ config_path: CONFIG_PATH, api_keys_configured: Object.keys(apiKeys).length, auth_required_cameras: status.length, cameras: status }, true);
   });
 
-  server.resource("registry-stats", "cameras://stats", async () => {
+  server.registerResource("registry-stats", "cameras://stats", { mimeType: "application/json" }, async () => {
     const logs = readJson(LOG_PATH, {});
     const health = { active: 0, suspect: 0, offline: 0 };
     for (const c of allCameras) {
@@ -453,16 +456,18 @@ export async function startServer(preloadedCameras = null) {
   });
 
   const promptMsg = (text) => ({ messages: [{ role: "user", content: { type: "text", text } }] });
-  server.prompt("discover-cameras", "Guide for finding and adding new public webcam sources to Open Eagle Eye", async () =>
+  server.registerPrompt("discover-cameras", { description: "Guide for finding and adding new public webcam sources to Open Eagle Eye" }, async () =>
     promptMsg(`Find publicly accessible webcam sources and add them to Open Eagle Eye.\n\nA valid webcam URL must return a JPEG or PNG image on a plain HTTP GET — no JavaScript rendering, no authentication, no streams.\n\n**Good sources to check:** City/state DOT traffic camera APIs, weather station webcams, ski resorts, national parks, port authorities, airport perimeters, university campuses.\n\n**To verify a URL:**\n1. \`curl -I -s URL | grep content-type\` — must return \`image/\`\n2. Fetch twice, 5 seconds apart — file size should change for live cameras\n3. Must be accessible without cookies, sessions, or CAPTCHAs\n\n**To add cameras:** \`add_local_camera\` -> test with \`get_snapshot\` -> share upstream with \`submit_local\`.\n\n**Invalid sources:** YouTube/RTSP/HLS/DASH streams, JS-rendered pages, Cloudflare/cookie-walled URLs.`)
   );
-  server.prompt("traffic-check", "Check live traffic conditions near a place using public cameras", {
-    place: z.string().describe("City, neighborhood, or landmark (e.g. 'Times Square', 'Sydney Harbour')"),
+  server.registerPrompt("traffic-check", {
+    description: "Check live traffic conditions near a place using public cameras",
+    argsSchema: z.object({ place: z.string().describe("City, neighborhood, or landmark (e.g. 'Times Square', 'Sydney Harbour')") }),
   }, async ({ place }) =>
     promptMsg(`Check live traffic / road conditions near: ${place}\n\n1. Use search_cameras or nearby_cameras (if you have lat/lng) to find highway/city cameras.\n2. Pick 1–3 cameras with good names for the area.\n3. get_snapshot (or get_snapshots) and inspect the images.\n4. Summarize congestion, weather on road, incidents, or that the feed is dark/night.\nPrefer completeness: full cameras when available.`)
   );
-  server.prompt("weather-check", "Check outdoor conditions via public weather/nature cameras", {
-    place: z.string().describe("Place name (e.g. 'Vail', 'Reykjavik', 'Queenstown')"),
+  server.registerPrompt("weather-check", {
+    description: "Check outdoor conditions via public weather/nature cameras",
+    argsSchema: z.object({ place: z.string().describe("Place name (e.g. 'Vail', 'Reykjavik', 'Queenstown')") }),
   }, async ({ place }) =>
     promptMsg(`Check outdoor weather / visibility near: ${place}\n\n1. search_cameras for the place; prefer category weather, nature, ski_resort, beach, aurora when relevant.\n2. get_snapshot on 1–2 cameras.\n3. Describe sky, precipitation, snow cover, fog, daylight — and uncertainty if night/dark.`)
   );
