@@ -200,3 +200,24 @@ export function applyRecheckResults({ cameras, log, graveyard, results, now = ne
   }
   return { cameras: nextCameras, log: nextLog, graveyard: { ...graveyard, entries: kept }, restored };
 }
+
+/**
+ * Compact .registry-state.json before it is committed. Healthy cameras (active, no
+ * failures) are omitted — readers default a missing entry to "active" — and per-run
+ * timestamps are dropped, so the nightly commit only changes when a camera's health
+ * actually changes. (Rewriting every camera's last_checked each night was ~85% of the
+ * repository's size.)
+ */
+export function compactState(log) {
+  const out = {};
+  for (const id of Object.keys(log).sort()) {
+    const e = log[id] || {};
+    const failures = e.consecutive_failures || 0;
+    const status = e.status || "active";
+    if (status === "active" && failures === 0) continue;
+    const kept = { status, consecutive_failures: failures };
+    if (e.last_failure_reason) kept.last_failure_reason = e.last_failure_reason;
+    out[id] = kept;
+  }
+  return out;
+}

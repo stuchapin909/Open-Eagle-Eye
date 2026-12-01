@@ -1,7 +1,10 @@
-name: Weekly Re-check of Removed Cameras
+name: Weekly Provider Sync + Re-check of Removed Cameras
 
-# Re-tests every camera in removed-cameras.json with the nightly liveness rules
-# and restores the ones that work again.
+# 1. Reads each provider's official camera list (sources/connectors.json) and queues
+#    new cameras into removed-cameras.json.
+# 2. Re-tests everything in removed-cameras.json with the nightly liveness rules and
+#    restores the cameras that work (new ones included).
+# 3. Fills blank city/country/timezone fields from GeoNames (CC BY 4.0), offline.
 
 on:
   schedule:
@@ -9,19 +12,19 @@ on:
   workflow_dispatch:
     inputs:
       recheck_max:
-        description: 'Max removed cameras to re-check this run'
+        description: 'Max removed/new cameras to re-check this run'
         required: false
-        default: '6000'
+        default: '8000'
 
 concurrency:
   group: parallel-validation # never overlaps the nightly validator's commit
   cancel-in-progress: false
 
 jobs:
-  recheck:
+  weekly:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     permissions:
       contents: write
 
@@ -39,18 +42,34 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Re-check removed cameras, update counts, and commit
+      - name: Sync provider camera lists
+        # A provider outage must not stop the rest of the weekly job.
+        run: node scripts/sync-providers.mjs || echo "provider sync failed; continuing with re-check"
+
+      - name: Re-check removed and new cameras
         env:
-          RECHECK_MAX: ${{ github.event.inputs.recheck_max || 6000 }}
+          RECHECK_MAX: ${{ github.event.inputs.recheck_max || 8000 }}
+        run: node recheck-removed.js
+
+      - name: Fill blank locations from GeoNames
         run: |
-          node recheck-removed.js
+          mkdir -p /tmp/geonames
+          curl -sSfL -o /tmp/geonames/cities1000.zip https://download.geonames.org/export/dump/cities1000.zip \
+            && curl -sSfL -o /tmp/geonames/countryInfo.txt https://download.geonames.org/export/dump/countryInfo.txt \
+            && unzip -oq /tmp/geonames/cities1000.zip -d /tmp/geonames \
+            && node scripts/fill-location-metadata.mjs --geonames /tmp/geonames/cities1000.txt --write \
+            || echo "GeoNames step skipped (download failed)"
+
+      - name: Update counts and commit
+        run: |
           RESTORED=$(node -e "process.stdout.write(String(require('./.recheck-summary.json').restored))")
           CHECKED=$(node -e "process.stdout.write(String(require('./.recheck-summary.json').checked))")
+          QUEUED=$(node -e "try{process.stdout.write(String(require('./.sync-summary.json').queued))}catch{process.stdout.write('0')}")
           node update-counts.js
           node scripts/build-registry-manifest.js
           git config --global user.name "registry-bot"
           git config --global user.email "bot@openeagleeye.local"
           git add cameras.json .registry-state.json removed-cameras.json README.md registry-manifest.json
-          git diff --cached --quiet || git commit -m "Re-check: restored $RESTORED of $CHECKED removed cameras"
+          git diff --cached --quiet || git commit -m "Weekly: $QUEUED new from provider feeds; restored $RESTORED of $CHECKED re-checked cameras"
           git pull --rebase origin master || true
           git push

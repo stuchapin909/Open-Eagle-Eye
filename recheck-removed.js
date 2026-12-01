@@ -16,7 +16,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { checkCamera, runWithConcurrency } from "./src/liveness.js";
-import { applyRecheckResults, pruneGraveyard, emptyGraveyard } from "./src/registry-maintenance.js";
+import { applyRecheckResults, pruneGraveyard, emptyGraveyard, compactState } from "./src/registry-maintenance.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CAMERAS_PATH = path.join(__dirname, "cameras.json");
@@ -104,7 +104,7 @@ async function main() {
   const out = applyRecheckResults({ cameras, log, graveyard: live, results, now });
 
   fs.writeFileSync(CAMERAS_PATH, JSON.stringify(out.cameras, null, 2));
-  fs.writeFileSync(LOG_PATH, JSON.stringify(out.log, null, 2));
+  fs.writeFileSync(LOG_PATH, JSON.stringify(compactState(out.log), null, 2));
   fs.writeFileSync(GRAVEYARD_PATH, JSON.stringify(out.graveyard, null, 2));
 
   const restoredByProvider = {};

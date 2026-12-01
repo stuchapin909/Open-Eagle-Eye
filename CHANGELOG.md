@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased — provider connectors]
+
+### Added
+- `scripts/sync-providers.mjs` + `sources/connectors.json`: weekly sync of 13 providers on the shared 511 platform from their official camera lists. Known cameras are matched by image URL, or — for providers that renumber cameras (Utah, Nevada, Georgia) — by an unmatched camera of the same provider within 50 m, so renumbering doesn't create duplicates. New cameras are queued through `removed-cameras.json` and only go live after passing the liveness check. Nothing is deleted or renamed by the sync.
+- Weekly workflow now runs: provider sync → re-check → GeoNames location fill → counts/manifest
+- Catalog: `us-new-england-511`, `us-alaska-511`
+
+### Changed
+- `.registry-state.json` is saved compactly: healthy cameras are omitted (readers already default to "active") and per-run timestamps are dropped. Rewriting every camera's `last_checked` each night made this file 77 MB of the repository's 91 MB history; it is now ~1 KB and only changes when a camera's health changes. Existing history is untouched.
+
 ## [Unreleased — registry quality]
 
 ### Fixed

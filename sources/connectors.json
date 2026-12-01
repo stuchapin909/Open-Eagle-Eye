@@ -1,0 +1,18 @@
+{
+  "_comment": "Providers synced weekly by scripts/sync-providers.mjs. platform 'ibi511' = the shared 511 site platform (POST /List/GetData/Cameras, images at /map/Cctv/{id}). See sources/datatables-pattern/RESEARCH.md.",
+  "providers": [
+    { "key": "fl511", "platform": "ibi511", "domain": "www.fl511.com", "source_id": "us-florida-fdot", "id_prefix": "fl", "country": "US", "region": "Florida" },
+    { "key": "511ga", "platform": "ibi511", "domain": "511ga.org", "source_id": "us-georgia-511", "id_prefix": "ga", "country": "US", "region": "Georgia" },
+    { "key": "udot", "platform": "ibi511", "domain": "udottraffic.utah.gov", "source_id": "us-utah-udot", "id_prefix": "ut", "country": "US", "region": "Utah" },
+    { "key": "511pa", "platform": "ibi511", "domain": "www.511pa.com", "source_id": "us-pennsylvania", "id_prefix": "pa", "country": "US", "region": "Pennsylvania" },
+    { "key": "az511", "platform": "ibi511", "domain": "az511.com", "source_id": "us-arizona-adot", "id_prefix": "az", "country": "US", "region": "Arizona" },
+    { "key": "nvroads", "platform": "ibi511", "domain": "www.nvroads.com", "source_id": "us-nevada-ndot", "id_prefix": "nv", "country": "US", "region": "Nevada" },
+    { "key": "511wi", "platform": "ibi511", "domain": "511wi.gov", "source_id": "us-wisconsin", "id_prefix": "wi", "country": "US", "region": "Wisconsin" },
+    { "key": "ne511", "platform": "ibi511", "domain": "newengland511.org", "source_id": "us-new-england-511", "id_prefix": "ne", "country": "US", "region": "New England" },
+    { "key": "511la", "platform": "ibi511", "domain": "511la.org", "source_id": "us-louisiana", "id_prefix": "la", "country": "US", "region": "Louisiana" },
+    { "key": "511on", "platform": "ibi511", "domain": "511on.ca", "source_id": "ca-ontario-mto", "id_prefix": "on", "country": "CA", "region": "Ontario" },
+    { "key": "511ab", "platform": "ibi511", "domain": "511.alberta.ca", "source_id": "ca-alberta-511", "id_prefix": "ab", "country": "CA", "region": "Alberta" },
+    { "key": "511ak", "platform": "ibi511", "domain": "511.alaska.gov", "source_id": "us-alaska-511", "id_prefix": "us-ak-511", "country": "US", "region": "Alaska" },
+    { "key": "drivenc", "platform": "ibi511", "domain": "www.drivenc.gov", "source_id": "us-north-carolina", "id_prefix": "nc-drivenc", "country": "US", "region": "North Carolina" }
+  ]
+}

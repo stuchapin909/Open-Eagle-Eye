@@ -128,6 +128,7 @@ A GitHub Action runs nightly at 3 AM UTC and checks every camera:
 - **Safety brake:** when many cameras from one provider (or more than 3% of the registry) fail on the same night, that looks like an outage or block, not dead cameras — those are held until they fail 7 nights in a row
 - Removed cameras are kept in `removed-cameras.json` and re-checked every Sunday; any that work again are restored automatically
 - Failures get a second try later the same night, to ride out brief timeouts
+- Every Sunday, 13 providers on the shared 511 platform (Florida, Georgia, Utah, Pennsylvania, Arizona, Nevada, Wisconsin, New England, Louisiana, Ontario, Alberta, Alaska, North Carolina — `sources/connectors.json`) are re-read from their official camera lists; new cameras go through the same checks before they are added
 - When a provider moves its feed, `scripts/import-moved-providers.mjs` re-imports it through the same checks
 
 ### Security
