@@ -1,7 +1,7 @@
 {
   "name": "openeagleeye",
   "mcpName": "io.github.stuchapin909/open-eagle-eye",
-  "version": "8.1.0",
+  "version": "8.2.0",
   "description": "Instant webcam snapshots from public cameras worldwide via MCP — designed for AI agents using the Model Context Protocol",
   "type": "module",
   "bin": {
