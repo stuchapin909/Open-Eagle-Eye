@@ -329,6 +329,9 @@ async function main() {
 
     const capped = diffCameras.length > MAX_PUSH_VALIDATIONS;
     const camerasToValidate = diffCameras.slice(0, MAX_PUSH_VALIDATIONS);
+    // Remove rejected entries by object identity after the loop. (Previously this spliced
+    // allCameras at the diff-list index, deleting unrelated cameras and re-checking the same entry.)
+    const rejected = new Set();
 
     for (let i = 0; i < camerasToValidate.length; i++) {
       const entry = camerasToValidate[i];
@@ -339,9 +342,7 @@ async function main() {
       if (schemaErrors.length > 0) {
         results.push({ id, name: entry.name, url: entry.url, status: "reject", details: `Schema: ${schemaErrors.join("; ")}` });
         log[id] = { status: "offline", notes: `Schema: ${schemaErrors.join("; ")}`, last_checked: new Date().toISOString(), consecutive_failures: MAX_CONSECUTIVE_FAILURES };
-        if (EVENT_NAME === "push" && !capped) {
-          allCameras.splice(i, 1); i--; removedCount++;
-        }
+        rejected.add(entry);
         continue;
       }
 
@@ -351,16 +352,19 @@ async function main() {
         result.status = "reject";
         results.push(result);
         log[id] = { status: "offline", notes: result.details, last_checked: new Date().toISOString(), consecutive_failures: MAX_CONSECUTIVE_FAILURES, last_failure_reason: result.details };
-        if (EVENT_NAME === "push" && !capped) {
-          allCameras.splice(i, 1); i--; removedCount++;
-        }
+        rejected.add(entry);
       } else {
         results.push(result);
         log[id] = { status: "active", last_checked: new Date().toISOString(), consecutive_failures: 0 };
       }
     }
 
-    if (EVENT_NAME === "push" && !capped) saveCameras(allCameras);
+    if (EVENT_NAME === "push" && !capped) {
+      for (let i = allCameras.length - 1; i >= 0; i--) {
+        if (rejected.has(allCameras[i])) { allCameras.splice(i, 1); removedCount++; }
+      }
+      saveCameras(allCameras);
+    }
   }
 
   saveLog(log);

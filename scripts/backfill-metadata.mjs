@@ -117,7 +117,7 @@ fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + "\n");
 console.log(JSON.stringify(report, null, 2));
 
 if (write) {
-  fs.writeFileSync(camerasPath, JSON.stringify(cameras, null, 2) + "\n");
+  fs.writeFileSync(camerasPath, JSON.stringify(cameras, null, 2));
   console.log("Wrote cameras.json");
 } else {
   console.log("(dry run — pass --write to persist cameras.json)");
