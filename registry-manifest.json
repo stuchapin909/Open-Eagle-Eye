@@ -4,7 +4,7 @@
   "content_sha256": "bf140ad35923fd72e1fb48b2fd79f926c55872e41a710c26597c1744c13ad9a4",
   "byte_size": 20605347,
   "camera_count": 40283,
-  "generated_at": "2026-12-01T05:23:19.928Z",
-  "download_url": "https://raw.githubusercontent.com/stuchapin909/Open-Eagle-Eye/self-cleaning-fixes/cameras.json",
-  "download_url_fallback": "https://media.githubusercontent.com/media/stuchapin909/Open-Eagle-Eye/self-cleaning-fixes/cameras.json"
+  "generated_at": "2026-12-01T05:33:49.099Z",
+  "download_url": "https://raw.githubusercontent.com/stuchapin909/Open-Eagle-Eye/master/cameras.json",
+  "download_url_fallback": "https://media.githubusercontent.com/media/stuchapin909/Open-Eagle-Eye/master/cameras.json"
 }
