@@ -5,7 +5,10 @@
  *
  * Only fields that are empty or "Unknown" are filled; existing values are never changed.
  *   - Cameras with coordinates: the nearest GeoNames town (population >= 1,000) within
- *     MAX_KM supplies the city, plus country and timezone when those are blank.
+ *     MAX_KM supplies the city, plus country and timezone when those are blank. With no
+ *     town that close, the timezone comes from the nearest camera of the same provider, else
+ *     from the nearest town in the same country within TZ_MAX_KM. Town lookups stay inside
+ *     the camera's country when it is known (no cross-border picks).
  *   - Cameras without coordinates: only when a part of the camera name is a country
  *     name ("La Rochelle - France") is the country filled, plus the timezone when every
  *     GeoNames town in that country shares one. Place-name lookups were tried and
@@ -23,7 +26,8 @@ import { assessCompleteness } from "../src/provenance.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CAMERAS_PATH = path.join(root, "cameras.json");
-const MAX_KM = 25;
+const MAX_KM = 25; // city: nearest town must be this close
+const TZ_MAX_KM = 150; // timezone/country only: a wider search is still reliable for remote cameras
 
 const args = process.argv.slice(2);
 const write = args.includes("--write");
@@ -70,14 +74,18 @@ function km(a, b) {
   return 2 * R * Math.asin(Math.sqrt(h));
 }
 
-function nearest(lat, lng) {
+/** Nearest town within maxKm; when cc is given, only towns in that country (avoids cross-border picks). */
+function nearest(lat, lng, maxKm = MAX_KM, cc = null) {
   let best = null;
-  let bestD = MAX_KM;
+  let bestD = maxKm;
   const la = Math.floor(lat);
   const lo = Math.floor(lng);
-  for (let dy = -1; dy <= 1; dy++) {
-    for (let dx = -1; dx <= 1; dx++) {
+  const rLat = Math.ceil(maxKm / 111);
+  const rLng = Math.min(60, Math.ceil(maxKm / (111 * Math.max(0.1, Math.cos((lat * Math.PI) / 180)))));
+  for (let dy = -rLat; dy <= rLat; dy++) {
+    for (let dx = -rLng; dx <= rLng; dx++) {
       for (const p of grid.get(`${la + dy},${lo + dx}`) || []) {
+        if (cc && p.cc !== cc) continue;
         const d = km({ lat, lng }, p);
         if (d < bestD) {
           best = p;
@@ -91,7 +99,36 @@ function nearest(lat, lng) {
 
 const blank = (v) => v == null || v === "" || v === "Unknown";
 const cameras = JSON.parse(fs.readFileSync(CAMERAS_PATH, "utf8"));
-const stats = { city: 0, country: 0, timezone: 0, countryFromName: 0, leftBlankNoCoords: 0, noTownWithin25km: 0 };
+const hostOf = (u) => {
+  try {
+    return new URL(u).host;
+  } catch {
+    return "";
+  }
+};
+/** Same-provider cameras that already have a timezone, for remote-camera timezone lookups. */
+const tzNeighbours = new Map();
+for (const c of cameras) {
+  if (blank(c.timezone) || typeof c.coordinates?.lat !== "number") continue;
+  const h = hostOf(c.url);
+  if (!tzNeighbours.has(h)) tzNeighbours.set(h, []);
+  tzNeighbours.get(h).push(c);
+}
+function nearestSameProviderTz(c, maxKm) {
+  let best = null;
+  let bestD = maxKm;
+  for (const n of tzNeighbours.get(hostOf(c.url)) || []) {
+    if (n === c) continue;
+    const d = km(c.coordinates, n.coordinates);
+    if (d < bestD) {
+      best = n;
+      bestD = d;
+    }
+  }
+  return best;
+}
+
+const stats = { city: 0, country: 0, timezone: 0, timezoneFromSameProvider: 0, timezoneFromWiderSearch: 0, countryFromName: 0, leftBlankNoCoords: 0, noTownWithin25km: 0, noTownWithin150km: 0 };
 
 for (const c of cameras) {
   if (!blank(c.city) && !blank(c.country) && !blank(c.timezone)) continue;
@@ -101,9 +138,32 @@ for (const c of cameras) {
     !(c.coordinates.lat === 0 && c.coordinates.lng === 0);
 
   if (hasCoords) {
-    const p = nearest(c.coordinates.lat, c.coordinates.lng);
+    const knownCc = blank(c.country) ? null : c.country;
+    const p = nearest(c.coordinates.lat, c.coordinates.lng, MAX_KM, knownCc);
     if (!p) {
       stats.noTownWithin25km++;
+      // Remote camera: no city. Timezone comes from the nearest camera of the same provider
+      // (same state/province), else from the nearest town in the same country within TZ_MAX_KM.
+      if (blank(c.timezone)) {
+        const n = nearestSameProviderTz(c, TZ_MAX_KM);
+        const far = n ? null : nearest(c.coordinates.lat, c.coordinates.lng, TZ_MAX_KM, knownCc);
+        if (n) {
+          c.timezone = n.timezone;
+          stats.timezone++;
+          stats.timezoneFromSameProvider++;
+        } else if (far) {
+          c.timezone = far.tz;
+          stats.timezone++;
+          stats.timezoneFromWiderSearch++;
+          if (blank(c.country)) {
+            c.country = far.cc;
+            stats.country++;
+          }
+        } else {
+          stats.noTownWithin150km++;
+        }
+      }
+      c.completeness = assessCompleteness(c);
       continue;
     }
     if (blank(c.city)) {
