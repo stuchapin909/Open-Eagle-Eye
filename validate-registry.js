@@ -21,6 +21,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { VALID_CATEGORIES } from "./src/security.js";
 import { checkCamera } from "./src/liveness.js";
+import { compactState } from "./src/registry-maintenance.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CAMERAS_PATH = path.join(__dirname, "cameras.json");
@@ -53,7 +54,7 @@ function loadLog() {
 }
 
 function saveLog(data) {
-  fs.writeFileSync(LOG_PATH, JSON.stringify(data, null, 2));
+  fs.writeFileSync(LOG_PATH, JSON.stringify(compactState(data), null, 2));
 }
 
 export function validateSchema(entry) {

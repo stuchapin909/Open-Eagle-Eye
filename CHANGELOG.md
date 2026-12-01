@@ -11,6 +11,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Weekly workflow now runs: provider sync → re-check → GeoNames location fill → counts/manifest
 - Catalog: `us-new-england-511`, `us-alaska-511`
 
+### Changed
+- `.registry-state.json` is saved compactly: healthy cameras are omitted (readers already default to "active") and per-run timestamps are dropped. Rewriting every camera's `last_checked` each night made this file 77 MB of the repository's 91 MB history; it is now ~1 KB and only changes when a camera's health changes. Existing history is untouched.
+
 ## [Unreleased — registry quality]
 
 ### Fixed

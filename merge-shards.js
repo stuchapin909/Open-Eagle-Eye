@@ -19,6 +19,7 @@ import {
   addToGraveyard,
   pruneGraveyard,
   emptyGraveyard,
+  compactState,
 } from "./src/registry-maintenance.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -103,7 +104,7 @@ function main() {
   }
 
   fs.writeFileSync(CAMERAS_PATH, JSON.stringify(out.cameras, null, 2));
-  fs.writeFileSync(LOG_PATH, JSON.stringify(prunedLog, null, 2));
+  fs.writeFileSync(LOG_PATH, JSON.stringify(compactState(prunedLog), null, 2));
   fs.writeFileSync(GRAVEYARD_PATH, JSON.stringify(nextGraveyard, null, 2));
   fs.rmSync(SHARD_RESULTS_DIR, { recursive: true, force: true });
 

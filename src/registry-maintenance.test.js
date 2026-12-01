@@ -202,3 +202,23 @@ describe("liveness.classifyImage", () => {
     assert.ok(KNOWN_PLACEHOLDER_SHA256.has("e608c39b77e5480ce13682b571638e4246ff519dd6c79402c393db5e273aab19"));
   });
 });
+
+import { compactState } from "./registry-maintenance.js";
+describe("compactState", () => {
+  test("drops healthy cameras and timestamps, keeps failures, sorted by id", () => {
+    const out = compactState({
+      b: { status: "suspect", consecutive_failures: 1, last_failure_reason: "HTTP 403", last_checked: "2026-12-01T03:00:00Z" },
+      a: { status: "active", consecutive_failures: 0, last_checked: "2026-12-01T03:00:00Z", restored_at: "x" },
+      c: { status: "held", consecutive_failures: 3, last_checked: "t" },
+    });
+    assert.deepEqual(Object.keys(out), ["b", "c"]);
+    assert.deepEqual(out.b, { status: "suspect", consecutive_failures: 1, last_failure_reason: "HTTP 403" });
+    assert.deepEqual(out.c, { status: "held", consecutive_failures: 3 });
+  });
+
+  test("same health on two nights gives byte-identical output", () => {
+    const night1 = { x: { status: "suspect", consecutive_failures: 1, last_failure_reason: "r", last_checked: "1" } };
+    const night2 = { x: { status: "suspect", consecutive_failures: 1, last_failure_reason: "r", last_checked: "2" } };
+    assert.equal(JSON.stringify(compactState(night1)), JSON.stringify(compactState(night2)));
+  });
+});
