@@ -17,7 +17,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `scripts/import-moved-providers.mjs`: re-imports 511NY (now incl. 1,076 NYC DOT cameras), Spain DGT (DATEX II feed, new image host), and DriveNC (NCDOT's replacement for the retired eapps API); old camera ids reused where matched
 - `es-dgt` source in `sources/catalog.*`
 
+### Removed
+- Vision AI re-check (GitHub Models GPT-4o-mini) from the nightly and push validators: it returned no verdict on any of the 52 failures in the last four nightly runs and only ran on cameras that had already failed. Replaced by a same-night retry and placeholder fingerprints.
+- Unused cron mode of `validate-registry.js` (the workflow only runs it on push/PR); it also removed cameras without the safety brake
+
 ### Changed
+- `validate-registry.js` (push/PR) uses the shared `src/liveness.js` rules and only comments on PRs that add or change cameras
 - `publish.yml` uses npm trusted publishing (OIDC) instead of a stored npm token
 
 ## [8.1.0] - 2026-11-30
