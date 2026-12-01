@@ -1,54 +1,23 @@
 /**
- * security.js — URL safety checks, IP validation, image detection, HTTP headers,
- * safe fetch with revalidated redirects, registry schema helpers.
+ * security.js — SSRF/IP checks, DNS pinning, image detection, headers, and unified safe HTTP/MJPEG fetch.
  */
-
 import dns from "dns/promises";
 import http from "http";
 import https from "https";
-import axios from "axios";
+import zlib from "zlib";
 
 const BLOCKED_HOSTNAMES = [
-  "metadata.google.internal",
-  "metadata.goog",
-  "169.254.169.254",
-  "metadata.amazonaws.com",
-  "100.100.100.200",
-  "fd00:ec2::254",
+  "metadata.google.internal", "metadata.goog", "169.254.169.254",
+  "metadata.amazonaws.com", "100.100.100.200", "fd00:ec2::254",
 ];
 
-/** Categories allowed in the registry (keep in sync with CONTRIBUTING.md). */
 export const VALID_CATEGORIES = [
-  "city",
-  "park",
-  "highway",
-  "airport",
-  "port",
-  "weather",
-  "nature",
-  "landmark",
-  "other",
-  // Specialty sources present in production registry
-  "beach",
-  "volcano",
-  "wildlife",
-  "aurora",
-  "ferry",
-  "dam",
-  "stadium",
-  "construction",
-  "ski_resort",
-  "traffic",
+  "city", "park", "highway", "airport", "port", "weather", "nature", "landmark", "other",
+  "beach", "volcano", "wildlife", "aurora", "ferry", "dam", "stadium", "construction", "ski_resort", "traffic",
 ];
-
-// Identify the project while remaining compatible with hotlink-sensitive CDNs.
-// See SECURITY.md — operators can recognize us in access logs.
-const PROJECT_UA =
-  "Mozilla/5.0 (compatible; OpenEagleEye/8.1; +https://github.com/stuchapin909/Open-Eagle-Eye) " +
-  "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36";
 
 const HUMAN_HEADERS = {
-  "User-Agent": PROJECT_UA,
+  "User-Agent": "Mozilla/5.0 (compatible; OpenEagleEye/8.1; +https://github.com/stuchapin909/Open-Eagle-Eye) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
   Accept: "image/jpeg,image/png,image/*;q=0.5,*/*;q=0.1",
   "Accept-Language": "en-US,en;q=0.9",
   "Cache-Control": "no-cache",
@@ -58,11 +27,8 @@ const HUMAN_HEADERS = {
   "Sec-Fetch-Site": "cross-site",
 };
 
-// Per-domain extra headers for hosts that require Referer or other special headers
 const DOMAIN_HEADERS = {
-  "webcams.transport.nsw.gov.au": {
-    Referer: "https://www.livetraffic.com/traffic-cameras",
-  },
+  "webcams.transport.nsw.gov.au": { Referer: "https://www.livetraffic.com/traffic-cameras" },
 };
 
 export function isPrivateIP(ip) {
@@ -70,203 +36,182 @@ export function isPrivateIP(ip) {
   const clean = ip.replace(/^\[|\]$/g, "").toLowerCase();
   const v4 = clean.match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/);
   if (v4) {
-    const [, a, b] = v4.map(Number);
-    if (a === 10) return true;
-    if (a === 172 && b >= 16 && b <= 31) return true;
-    if (a === 192 && b === 168) return true;
-    if (a === 127) return true;
-    if (a === 0) return true;
-    if (a === 169 && b === 254) return true;
-    if (a === 100 && b >= 64 && b <= 127) return true;
-    if (a === 198 && b === 18) return true;
-    if (a === 192 && b === 0 && Number(v4[4]) <= 2) return true;
+    const [, a, b, , d] = v4.map(Number);
+    return (
+      a === 10 || a === 127 || a === 0 ||
+      (a === 172 && b >= 16 && b <= 31) ||
+      (a === 192 && b === 168) ||
+      (a === 169 && b === 254) ||
+      (a === 100 && b >= 64 && b <= 127) ||
+      (a === 198 && b === 18) ||
+      (a === 192 && b === 0 && d <= 2)
+    );
   }
-  if (clean === "::1" || clean === "::") return true;
-  if (clean.startsWith("fc") || clean.startsWith("fd") || clean.startsWith("fe80")) return true;
+  if (clean === "::1" || clean === "::" || /^(fc|fd|fe80)/.test(clean)) return true;
   if (clean.startsWith("::ffff:")) {
     const mapped = clean.slice(7);
     if (/^\d{1,3}(\.\d{1,3}){3}$/.test(mapped)) return isPrivateIP(mapped);
-    const hexParts = mapped.match(/^([0-9a-f]{1,4}):([0-9a-f]{1,4})$/);
-    if (hexParts) {
-      const hi = parseInt(hexParts[1], 16);
-      const lo = parseInt(hexParts[2], 16);
-      return isPrivateIP(`${(hi >> 8) & 0xff}.${hi & 0xff}.${(lo >> 8) & 0xff}.${lo & 0xff}`);
-    }
-    return true;
+    const hex = mapped.match(/^([0-9a-f]{1,4}):([0-9a-f]{1,4})$/);
+    if (!hex) return true;
+    const [hi, lo] = [parseInt(hex[1], 16), parseInt(hex[2], 16)];
+    return isPrivateIP(`${(hi >> 8) & 255}.${hi & 255}.${(lo >> 8) & 255}.${lo & 255}`);
   }
   return false;
 }
 
 export async function isSafeUrl(urlStr) {
   let url;
+  try { url = new URL(urlStr); } catch { return { safe: false, reason: "Invalid URL" }; }
+  if (url.protocol !== "http:" && url.protocol !== "https:") return { safe: false, reason: `Blocked protocol: ${url.protocol}` };
+  const host = url.hostname.toLowerCase();
+  if (host === "localhost" || host === "localhost.localdomain") return { safe: false, reason: "Blocked: localhost" };
+  if (BLOCKED_HOSTNAMES.some((h) => host === h || host.endsWith("." + h))) return { safe: false, reason: "Blocked: cloud metadata endpoint" };
   try {
-    url = new URL(urlStr);
-  } catch {
-    return { safe: false, reason: "Invalid URL" };
-  }
-  if (url.protocol !== "http:" && url.protocol !== "https:") {
-    return { safe: false, reason: `Blocked protocol: ${url.protocol}` };
-  }
-  const hostname = url.hostname.toLowerCase();
-  if (hostname === "localhost" || hostname === "localhost.localdomain") {
-    return { safe: false, reason: "Blocked: localhost" };
-  }
-  if (BLOCKED_HOSTNAMES.some((h) => hostname === h || hostname.endsWith("." + h))) {
-    return { safe: false, reason: "Blocked: cloud metadata endpoint" };
-  }
-  try {
-    const rawHost = hostname.replace(/^\[|\]$/g, "");
-    if (/^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(rawHost) || rawHost.includes(":")) {
-      if (isPrivateIP(rawHost)) {
-        return { safe: false, reason: `Blocked: private/reserved IP ${hostname}` };
-      }
-      return { safe: true, resolvedIPs: [rawHost] };
+    const raw = host.replace(/^\[|\]$/g, "");
+    if (/^\d{1,3}(\.\d{1,3}){3}$/.test(raw) || raw.includes(":")) {
+      return isPrivateIP(raw) ? { safe: false, reason: `Blocked: private/reserved IP ${host}` } : { safe: true, resolvedIPs: [raw] };
     }
-    const addrs4 = await dns.resolve4(hostname).catch(() => []);
-    const addrs6 = await dns.resolve6(hostname).catch(() => []);
-    if (addrs4.length === 0 && addrs6.length === 0) {
-      return { safe: false, reason: `Cannot resolve: ${hostname}` };
-    }
-    const allAddrs = [...addrs4, ...addrs6];
-    for (const ip of allAddrs) {
-      if (isPrivateIP(ip)) {
-        return { safe: false, reason: `Blocked: ${hostname} resolves to private IP ${ip}` };
-      }
-    }
-    return { safe: true, resolvedIPs: allAddrs };
+    const addrs = [...(await dns.resolve4(host).catch(() => [])), ...(await dns.resolve6(host).catch(() => []))];
+    if (addrs.length === 0) return { safe: false, reason: `Cannot resolve: ${host}` };
+    const bad = addrs.find(isPrivateIP);
+    return bad ? { safe: false, reason: `Blocked: ${host} resolves to private IP ${bad}` } : { safe: true, resolvedIPs: addrs };
   } catch (e) {
     return { safe: false, reason: `DNS error: ${e.message.substring(0, 80)}` };
   }
 }
 
-/**
- * Build a dns.lookup-compatible function that pins to previously validated IPs
- * (prevents TOCTOU DNS rebinding between check and fetch).
- *
- * Node may call as lookup(hostname, cb) or lookup(hostname, options, cb).
- * When options.all is true (common in Node 20+/axios), callback is
- *   cb(err, [{ address, family }, ...])
- * otherwise
- *   cb(err, address, family)
- */
 export function buildPinnedLookup(resolvedIPs = []) {
   if (!resolvedIPs.length) return undefined;
   return (_hostname, opts, cb) => {
-    if (typeof opts === "function") {
-      cb = opts;
-      opts = {};
-    }
-    const family = (opts && opts.family) || 0;
-    let candidates = resolvedIPs;
-    if (family === 4) candidates = resolvedIPs.filter((a) => !a.includes(":"));
-    else if (family === 6) candidates = resolvedIPs.filter((a) => a.includes(":"));
-
-    if (candidates.length === 0) {
-      if (typeof cb === "function") cb(new Error(`No pinned IP found for family ${family}`));
-      return;
-    }
-
-    if (opts && opts.all) {
-      const list = candidates.map((address) => ({
-        address,
-        family: address.includes(":") ? 6 : 4,
-      }));
-      cb(null, list);
-      return;
-    }
-
-    const ip = candidates[0];
-    cb(null, ip, ip.includes(":") ? 6 : 4);
+    if (typeof opts === "function") [opts, cb] = [{}, opts];
+    const fam = opts?.family || 0;
+    const list = fam === 4 ? resolvedIPs.filter((a) => !a.includes(":")) : fam === 6 ? resolvedIPs.filter((a) => a.includes(":")) : resolvedIPs;
+    if (!list.length) return cb?.(new Error(`No pinned IP found for family ${fam}`));
+    if (opts?.all) return cb(null, list.map((address) => ({ address, family: address.includes(":") ? 6 : 4 })));
+    cb(null, list[0], list[0].includes(":") ? 6 : 4);
   };
 }
 
 export function getHeadersForUrl(urlStr) {
-  try {
-    const hostname = new URL(urlStr).hostname;
-    return { ...HUMAN_HEADERS, ...(DOMAIN_HEADERS[hostname] || {}) };
-  } catch {
-    return { ...HUMAN_HEADERS };
-  }
+  try { return { ...HUMAN_HEADERS, ...(DOMAIN_HEADERS[new URL(urlStr).hostname] || {}) }; } catch { return { ...HUMAN_HEADERS }; }
 }
 
-export function detectImageType(buffer) {
-  if (buffer.length < 4) return null;
-  if (buffer[0] === 0xff && buffer[1] === 0xd8 && buffer[2] === 0xff) return "image/jpeg";
-  if (buffer[0] === 0x89 && buffer[1] === 0x50 && buffer[2] === 0x4e && buffer[3] === 0x47) {
-    return "image/png";
-  }
+export function detectImageType(buf) {
+  if (buf.length < 4) return null;
+  if (buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return "image/jpeg";
+  if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) return "image/png";
   return null;
 }
 
-/**
- * Normalize heterogeneous `auth` field shapes found in the wild registry.
- * Canonical forms:
- *   - false  — no API key
- *   - { key_required, provider?, signup_url?, key_type?, key_names?, config_key?, note? }
- */
 export function normalizeAuth(auth) {
-  if (auth === false || auth == null) return false;
-  if (auth === true) {
-    // Boolean true with no config is not usable — treat as no-key
-    return false;
-  }
-  if (typeof auth !== "object") return false;
-
-  const keys = Object.keys(auth);
-  if (keys.length === 0) return false;
-
-  // Legacy: { required: false } / { required: true } without key machinery
-  if ("required" in auth && !("key_required" in auth) && !auth.provider && !auth.config_key) {
-    return false;
-  }
-
+  if (!auth || typeof auth !== "object") return false;
   const keyRequired = !!(auth.key_required || (auth.required === true && (auth.provider || auth.config_key || auth.key_names)));
-  if (!keyRequired && !auth.provider && !auth.config_key && !auth.key_names) {
-    return false;
-  }
-
   if (!keyRequired) return false;
-
-  const out = {
-    key_required: true,
-    provider: auth.provider || null,
-    signup_url: auth.signup_url || null,
-  };
-  if (auth.key_type) out.key_type = auth.key_type;
-  if (auth.key_names) out.key_names = auth.key_names;
-  if (auth.config_key) out.config_key = auth.config_key;
-  if (auth.note) out.note = auth.note;
+  const out = { key_required: true, provider: auth.provider || null, signup_url: auth.signup_url || null };
+  for (const k of ["key_type", "key_names", "config_key", "note"]) if (auth[k]) out[k] = auth[k];
   return out;
 }
 
-/**
- * Resolve a redirect Location against the current request URL.
- */
 export function resolveRedirectUrl(currentUrl, locationHeader) {
   if (!locationHeader || typeof locationHeader !== "string") return null;
-  try {
-    return new URL(locationHeader, currentUrl).toString();
-  } catch {
-    return null;
-  }
+  try { return new URL(locationHeader, currentUrl).toString(); } catch { return null; }
 }
 
-/**
- * HTTP GET with SSRF checks on the initial URL and on every redirect hop.
- * At most `maxRedirects` hops (default 1). DNS is pinned per hop.
- *
- * Returns:
- *   { ok: true, status, headers, data: Buffer, finalUrl, redirects }
- *   { ok: false, error, status? }
- */
+export async function validateRedirectTarget(currentUrl, locationHeader, { allowInsecureHttp = true } = {}) {
+  const next = resolveRedirectUrl(currentUrl, locationHeader);
+  if (!next) return { safe: false, reason: "Invalid redirect Location", url: null };
+  if (!allowInsecureHttp && new URL(next).protocol === "http:") return { safe: false, reason: "Blocked: plain HTTP disabled", url: next };
+  const safety = await isSafeUrl(next);
+  return safety.safe
+    ? { safe: true, url: next, resolvedIPs: safety.resolvedIPs || [], lookup: buildPinnedLookup(safety.resolvedIPs || []) }
+    : { safe: false, reason: safety.reason, url: next };
+}
+
+function readMjpegFrame(res, ct, onDone) {
+  const boundary = (ct.match(/boundary=([^\s;]+)/) || [])[1];
+  const boundaryBuf = boundary ? Buffer.from(`--${boundary}`) : null;
+  const SOI = Buffer.from([0xff, 0xd8, 0xff]);
+  const EOI = Buffer.from([0xff, 0xd9]);
+  let buf = Buffer.alloc(0);
+  let started = false;
+
+  res.on("data", (chunk) => {
+    buf = Buffer.concat([buf, chunk]);
+    if (!started) {
+      const start = buf.indexOf(SOI);
+      if (start >= 0) { started = true; buf = buf.subarray(start); }
+      else if (buf.length > 100000) return onDone(null);
+      else return;
+    }
+    const end = buf.indexOf(EOI, 2);
+    if (end >= 0) return onDone(buf.subarray(0, end + 2));
+    if (boundaryBuf) {
+      const bIdx = buf.indexOf(boundaryBuf, 10);
+      if (bIdx > 0) return onDone(buf.subarray(0, bIdx));
+    }
+    if (buf.length > 2 * 1024 * 1024) onDone(null);
+  });
+  res.on("end", () => {
+    const end = started ? buf.indexOf(EOI, 2) : -1;
+    onDone(end >= 0 ? buf.subarray(0, end + 2) : null);
+  });
+  res.on("error", () => onDone(null));
+}
+
+function singleHopGet(urlStr, { headers, timeout, maxContentLength, lookup, allowMjpeg }) {
+  return new Promise((resolve) => {
+    const mod = urlStr.startsWith("https:") ? https : http;
+    const agent = new mod.Agent({ ...(lookup && { lookup }), keepAlive: false });
+    let settled = false;
+    const done = (res, val) => {
+      if (settled) return;
+      settled = true;
+      res?.destroy();
+      agent.destroy();
+      resolve(val);
+    };
+    const req = mod.get(urlStr, { headers: { ...headers, Connection: "close" }, timeout, agent }, (res) => {
+      const status = res.statusCode || 0;
+      if (status >= 300 && status < 400) return done(res, { redirect: res.headers.location, status });
+      if (status < 200 || status >= 300) return done(res, { ok: false, error: `HTTP ${status}`, status });
+
+      const ct = res.headers["content-type"] || "";
+      if (allowMjpeg && (ct.includes("multipart/x-mixed-replace") || ct.includes("multipart/mixed"))) {
+        return readMjpegFrame(res, ct, (frame) =>
+          done(res, frame
+            ? { ok: true, status, headers: { ...res.headers, "content-type": "image/jpeg" }, data: frame, mjpeg: true }
+            : { ok: false, error: "MJPEG stream: could not extract a valid frame", status })
+        );
+      }
+
+      const len = parseInt(res.headers["content-length"] || "0", 10);
+      if (len > maxContentLength) return done(res, { ok: false, error: `Response too large (${len} bytes)`, status });
+
+      const enc = (res.headers["content-encoding"] || "").toLowerCase();
+      const stream = enc === "gzip" ? res.pipe(zlib.createGunzip()) : enc === "deflate" ? res.pipe(zlib.createInflate()) : res;
+      const chunks = [];
+      let size = 0;
+      stream.on("data", (chunk) => {
+        size += chunk.length;
+        if (size > maxContentLength) return done(res, { ok: false, error: `Response too large (> ${maxContentLength} bytes)`, status });
+        chunks.push(chunk);
+      });
+      stream.on("end", () => done(null, { ok: true, status, headers: res.headers, data: Buffer.concat(chunks) }));
+      stream.on("error", (e) => done(res, { ok: false, error: e.message.substring(0, 200), status }));
+    });
+    req.on("timeout", () => { req.destroy(); done(null, { ok: false, error: `timeout of ${timeout}ms exceeded`, status: 0 }); });
+    req.on("error", (e) => done(null, { ok: false, error: e.message.substring(0, 200), status: 0 }));
+  });
+}
+
 export async function safeHttpGet(urlStr, options = {}) {
   const {
     headers = getHeadersForUrl(urlStr),
     timeout = 10000,
     maxContentLength = 5 * 1024 * 1024,
     maxRedirects = 1,
-    responseType = "arraybuffer",
     allowInsecureHttp = true,
+    allowMjpeg = false,
   } = options;
 
   let currentUrl = urlStr;
@@ -276,116 +221,33 @@ export async function safeHttpGet(urlStr, options = {}) {
   for (let hop = 0; hop <= maxRedirects; hop++) {
     try {
       if (!allowInsecureHttp && new URL(currentUrl).protocol === "http:") {
-        return {
-          ok: false,
-          error: hop === 0 ? "Blocked: plain HTTP disabled" : "Redirect blocked: plain HTTP disabled",
-          status: 0,
-          redirects,
-        };
+        return { ok: false, error: hop === 0 ? "Blocked: plain HTTP disabled" : "Redirect blocked: plain HTTP disabled", status: 0, redirects };
       }
     } catch {
       return { ok: false, error: "Invalid URL", status: 0, redirects };
     }
-
     const safety = await isSafeUrl(currentUrl);
     if (!safety.safe) {
-      return {
-        ok: false,
-        error: hop === 0 ? safety.reason : `Redirect blocked: ${safety.reason}`,
-        status: 0,
-        redirects,
-      };
+      return { ok: false, error: hop === 0 ? safety.reason : `Redirect blocked: ${safety.reason}`, status: 0, redirects };
     }
 
-    const lookup = buildPinnedLookup(safety.resolvedIPs || []);
-    const axiosOpts = {
-      responseType,
-      timeout,
+    const r = await singleHopGet(currentUrl, {
       headers: hopHeaders,
+      timeout,
       maxContentLength,
-      maxBodyLength: maxContentLength,
-      maxRedirects: 0, // we handle redirects manually after re-validation
-      validateStatus: () => true, // handle 3xx ourselves
-    };
-    if (lookup) {
-      axiosOpts.httpAgent = new http.Agent({ lookup });
-      axiosOpts.httpsAgent = new https.Agent({ lookup });
-    }
-
-    let resp;
-    try {
-      resp = await axios.get(currentUrl, axiosOpts);
-    } catch (e) {
-      return {
-        ok: false,
-        error: e.message?.substring(0, 200) || "Request failed",
-        status: e.response?.status || 0,
-        redirects,
-      };
-    }
-
-    const status = resp.status;
-    if (status >= 300 && status < 400) {
-      const loc = resp.headers?.location || resp.headers?.Location;
-      const next = resolveRedirectUrl(currentUrl, loc);
-      if (!next) {
-        return { ok: false, error: "Redirect without valid Location", status, redirects };
-      }
-      if (hop >= maxRedirects) {
-        return { ok: false, error: `Too many redirects (max ${maxRedirects})`, status, redirects };
-      }
-      if (new URL(next).origin !== new URL(currentUrl).origin) {
-        hopHeaders = getHeadersForUrl(next);
-      }
-      redirects.push({ from: currentUrl, to: next, status });
+      lookup: buildPinnedLookup(safety.resolvedIPs || []),
+      allowMjpeg,
+    });
+    if ("redirect" in r) {
+      const next = resolveRedirectUrl(currentUrl, r.redirect);
+      if (!next) return { ok: false, error: "Redirect without valid Location", status: r.status, redirects };
+      if (hop >= maxRedirects) return { ok: false, error: `Too many redirects (max ${maxRedirects})`, status: r.status, redirects };
+      if (new URL(next).origin !== new URL(currentUrl).origin) hopHeaders = getHeadersForUrl(next);
+      redirects.push({ from: currentUrl, to: next, status: r.status });
       currentUrl = next;
       continue;
     }
-
-    if (status < 200 || status >= 300) {
-      return {
-        ok: false,
-        error: `HTTP ${status}`,
-        status,
-        redirects,
-      };
-    }
-
-    const data = Buffer.isBuffer(resp.data)
-      ? resp.data
-      : Buffer.from(resp.data ?? []);
-
-    return {
-      ok: true,
-      status,
-      headers: resp.headers || {},
-      data,
-      finalUrl: currentUrl,
-      redirects,
-      resolvedIPs: safety.resolvedIPs || [],
-    };
+    return r.ok ? { ...r, finalUrl: currentUrl, redirects, resolvedIPs: safety.resolvedIPs || [] } : { ...r, redirects };
   }
-
   return { ok: false, error: "Redirect loop limit exceeded", status: 0, redirects };
-}
-
-/**
- * Validate a redirect target before following (for raw http/https streams).
- * Returns { safe, url, resolvedIPs, reason?, lookup? }.
- */
-export async function validateRedirectTarget(currentUrl, locationHeader, options = {}) {
-  const { allowInsecureHttp = true } = options;
-  const next = resolveRedirectUrl(currentUrl, locationHeader);
-  if (!next) return { safe: false, reason: "Invalid redirect Location", url: null };
-  if (!allowInsecureHttp && new URL(next).protocol === "http:") {
-    return { safe: false, reason: "Blocked: plain HTTP disabled", url: next };
-  }
-  const safety = await isSafeUrl(next);
-  if (!safety.safe) return { safe: false, reason: safety.reason, url: next };
-  return {
-    safe: true,
-    url: next,
-    resolvedIPs: safety.resolvedIPs || [],
-    lookup: buildPinnedLookup(safety.resolvedIPs || []),
-  };
 }

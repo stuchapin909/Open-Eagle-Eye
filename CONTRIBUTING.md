@@ -132,7 +132,7 @@ Do **not** invent places. Allowed fill methods only:
 
 Incomplete rows may ship with a `completeness` object (`full` \| `partial` \| `minimal`). Agents can filter with `list_cameras` `completeness: "full"`.
 
-Use `node scripts/backfill-metadata.mjs` (source-derived fills only) and review `docs/backfill-report.json`.
+Use `node scripts/fill-location-metadata.mjs --report` (source-derived fills only) and review `docs/backfill-report.json`.
 
 ### Source provenance (R7)
 

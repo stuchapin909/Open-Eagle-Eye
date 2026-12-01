@@ -49,7 +49,7 @@ jobs:
       - name: Re-check removed and new cameras
         env:
           RECHECK_MAX: ${{ github.event.inputs.recheck_max || 8000 }}
-        run: node recheck-removed.js
+        run: node scripts/registry-ops.mjs recheck
 
       - name: Fill blank locations from GeoNames
         run: |
@@ -65,8 +65,8 @@ jobs:
           RESTORED=$(node -e "process.stdout.write(String(require('./.recheck-summary.json').restored))")
           CHECKED=$(node -e "process.stdout.write(String(require('./.recheck-summary.json').checked))")
           QUEUED=$(node -e "try{process.stdout.write(String(require('./.sync-summary.json').queued))}catch{process.stdout.write('0')}")
-          node update-counts.js
-          node scripts/build-registry-manifest.js
+          node scripts/registry-ops.mjs counts
+          node scripts/registry-ops.mjs manifest
           git config --global user.name "registry-bot"
           git config --global user.email "bot@openeagleeye.local"
           git add cameras.json .registry-state.json removed-cameras.json README.md registry-manifest.json

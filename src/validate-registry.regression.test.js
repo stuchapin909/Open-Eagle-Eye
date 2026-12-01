@@ -1,5 +1,5 @@
 /**
- * Regression guards for the registry validators.
+ * Regression guards for the registry validators and unified safeHttpGet.
  * Run: npm test
  */
 import { describe, it } from "node:test";
@@ -8,14 +8,17 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { detectImageType } from "./security.js";
+import { validateSchema, schemaWarnings } from "../scripts/registry-ops.mjs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => fs.readFileSync(path.join(root, f), "utf8");
 
 describe("one set of liveness rules (#51, #55)", () => {
   it("upload-time, nightly, and weekly checks all use src/liveness.js checkCamera", () => {
-    for (const f of ["validate-registry.js", "validate-shard.js", "recheck-removed.js"]) {
-      assert.match(read(f), /import \{[^}]*checkCamera[^}]*\} from "\.\/src\/liveness\.js"/, f);
+    const src = read("scripts/registry-ops.mjs");
+    assert.match(src, /import \{[^}]*checkCamera[^}]*\} from "\.\.\/src\/liveness\.js"/);
+    for (const cmd of ["cmdShard", "cmdRecheck", "cmdValidateUpload"]) {
+      assert.match(src, new RegExp(`function ${cmd}\\b`), cmd);
     }
   });
 
@@ -32,13 +35,11 @@ describe("one set of liveness rules (#51, #55)", () => {
   });
 
   it("no validator still calls the retired GitHub Models vision endpoint", () => {
-    for (const f of ["validate-registry.js", "validate-shard.js"]) {
-      assert.doesNotMatch(read(f), /models\.inference\.ai\.azure\.com/, f);
-    }
+    assert.doesNotMatch(read("scripts/registry-ops.mjs"), /models\.inference\.ai\.azure\.com/);
   });
 
   it("push-mode removal is by identity, never by diff-list index", () => {
-    const src = read("validate-registry.js");
+    const src = read("scripts/registry-ops.mjs");
     assert.match(src, /rejected\.has\(allCameras\[i\]\)/);
     assert.doesNotMatch(src, /allCameras\.splice\(i, 1\); i--/);
   });
@@ -49,7 +50,6 @@ describe("one set of liveness rules (#51, #55)", () => {
   });
 });
 
-import { validateSchema, schemaWarnings } from "../validate-registry.js";
 describe("upload-time schema", () => {
   const base = { name: "n", url: "https://x.org/a.jpg", location: "l", timezone: "America/Anchorage", coordinates: { lat: 61, lng: -150 } };
   it("a missing city is a warning, never a rejection (remote cameras have none)", () => {

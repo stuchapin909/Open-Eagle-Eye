@@ -13,12 +13,6 @@ sources/
 # CI
 .github/
 
-# Validation tooling (CI-only)
-validate-registry.js
-validate-shard.js
-merge-shards.js
-update-counts.js
-
 # Local state
 node_modules/
 node_modules.bad/
