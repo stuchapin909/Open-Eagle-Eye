@@ -469268,27 +469268,6 @@
     }
   },
   {
-    "id": "ga-13136-sml-eln",
-    "name": "GDOT-0774: SML_EL/I-75 N before SR138 MM 227.6 (Henry)",
-    "url": "https://511ga.org/map/Cctv/20546",
-    "category": "highway",
-    "location": "Henry, Georgia, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Henry",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 33.543283,
-      "lng": -84.269261
-    },
-    "source_id": "us-georgia-511",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "ga-13137-sr410w",
     "name": "GDOT-0777: SR410/US78 W at NDruidHillsRd MM 0.3 (DeKalb)",
     "url": "https://511ga.org/map/Cctv/20547",

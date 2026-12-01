@@ -43373,6 +43373,35 @@
         }
       },
       "last_reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)"
+    },
+    {
+      "id": "ga-13136-sml-eln",
+      "provider": "us-georgia-511",
+      "removed_at": "2026-12-01T20:43:07.580Z",
+      "reason": "Image too small (926 bytes)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ga-13136-sml-eln",
+        "name": "GDOT-0774: SML_EL/I-75 N before SR138 MM 227.6 (Henry)",
+        "url": "https://511ga.org/map/Cctv/20546",
+        "category": "highway",
+        "location": "Henry, Georgia, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Henry",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 33.543283,
+          "lng": -84.269261
+        },
+        "source_id": "us-georgia-511",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }

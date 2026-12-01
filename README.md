@@ -96,7 +96,7 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 ## Registry
 
 <!-- TOTAL_LINE_START -->
-~44k cameras across 41 country codes (43,854 in registry at last sync — counts refresh with the nightly validator):
+~44k cameras across 41 country codes (43,853 in registry at last sync — counts refresh with the nightly validator):
 <!-- TOTAL_LINE_END -->
 
 ![Global Coverage](docs/coverage-map.svg)
@@ -104,7 +104,7 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 <!-- COUNTRY_TABLE_START -->
 | Country | Count | Sources |
 |---|---|---|
-| US | 33,747 | State DOTs, 511 feeds, and municipal traffic cameras |
+| US | 33,746 | State DOTs, 511 feeds, and municipal traffic cameras |
 | CA | 2,320 | Ontario MTO, Alberta 511 |
 | ES | 1,947 | Public / community sources |
 | FI | 1,412 | Digitraffic weather cameras (Fintraffic) |
