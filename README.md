@@ -9,7 +9,7 @@ MCP server that gives AI agents instant access to public camera feeds worldwide.
 
 Most camera APIs require authentication, serve video streams, or hide images behind JavaScript rendering. Open Eagle Eye only indexes cameras that return a JPEG or PNG on a plain HTTP GET — the simplest possible integration. Agents don't need to render pages or decode video. They just fetch an image.
 
-The registry is self-healing. A GitHub Action runs nightly, checks every camera, retries failures before removing them, and uses vision AI to catch cameras that return error pages instead of live feeds. Dead cameras get flagged automatically.
+The registry is self-healing. A GitHub Action runs nightly, checks every camera, retries failures before removing them, and uses vision AI to catch cameras that return error pages instead of live feeds. A safety brake stops provider-wide outages from wiping whole regions, and removed cameras are re-checked weekly and restored when they come back.
 
 ## Quick start
 
@@ -122,11 +122,13 @@ Every camera has `country`, `city`, `location`, `timezone`, and `coordinates` (l
 
 ### Self-healing
 
-A GitHub Action runs nightly at 3 AM UTC:
-- Checks cameras not validated in the last 7 days, plus any flagged as suspect
-- First failure marks as suspect, second consecutive failure removes and opens a GitHub issue
+A GitHub Action runs nightly at 3 AM UTC and checks every camera:
+- A camera passes when it returns a real JPEG/PNG frame (not an HTML page, a tiny image, or a known "no image" placeholder)
+- First failure marks it suspect; a second consecutive failure removes it
+- **Safety brake:** when many cameras from one provider (or more than 3% of the registry) fail on the same night, that looks like an outage or block, not dead cameras — those are held until they fail 7 nights in a row
+- Removed cameras are kept in `removed-cameras.json` and re-checked every Sunday; any that work again are restored automatically
 - Vision AI (GPT-4o-mini via GitHub Models) catches cameras returning error pages
-- Suspect cameras that recover are cleared automatically
+- When a provider moves its feed, `scripts/import-moved-providers.mjs` re-imports it through the same checks
 
 ### Security
 

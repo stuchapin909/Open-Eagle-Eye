@@ -4,6 +4,22 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+- Nightly validator no longer wipes whole providers during outages: a **safety brake** holds cameras when more than max(25, 10%) of one provider's cameras, or more than 3% of the registry, become due for removal on the same night; held cameras are removed only after 7 consecutive failed nights. (Between April and November 2026 single nights removed all of Oregon, all of New York state, Minnesota's 403 burst, and more — about 3,850 of those cameras still worked.)
+- Liveness check rejects the 511-platform "no image" placeholder PNG, which was being counted as a live camera (~1,100 registry entries estimated by sampling)
+
+### Added
+- `removed-cameras.json`: removed cameras are kept instead of discarded; seeded from git history with every camera the nightly validator removed since March 2026
+- `recheck-removed.js` + weekly `recheck-removed.yml`: re-tests removed cameras with the nightly rules and restores those that work again
+- `src/liveness.js` (shared nightly/re-check rules) and `src/registry-maintenance.js` (brake + graveyard logic) with unit tests
+- `scripts/import-moved-providers.mjs`: re-imports 511NY (now incl. 1,076 NYC DOT cameras), Spain DGT (DATEX II feed, new image host), and DriveNC (NCDOT's replacement for the retired eapps API); old camera ids reused where matched
+- `es-dgt` source in `sources/catalog.*`
+
+### Changed
+- `publish.yml` uses npm trusted publishing (OIDC) instead of a stored npm token
+
 ## [8.1.0] - 2026-11-30
 
 ### Fixed
