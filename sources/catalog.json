@@ -161,5 +161,12 @@
     "operator": "i-traffic South Africa",
     "research": "sources/za/RESEARCH.md",
     "country": "ZA"
+  },
+  "es-dgt": {
+    "operator": "Dirección General de Tráfico (DGT)",
+    "research": "sources/es/RESEARCH.md",
+    "terms_url": "https://nap.dgt.es/",
+    "license_note": "Public traffic camera stills via DGT National Access Point (DATEX II)",
+    "country": "ES"
   }
 }

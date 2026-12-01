@@ -68,3 +68,15 @@ Standard browser User-Agent. No special headers required.
 ## Category
 
 `highway`
+
+## Update 2026-12-01: feed moved
+
+NCDOT retired the `eapps.ncdot.gov/services/traffic-prod/v1/cameras/images` API on 2026-05-27 (it now returns a JSON
+notice pointing to DriveNC.gov). Current sources:
+
+- **Camera list**: `https://www.drivenc.gov/map/mapIcons/Cameras` (993 cameras on 2026-12-01; JSON `item2[]` with
+  `itemId` and `location`)
+- **Images**: `https://www.drivenc.gov/map/Cctv/{itemId}` (JPEG). Unknown ids return a 15,136-byte "no image" PNG,
+  which `src/liveness.js` rejects by fingerprint.
+- **Names**: `https://www.drivenc.gov/tooltip/Cameras/{itemId}?lang=en` (`data-fs-title`)
+- Re-import with `node scripts/import-moved-providers.mjs --providers nc`

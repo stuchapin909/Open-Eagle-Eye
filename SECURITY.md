@@ -11,7 +11,7 @@ No. The server has multiple layers of protection:
 - **SSRF blocking** -- Private IP addresses (10.x, 172.16-31.x, 192.168.x, 127.x), cloud metadata endpoints (AWS, GCP), and non-HTTP protocols are rejected
 - **DNS rebinding protection** -- IP addresses are resolved once and pinned for the actual request, preventing a hostname from resolving to a private IP on the second lookup
 - **Content validation** -- Only `image/jpeg` and `image/png` are accepted, verified by both content-type header and file magic bytes
-- **Vision AI screening** -- On push events, GPT-4o-mini analyzes submitted images to confirm they show real webcam feeds, not error pages, ads, or logos
+- **Placeholder detection** -- Known "no image" placeholder graphics (identified by SHA-256 fingerprint in `src/liveness.js`) are rejected even though they are valid PNG/JPEG files
 
 ## Can the server access my webcam?
 

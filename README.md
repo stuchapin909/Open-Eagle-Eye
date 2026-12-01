@@ -9,7 +9,7 @@ MCP server that gives AI agents instant access to public camera feeds worldwide.
 
 Most camera APIs require authentication, serve video streams, or hide images behind JavaScript rendering. Open Eagle Eye only indexes cameras that return a JPEG or PNG on a plain HTTP GET — the simplest possible integration. Agents don't need to render pages or decode video. They just fetch an image.
 
-The registry is self-healing. A GitHub Action runs nightly, checks every camera, retries failures before removing them, and uses vision AI to catch cameras that return error pages instead of live feeds. Dead cameras get flagged automatically.
+The registry is self-healing. A GitHub Action runs nightly, checks every camera, retries failures before removing them, and rejects error pages and "no image" placeholders posing as live feeds. A safety brake stops provider-wide outages from wiping whole regions, and removed cameras are re-checked weekly and restored when they come back.
 
 ## Quick start
 
@@ -95,7 +95,7 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 ## Registry
 
 <!-- TOTAL_LINE_START -->
-~31k cameras across 40 country codes (30,724 in registry at last sync — counts refresh with the nightly validator):
+~40k cameras across 40 country codes (40,283 in registry at last sync — counts refresh with the nightly validator):
 <!-- TOTAL_LINE_END -->
 
 ![Global Coverage](docs/coverage-map.svg)
@@ -103,29 +103,32 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 <!-- COUNTRY_TABLE_START -->
 | Country | Count | Sources |
 |---|---|---|
-| US | 25,330 | State DOTs, 511 feeds, and municipal traffic cameras |
-| CA | 1,280 | Ontario MTO, Alberta 511 |
-| HK | 994 | Hong Kong Transport Department |
-| ZA | 843 | i-traffic (South Africa) |
-| FI | 610 | Digitraffic weather cameras (Fintraffic) |
+| US | 32,096 | State DOTs, 511 feeds, and municipal traffic cameras |
+| ES | 1,947 | Public / community sources |
+| CA | 1,483 | Ontario MTO, Alberta 511 |
+| FI | 1,044 | Digitraffic weather cameras (Fintraffic) |
+| ZA | 1,015 | i-traffic (South Africa) |
+| HK | 995 | Hong Kong Transport Department |
 | GB | 558 | London TfL JamCams and other UK feeds |
-| NZ | 251 | NZTA nationwide highways |
+| NZ | 258 | NZTA nationwide highways |
 | AU | 248 | Queensland DOT and other AU feeds |
-| BR | 178 | CET São Paulo urban traffic |
+| BR | 215 | CET São Paulo urban traffic |
 | JP | 105 | NEXCO East expressways |
 | SG | 90 | Singapore LTA |
-| other | 237 | Smaller sources and incomplete country codes (??, ES, CH, IT, DE, NO, FR, MT, SE, XX, RU, TW, CW, MX, TH, NL, PT, AT, KE, ZM, …) |
+| other | 229 | Smaller sources and incomplete country codes (??, CH, NO, IT, DE, FR, MT, RU, SE, XX, TW, CW, MX, TH, NL, PT, AT, KE, ZM, EC, …) |
 <!-- COUNTRY_TABLE_END -->
 
 Every camera has `country`, `city`, `location`, `timezone`, and `coordinates` (lat/lng) when the source provides them.
 
 ### Self-healing
 
-A GitHub Action runs nightly at 3 AM UTC:
-- Checks cameras not validated in the last 7 days, plus any flagged as suspect
-- First failure marks as suspect, second consecutive failure removes and opens a GitHub issue
-- Vision AI (GPT-4o-mini via GitHub Models) catches cameras returning error pages
-- Suspect cameras that recover are cleared automatically
+A GitHub Action runs nightly at 3 AM UTC and checks every camera:
+- A camera passes when it returns a real JPEG/PNG frame (not an HTML page, a tiny image, or a known "no image" placeholder)
+- First failure marks it suspect; a second consecutive failure removes it
+- **Safety brake:** when many cameras from one provider (or more than 3% of the registry) fail on the same night, that looks like an outage or block, not dead cameras — those are held until they fail 7 nights in a row
+- Removed cameras are kept in `removed-cameras.json` and re-checked every Sunday; any that work again are restored automatically
+- Failures get a second try later the same night, to ride out brief timeouts
+- When a provider moves its feed, `scripts/import-moved-providers.mjs` re-imports it through the same checks
 
 ### Security
 

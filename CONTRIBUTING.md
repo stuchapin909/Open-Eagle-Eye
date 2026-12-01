@@ -128,7 +128,7 @@ Do **not** invent places. Allowed fill methods only:
 | `city` | Source field; reverse-geocode locality; regional rollup (e.g. "Regional Queensland") | Copying `location` wholesale |
 | `timezone` | IANA from source; geo-tz from lat/lng | Hardcoding `UTC` for everything |
 | `coordinates` | Source geo only | `(0,0)` or country centroid |
-| `verified` | `true` only after URL (+ optional vision) pass | Bulk flip without evidence |
+| `verified` | `true` only after the URL passes the liveness check | Bulk flip without evidence |
 
 Incomplete rows may ship with a `completeness` object (`full` \| `partial` \| `minimal`). Agents can filter with `list_cameras` `completeness: "full"`.
 
@@ -208,7 +208,7 @@ done
 The GitHub Action runs on every push:
 - Validates schema for all new entries
 - Verifies each URL returns a valid image (HTTP status, content-type, magic bytes)
-- Uses vision AI to confirm images show real webcam feeds (not error pages, ads, or logos)
+- Rejects known "no image" placeholder graphics (same rules as the nightly validator, `src/liveness.js`)
 - Rejects invalid entries and comments on PRs with details
 - On merge, the nightly validator takes over long-term health monitoring
 

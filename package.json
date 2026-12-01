@@ -13,7 +13,10 @@
     "bench:search": "node scripts/bench-search.mjs",
     "manifest": "node scripts/build-registry-manifest.js",
     "backfill": "node scripts/backfill-metadata.mjs",
-    "counts": "node update-counts.js"
+    "counts": "node update-counts.js",
+    "coverage-map": "node scripts/generate-coverage-map.mjs",
+    "validate:new": "node scripts/validate-new-entries.js",
+    "import:moved": "node scripts/import-moved-providers.mjs"
   },
   "keywords": [
     "mcp",
