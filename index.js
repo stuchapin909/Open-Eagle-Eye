@@ -81,19 +81,19 @@ async function syncCamerasJson(localPath) {
   }
 
   const urls = [manifest.download_url, manifest.download_url_fallback].filter(Boolean);
-  let lastErr = null;
+  const errors = [];
   for (const url of urls) {
     try {
       const buf = await fetchText(url, 60000);
       const hash = sha256Buffer(buf);
       if (hash !== manifest.content_sha256) {
-        lastErr = `sha256 mismatch for ${url}: got ${hash.slice(0, 12)}… want ${manifest.content_sha256.slice(0, 12)}…`;
+        errors.push(`sha256 mismatch for ${url}: got ${hash.slice(0, 12)}… want ${manifest.content_sha256.slice(0, 12)}…`);
         continue;
       }
       // Validate JSON array non-empty before replacing cache
       const data = JSON.parse(buf.toString("utf8"));
       if (!Array.isArray(data) || data.length === 0) {
-        lastErr = "downloaded cameras.json empty or not an array";
+        errors.push(`${url}: downloaded cameras.json empty or not an array`);
         continue;
       }
       const tmp = localPath + ".tmp";
@@ -103,10 +103,10 @@ async function syncCamerasJson(localPath) {
       fs.writeFileSync(path.join(CACHE_DIR, "registry-manifest.json"), JSON.stringify(manifest, null, 2));
       return { status: "updated", manifest, count: data.length };
     } catch (e) {
-      lastErr = e.message;
+      errors.push(`${url}: ${e.message}`);
     }
   }
-  return { status: "fetch_failed", error: lastErr, manifest };
+  return { status: "fetch_failed", error: errors.join("; ") || "no download URLs in manifest", manifest };
 }
 
 async function bootstrap() {

@@ -47,5 +47,7 @@ jobs:
         run: |
           git config --global user.name "registry-bot"
           git config --global user.email "bot@openeagleeye.local"
-          git add cameras.json .registry-state.json
-          git diff --cached --quiet || (git commit -m "Validator: auto-remove invalid cameras" && git push)
+          # Keep registry-manifest.json (sha256 checked by every install) in sync with cameras.json
+          node scripts/build-registry-manifest.js
+          git add cameras.json .registry-state.json registry-manifest.json
+          git diff --cached --quiet || (git commit -m "Validator: auto-remove invalid cameras + refresh manifest" && git push)

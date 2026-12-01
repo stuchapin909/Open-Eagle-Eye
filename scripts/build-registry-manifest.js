@@ -37,6 +37,17 @@ const manifest = {
   download_url_fallback: `https://media.githubusercontent.com/media/${repo}/${branch}/cameras.json`,
 };
 
+// Leave the file untouched when cameras.json is unchanged (avoids no-op commits).
+try {
+  const prev = JSON.parse(fs.readFileSync(outPath, "utf8"));
+  if (prev.content_sha256 === sha256 && prev.download_url === manifest.download_url) {
+    console.log(`registry-manifest.json already current (sha256=${sha256.slice(0, 12)}…)`);
+    process.exit(0);
+  }
+} catch {
+  /* no previous manifest — write a new one */
+}
+
 fs.writeFileSync(outPath, JSON.stringify(manifest, null, 2) + "\n");
 console.log(
   `Wrote registry-manifest.json: ${cameras.length} cameras, sha256=${sha256.slice(0, 12)}…, ${raw.length} bytes`

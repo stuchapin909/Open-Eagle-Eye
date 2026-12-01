@@ -34,7 +34,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 - User-Agent identifies OpenEagleEye + project URL on MCP fetches while `validate-shard.js` retains its proven validator UA
-- Nightly validator also rebuilds `registry-manifest.json`
+- Nightly validator and push-triggered `validate-registry.yml` both rebuild `registry-manifest.json`, so the checksum never lags `cameras.json`; the builder skips writing when nothing changed
+- Bootstrap reports every failed download attempt instead of only the last one
+
+### Security
+- Dependencies updated: `@modelcontextprotocol/sdk` 1.28.0 → 1.32.2, `axios` 1.14.0 → 1.21.1, `zod` 4.3.6 → 4.6.7, plus `npm audit fix` for transitive packages (`proxy-addr`, `ip-address`, `hono`, `qs`); `npm audit` now reports 0 vulnerabilities
 
 ### Documentation
 - README MCP tool table documents all 13 tools plus `cameras://stats` and all 3 prompts (#53)
