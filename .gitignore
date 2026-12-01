@@ -32,3 +32,4 @@ scripts/pipeline-state.json
 .validation-summary.json
 .recheck-summary.json
 .shard-results/
+.sync-summary.json

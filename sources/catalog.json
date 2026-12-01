@@ -168,5 +168,15 @@
     "terms_url": "https://nap.dgt.es/",
     "license_note": "Public traffic camera stills via DGT National Access Point (DATEX II)",
     "country": "ES"
+  },
+  "us-new-england-511": {
+    "operator": "New England 511 (Maine, New Hampshire, Vermont DOTs)",
+    "research": "sources/us-new-england/RESEARCH.md",
+    "country": "US"
+  },
+  "us-alaska-511": {
+    "operator": "Alaska DOT&PF (511 Alaska)",
+    "research": "sources/datatables-pattern/RESEARCH.md",
+    "country": "US"
   }
 }
