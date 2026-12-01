@@ -1,6 +1,7 @@
 # Open Eagle Eye
 
 [![npm version](https://img.shields.io/npm/v/openeagleeye)](https://www.npmjs.com/package/openeagleeye)
+[![Tests](https://github.com/stuchapin909/Open-Eagle-Eye/actions/workflows/test.yml/badge.svg)](https://github.com/stuchapin909/Open-Eagle-Eye/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 MCP server that gives AI agents instant access to public camera feeds worldwide. One HTTP GET, sub-second captures, no browser automation, no stream decoding.

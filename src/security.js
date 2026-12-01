@@ -17,7 +17,7 @@ export const VALID_CATEGORIES = [
 ];
 
 const HUMAN_HEADERS = {
-  "User-Agent": "Mozilla/5.0 (compatible; OpenEagleEye/8.1; +https://github.com/stuchapin909/Open-Eagle-Eye) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
+  "User-Agent": "Mozilla/5.0 (compatible; OpenEagleEye/8.2; +https://github.com/stuchapin909/Open-Eagle-Eye) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36",
   Accept: "image/jpeg,image/png,image/*;q=0.5,*/*;q=0.1",
   "Accept-Language": "en-US,en;q=0.9",
   "Cache-Control": "no-cache",
