@@ -70835,11 +70835,6 @@
     "status": "active",
     "consecutive_failures": 0
   },
-  "nc-1857-us1-durham-rd": {
-    "last_checked": "2026-11-30T13:07:37.926Z",
-    "status": "active",
-    "consecutive_failures": 0
-  },
   "nc-1858-us1-wake-union-church-rd": {
     "last_checked": "2026-11-30T13:07:37.928Z",
     "status": "active",

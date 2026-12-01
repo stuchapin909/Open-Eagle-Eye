@@ -4,7 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [Unreleased — registry quality]
+
+### Fixed
+- Security: `cross-spawn` 7.1.2 (Dependabot #1, critical, command injection on Windows)
+- Registry metadata: 1,786 blank or "Unknown" cities filled with the nearest GeoNames town within 25 km of the camera's coordinates; 7 timezones and 3 countries filled (countries only from an explicit country name in the camera name). Entries failing the schema check: 578 → 161; "Unknown" cities: 1,394 → 18. New script: `scripts/fill-location-metadata.mjs` (offline, CC BY 4.0 attribution in README)
+- Removed 1 duplicate camera (`nc-1857-us1-durham-rd` shared its image URL with `nc-1855-nc98-durham-rd`)
+
+## [Unreleased — self-cleaning, merged #67]
 
 ### Registry
 - **30,724 → 40,283 cameras.** All 11,893 removed or re-imported candidates were re-tested from GitHub's runners with the nightly rules; 9,559 passed and were restored, 2,334 stay in `removed-cameras.json` for weekly re-checks. Largest gains: Spain DGT 1,932 · 511NY 1,820 · Oregon TripCheck 1,186 · NYC DOT 974 · North Carolina 876 (DriveNC) · Minnesota 870 · Finland 432 · Wisconsin 339 · Georgia 244 · Alberta 201
