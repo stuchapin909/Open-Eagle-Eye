@@ -4,170 +4,213 @@
     "research": "sources/uk/RESEARCH.md",
     "terms_url": "https://tfl.gov.uk/corporate/terms-and-conditions/",
     "license_note": "Public JamCam still images",
-    "country": "GB"
+    "country": "GB",
+    "timezone": "Europe/London",
+    "prefixes": ["tfl-"]
   },
   "us-nyc-dot": {
     "operator": "NYC Department of Transportation",
     "research": "sources/us-nyc/RESEARCH.md",
     "license_note": "Public traffic camera stills",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["nyc-"]
   },
   "us-florida-fdot": {
     "operator": "Florida Department of Transportation (FL511)",
     "research": "sources/us-florida/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["fl-"]
   },
   "us-georgia-511": {
     "operator": "Georgia 511",
     "research": "sources/us-georgia/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["ga-"]
   },
   "us-caltrans": {
     "operator": "Caltrans CWWP2",
     "research": "sources/us-california/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["cwwp2-", "caltrans-"]
   },
   "us-colorado-cdot": {
     "operator": "Colorado DOT CoTrip",
     "research": "sources/us-colorado/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["cdot-"]
   },
   "us-virginia-vdot": {
     "operator": "Virginia DOT",
     "research": "sources/us-virginia/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["vdot-"]
   },
   "us-washington-wsdot": {
     "operator": "Washington State DOT",
     "research": "sources/us-washington/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["wsdot-"]
   },
   "us-north-carolina": {
     "operator": "NCDOT",
     "research": "sources/us-north-carolina/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["ncdot-", "nc-"]
   },
   "us-pennsylvania": {
     "operator": "PennDOT 511PA",
     "research": "sources/us-pennsylvania/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["penndot-"]
   },
   "us-arizona-adot": {
     "operator": "Arizona DOT",
     "research": "sources/us-arizona/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["adot-"]
   },
   "us-oregon-odot": {
     "operator": "Oregon DOT",
     "research": "sources/us-oregon/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["odot-"]
   },
   "us-nevada-ndot": {
     "operator": "Nevada DOT",
     "research": "sources/us-nevada/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["ndot-"]
   },
   "us-utah-udot": {
     "operator": "Utah DOT",
     "research": "sources/us-utah/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["udot-"]
   },
   "us-wisconsin": {
     "operator": "WisDOT",
     "research": "sources/us-wisconsin/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["wisdot-"]
   },
   "us-louisiana": {
     "operator": "LADOTD",
     "research": "sources/us-louisiana/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["ladotd-"]
   },
   "us-missouri": {
     "operator": "MoDOT",
     "research": "sources/us-missouri/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["modot-"]
   },
   "us-houston-transtar": {
     "operator": "Houston TranStar",
     "research": "sources/us-texas/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["us-tx-houston-"]
   },
   "us-minnesota-mndot": {
     "operator": "Minnesota DOT",
     "research": "sources/us-minnesota/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["us-minnesota-"]
   },
   "us-ohio-its": {
     "operator": "Ohio DOT ITS cameras",
     "research": "sources/us-ohio/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["us-ohio-"]
   },
   "us-ny-511": {
     "operator": "New York 511",
     "research": "sources/us-new-york/RESEARCH.md",
-    "country": "US"
+    "country": "US",
+    "prefixes": ["ny-"]
   },
   "au-qld-dot": {
     "operator": "Queensland Department of Transport and Main Roads",
     "research": "sources/au-qld/RESEARCH.md",
-    "country": "AU"
+    "country": "AU",
+    "timezone": "Australia/Brisbane",
+    "prefixes": ["qld-"]
   },
   "nz-nzta": {
     "operator": "NZ Transport Agency",
     "research": "sources/nz/RESEARCH.md",
-    "country": "NZ"
+    "country": "NZ",
+    "timezone": "Pacific/Auckland",
+    "prefixes": ["nzta-"]
   },
   "hk-td": {
     "operator": "Hong Kong Transport Department",
     "research": "sources/hk/RESEARCH.md",
-    "country": "HK"
+    "country": "HK",
+    "timezone": "Asia/Hong_Kong",
+    "prefixes": ["hk-"]
   },
   "fi-digitraffic": {
     "operator": "Fintraffic Digitraffic",
     "research": "sources/fi/RESEARCH.md",
-    "country": "FI"
+    "country": "FI",
+    "timezone": "Europe/Helsinki",
+    "prefixes": ["fi-", "digitraffic-"]
   },
   "ca-ontario-mto": {
     "operator": "Ontario Ministry of Transportation",
     "research": "sources/ca/RESEARCH.md",
-    "country": "CA"
+    "country": "CA",
+    "prefixes": ["mto-", "511on-"]
   },
   "ca-alberta-511": {
     "operator": "Alberta 511",
     "research": "sources/ca-alberta/RESEARCH.md",
-    "country": "CA"
+    "country": "CA",
+    "prefixes": ["ab-"]
   },
   "sg-lta": {
     "operator": "Singapore Land Transport Authority",
     "research": "sources/sg/RESEARCH.md",
-    "country": "SG"
+    "country": "SG",
+    "timezone": "Asia/Singapore",
+    "prefixes": ["lta-"]
   },
   "jp-nexco-east": {
     "operator": "NEXCO East",
     "research": "sources/jp/RESEARCH.md",
-    "country": "JP"
+    "country": "JP",
+    "timezone": "Asia/Tokyo",
+    "prefixes": ["nexco-"]
   },
   "ie-tii": {
     "operator": "Transport Infrastructure Ireland",
     "research": "sources/ie/RESEARCH.md",
-    "country": "IE"
+    "country": "IE",
+    "timezone": "Europe/Dublin",
+    "prefixes": ["tii-"]
   },
   "br-cet-sp": {
     "operator": "CET São Paulo",
     "research": "sources/br/RESEARCH.md",
-    "country": "BR"
+    "country": "BR",
+    "timezone": "America/Sao_Paulo",
+    "prefixes": ["cet-"]
   },
   "za-itraffic": {
     "operator": "i-traffic South Africa",
     "research": "sources/za/RESEARCH.md",
-    "country": "ZA"
+    "country": "ZA",
+    "timezone": "Africa/Johannesburg",
+    "prefixes": ["za-", "i-traffic-"]
   },
   "es-dgt": {
     "operator": "Dirección General de Tráfico (DGT)",
     "research": "sources/es/RESEARCH.md",
     "terms_url": "https://nap.dgt.es/",
     "license_note": "Public traffic camera stills via DGT National Access Point (DATEX II)",
-    "country": "ES"
+    "country": "ES",
+    "prefixes": ["es-dgt-"]
   },
   "us-new-england-511": {
     "operator": "New England 511 (Maine, New Hampshire, Vermont DOTs)",

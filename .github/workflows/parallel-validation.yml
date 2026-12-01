@@ -41,7 +41,7 @@ jobs:
         env:
           SHARD_INDEX: ${{ matrix.shard }}
           TOTAL_SHARDS: ${{ github.event.inputs.total_shards || 8 }}
-        run: node validate-shard.js
+        run: node scripts/registry-ops.mjs shard
 
       - name: Upload shard results
         uses: actions/upload-artifact@v4
@@ -82,15 +82,15 @@ jobs:
         env:
           MAX_CONSECUTIVE_FAILURES: 2
         run: |
-          node merge-shards.js
+          node scripts/registry-ops.mjs merge
           SUMMARY=$(cat .validation-summary.json)
           REMOVED=$(echo "$SUMMARY" | node -e "const d=JSON.parse(require('fs').readFileSync('/dev/stdin','utf8'));process.stdout.write(String(d.removed))")
           PASSED=$(echo "$SUMMARY" | node -e "const d=JSON.parse(require('fs').readFileSync('/dev/stdin','utf8'));process.stdout.write(String(d.passed))")
           TOTAL=$(echo "$SUMMARY" | node -e "const d=JSON.parse(require('fs').readFileSync('/dev/stdin','utf8'));process.stdout.write(String(d.total_checked))")
           HELD=$(echo "$SUMMARY" | node -e "const d=JSON.parse(require('fs').readFileSync('/dev/stdin','utf8'));process.stdout.write(String(d.held||0))")
           echo "$SUMMARY"
-          node update-counts.js
-          node scripts/build-registry-manifest.js
+          node scripts/registry-ops.mjs counts
+          node scripts/registry-ops.mjs manifest
           git config --global user.name "registry-bot"
           git config --global user.email "bot@openeagleeye.local"
           git add cameras.json .registry-state.json removed-cameras.json README.md registry-manifest.json

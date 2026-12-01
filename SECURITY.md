@@ -71,7 +71,7 @@ For developers and security reviewers:
 | Magic byte validation | JPEG `FF D8 FF`, PNG `89 50 4E 47` |
 | Response size limit | 5MB max per snapshot |
 | Redirect limit | At most one hop; **each hop re-runs `isSafeUrl` + DNS pin** before follow (no blind axios auto-redirect) |
-| Client identity | User-Agent identifies OpenEagleEye + project URL on MCP fetches (`validate-shard.js` keeps its validator UA) |
+| Client identity | User-Agent identifies OpenEagleEye + project URL on MCP fetches (`scripts/registry-ops.mjs shard` keeps its validator UA) |
 | Registry integrity | Bootstrap verifies `registry-manifest.json` sha256 before accepting cameras.json |
 | Per-host rate limit | Token bucket on snapshot fetches (configurable in `~/.openeagleeye/config.json`) |
 | Plain HTTP | Default allowed; set `allow_insecure_http: false` to require HTTPS |

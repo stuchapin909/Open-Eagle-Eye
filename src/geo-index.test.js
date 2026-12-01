@@ -3,26 +3,16 @@ import assert from "node:assert/strict";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import {
-  encodeGeohash,
-  buildCameraIndexes,
-  queryNearby,
-  querySearch,
-  querySearchDetailed,
-  haversineKm,
-} from "./geo-index.js";
+import { buildCameraIndexes, queryNearby, querySearch, querySearchDetailed, haversineKm } from "./geo-index.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const fixture = JSON.parse(
-  fs.readFileSync(path.join(root, "testdata/cameras.fixture.json"), "utf8")
-);
+const fixture = JSON.parse(fs.readFileSync(path.join(root, "testdata/cameras.fixture.json"), "utf8"));
 
 describe("geo-index", () => {
-  it("encodes a known geohash", () => {
-    // ~ Times Square
-    const h = encodeGeohash(40.758, -73.985, 5);
-    assert.equal(typeof h, "string");
-    assert.equal(h.length, 5);
+  it("computes accurate haversine distance", () => {
+    // New York to London ≈ 5,570 km
+    const d = haversineKm(40.7128, -74.006, 51.5074, -0.1278);
+    assert.ok(d > 5500 && d < 5650, `unexpected distance ${d}`);
   });
 
   it("nearby results are within radius and sorted", () => {
@@ -63,7 +53,6 @@ describe("geo-index", () => {
   });
 
   it("nearby finds cameras at 15 km and 150 km even when a closer camera exists", () => {
-    // Regression test: old 3x3 geohash shortcut stopped scanning when 1+ camera existed nearby
     const synth = [
       { id: "near", name: "Near", category: "city", coordinates: { lat: 47.6062, lng: -122.3321 } },
       { id: "mid15", name: "Mid 15km", category: "airport", coordinates: { lat: 47.741, lng: -122.3321 } },

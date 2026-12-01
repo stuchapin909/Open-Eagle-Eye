@@ -130,7 +130,7 @@ A GitHub Action runs nightly at 3 AM UTC and checks every camera:
 - Removed cameras are kept in `removed-cameras.json` and re-checked every Sunday; any that work again are restored automatically
 - Failures get a second try later the same night, to ride out brief timeouts
 - Every Sunday, 13 providers on the shared 511 platform (Florida, Georgia, Utah, Pennsylvania, Arizona, Nevada, Wisconsin, New England, Louisiana, Ontario, Alberta, Alaska, North Carolina — `sources/connectors.json`) are re-read from their official camera lists; new cameras go through the same checks before they are added
-- When a provider moves its feed, `scripts/import-moved-providers.mjs` re-imports it through the same checks
+- When a provider moves its feed, `scripts/sync-providers.mjs --providers ny,es,nc` re-imports it through the same checks
 
 ### Security
 

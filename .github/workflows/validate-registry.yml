@@ -40,7 +40,7 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           REPO_OWNER: ${{ github.repository_owner }}
           REPO_NAME: ${{ github.event.repository.name }}
-        run: node validate-registry.js
+        run: node scripts/registry-ops.mjs validate-upload
 
       - name: Commit registry fixes (push only)
         if: github.event_name == 'push'
@@ -48,6 +48,6 @@ jobs:
           git config --global user.name "registry-bot"
           git config --global user.email "bot@openeagleeye.local"
           # Keep registry-manifest.json (sha256 checked by every install) in sync with cameras.json
-          node scripts/build-registry-manifest.js
+          node scripts/registry-ops.mjs manifest
           git add cameras.json .registry-state.json registry-manifest.json
           git diff --cached --quiet || (git commit -m "Validator: auto-remove invalid cameras + refresh manifest" && git push)
