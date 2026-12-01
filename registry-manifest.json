@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "artifact": "cameras.json",
-  "content_sha256": "6a0cb22a53efe4f89b9919de0ce0a32bc19de8f0297dee4406d6da3c7af35c7b",
-  "byte_size": 20603493,
-  "camera_count": 40282,
-  "generated_at": "2026-12-01T05:47:00.934Z",
+  "content_sha256": "eaa28725dff1d74b8a237e0585d3ae4a81820a0f5225fa8c2093c19422a230c9",
+  "byte_size": 22429635,
+  "camera_count": 43854,
+  "generated_at": "2026-12-01T06:49:02.640Z",
   "download_url": "https://raw.githubusercontent.com/stuchapin909/Open-Eagle-Eye/master/cameras.json",
   "download_url_fallback": "https://media.githubusercontent.com/media/stuchapin909/Open-Eagle-Eye/master/cameras.json"
 }
