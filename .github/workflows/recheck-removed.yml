@@ -71,5 +71,5 @@ jobs:
           git config --global user.email "bot@openeagleeye.local"
           git add cameras.json .registry-state.json removed-cameras.json README.md registry-manifest.json
           git diff --cached --quiet || git commit -m "Weekly: $QUEUED new from provider feeds; restored $RESTORED of $CHECKED re-checked cameras"
-          git pull --rebase origin master || true
+          git pull --rebase --autostash origin master
           git push
