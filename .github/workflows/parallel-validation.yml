@@ -35,7 +35,7 @@ jobs:
           node-version: '20'
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Validate shard ${{ matrix.shard }}
         env:
@@ -76,7 +76,7 @@ jobs:
           pattern: shard-*
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Merge, update counts, and commit results
         env:
@@ -95,5 +95,5 @@ jobs:
           git config --global user.email "bot@openeagleeye.local"
           git add cameras.json .registry-state.json removed-cameras.json README.md registry-manifest.json
           git diff --cached --quiet || git commit -m "Validator: parallel nightly check ($REMOVED removed, $HELD held, $PASSED/$TOTAL passed)"
-          git pull --rebase origin master || true
+          git pull --rebase --autostash origin master
           git push
