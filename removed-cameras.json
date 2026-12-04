@@ -50116,6 +50116,2465 @@
           "lng": -109.62483
         }
       }
+    },
+    {
+      "id": "ca-caltrans-d4-tvd22-i-80-sfobb-lower-deck-sterling-onramp",
+      "provider": "cwwp2.dot.ca.gov",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Security/HTTP: HTTP 500",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "auth": false,
+        "category": "highway",
+        "city": "San Francisco",
+        "country": "US",
+        "id": "ca-caltrans-d4-tvd22-i-80-sfobb-lower-deck-sterling-onramp",
+        "location": "San Francisco, CA, USA",
+        "name": "TVD22 -- I-80 : SFOBB Lower Deck Sterling Onramp ",
+        "timezone": "America/Los_Angeles",
+        "url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd22i80sfobblowerdecksterlingonramp/tvd22i80sfobblowerdecksterlingonramp.jpg",
+        "verified": true,
+        "coordinates": {
+          "lat": 37.78432,
+          "lng": -122.39341
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-376-parkway-west-westbound-5058",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-376-parkway-west-westbound-5058",
+        "name": "I-376 @ EXIT 60A (WEST US 22/US 30 WEIRTON, WV)",
+        "url": "https://www.511pa.com/map/Cctv/5058",
+        "category": "highway",
+        "location": "I-376 Parkway West, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-376 Parkway West",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.44714,
+          "lng": -80.16575
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-altoona-city-northbound-5547",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-altoona-city-northbound-5547",
+        "name": "6TH AVE @ 8TH ST",
+        "url": "https://www.511pa.com/map/Cctv/5547",
+        "category": "highway",
+        "location": "Altoona City, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Altoona City",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.51627,
+          "lng": -78.39277
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sahara-ave-eastern-ave-5177",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sahara-ave-eastern-ave-5177",
+        "name": "Sahara  Ave & Eastern Ave",
+        "url": "https://www.nvroads.com/map/Cctv/5177",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.14412,
+          "lng": -115.11902
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ga-14368-i-75n",
+      "provider": "us-georgia-511",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Image too small (926 bytes)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ga-14368-i-75n",
+        "name": "GDOT-1111: I-75 N past JodecoRd MM 223 (Henry)",
+        "url": "https://511ga.org/map/Cctv/21778",
+        "category": "highway",
+        "location": "Henry, Georgia, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Henry",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 33.491304,
+          "lng": -84.219755
+        },
+        "source_id": "us-georgia-511",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-9-2",
+      "provider": "za-itraffic",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-9-2",
+        "name": "GP CCTV N1 027B",
+        "url": "https://www.i-traffic.co.za/map/Cctv/9--2",
+        "city": "City Of Johannesburg",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -25.98028,
+          "lng": 28.12636
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-rockefeller-plaza-at-w-51-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-rockefeller-plaza-at-w-51-st",
+        "name": "Rockefeller Plaza @ W 51 St",
+        "url": "https://nyctmc.org/api/cameras/bff9cee2-1513-4af3-9838-ea7a35552049/image",
+        "category": "city",
+        "location": "Manhattan, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.75973,
+          "lng": -73.97807
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-111-us-64-new-bern-ave-i-440",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-111-us-64-new-bern-ave-i-440",
+        "name": "US 64 - New Bern Ave / I-440",
+        "url": "https://www.drivenc.gov/map/Cctv/5614",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.79477,
+          "lng": -78.58249
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-112-us-64-trawick-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-112-us-64-trawick-rd",
+        "name": "US 64 - Trawick Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5568",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.79753,
+          "lng": -78.578
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-113-us-64-new-hope-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-113-us-64-new-hope-rd",
+        "name": "US 64 - New Hope Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5567",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.7988,
+          "lng": -78.56306
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-114-us-64-rogers-ln",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-114-us-64-rogers-ln",
+        "name": "US 64 - Rogers Ln",
+        "url": "https://www.drivenc.gov/map/Cctv/5565",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.79359,
+          "lng": -78.54861
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-117-us-64-bus-knightdale-blvd-smithfield-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-117-us-64-bus-knightdale-blvd-smithfield-rd",
+        "name": "US 64 BUS (Knightdale Blvd) - Smithfield Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5566",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.79813,
+          "lng": -78.48727
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-268-i-40-wb-nc-42",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-268-i-40-wb-nc-42",
+        "name": "I-40 WB @ NC 42",
+        "url": "https://www.drivenc.gov/map/Cctv/5434",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Clayton",
+        "coordinates": {
+          "lat": 35.60701,
+          "lng": -78.56355
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-451-i-540-us-401",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-451-i-540-us-401",
+        "name": "I-540 & US 401",
+        "url": "https://www.drivenc.gov/map/Cctv/5636",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.86145,
+          "lng": -78.54872
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-453-i-540-buffalo-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-453-i-540-buffalo-rd",
+        "name": "I-540 & Buffalo Rd.",
+        "url": "https://www.drivenc.gov/map/Cctv/5640",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.8465,
+          "lng": -78.52294
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-454-i-540-old-milburnie-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-454-i-540-old-milburnie-rd",
+        "name": "I-540 & Old Milburnie Rd.",
+        "url": "https://www.drivenc.gov/map/Cctv/5641",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.82118,
+          "lng": -78.51593
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-455-i-540-us-64-bus-knightdale-blvd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-455-i-540-us-64-bus-knightdale-blvd",
+        "name": "I-540 & US 64 Bus (Knightdale Blvd)",
+        "url": "https://www.drivenc.gov/map/Cctv/5642",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.79531,
+          "lng": -78.51573
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-589-i-440-capital-blvd-us-1",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-589-i-440-capital-blvd-us-1",
+        "name": "I-440 - Capital Blvd (US-1)",
+        "url": "https://www.drivenc.gov/map/Cctv/6057",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.81418,
+          "lng": -78.6052
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-655-i-40-avent-ferry-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-655-i-40-avent-ferry-rd",
+        "name": "I-40 & Avent Ferry Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5599",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "West Raleigh",
+        "coordinates": {
+          "lat": 35.75666,
+          "lng": -78.7184
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-656-i-40-old-garner-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-656-i-40-old-garner-rd",
+        "name": "I-40 & Old Garner Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5603",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.75257,
+          "lng": -78.63081
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-657-i-440-us-64-bypass",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-657-i-440-us-64-bypass",
+        "name": "I-440 & US 64 Bypass",
+        "url": "https://www.drivenc.gov/map/Cctv/5615",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.78154,
+          "lng": -78.57302
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-660-us-64-new-hope-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-660-us-64-new-hope-rd",
+        "name": "US 64 & New Hope Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5498",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.77733,
+          "lng": -78.56044
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-661-us-64-at-neuse-river",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-661-us-64-at-neuse-river",
+        "name": "US 64 at Neuse River",
+        "url": "https://www.drivenc.gov/map/Cctv/5499",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.77263,
+          "lng": -78.53481
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-662-us-64-hodge-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-662-us-64-hodge-rd",
+        "name": "US 64 & Hodge Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5500",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.76817,
+          "lng": -78.52165
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-663-us-64-bethlehem-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-663-us-64-bethlehem-rd",
+        "name": "US 64 & Bethlehem Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5502",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.76748,
+          "lng": -78.48766
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-664-us-64-smithfield-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-664-us-64-smithfield-rd",
+        "name": "US 64 & Smithfield Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5503",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.76727,
+          "lng": -78.4655
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-665-us-64-wendell-falls-pkwy",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-665-us-64-wendell-falls-pkwy",
+        "name": "US 64 & Wendell Falls Pkwy",
+        "url": "https://www.drivenc.gov/map/Cctv/5495",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.78287,
+          "lng": -78.44161
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-666-us-64-us-64-bus-e",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-666-us-64-us-64-bus-e",
+        "name": "US 64 & US 64 Bus. E",
+        "url": "https://www.drivenc.gov/map/Cctv/5496",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.8002,
+          "lng": -78.43135
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-667-us-64-us-64-bus-w",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-667-us-64-us-64-bus-w",
+        "name": "US 64 & US 64 Bus. W",
+        "url": "https://www.drivenc.gov/map/Cctv/5497",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.80448,
+          "lng": -78.42809
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-668-us-64-edgemont-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-668-us-64-edgemont-rd",
+        "name": "US 64 & Edgemont Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5557",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Wendell",
+        "coordinates": {
+          "lat": 35.81684,
+          "lng": -78.39973
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-669-us-64-lizard-lick-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-669-us-64-lizard-lick-rd",
+        "name": "US 64 & Lizard Lick Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5558",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Wendell",
+        "coordinates": {
+          "lat": 35.82491,
+          "lng": -78.37449
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-670-us-64-at-mm-434",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-670-us-64-at-mm-434",
+        "name": "US 64 at mm 434",
+        "url": "https://www.drivenc.gov/map/Cctv/5559",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Zebulon",
+        "coordinates": {
+          "lat": 35.83521,
+          "lng": -78.34409
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-671-us-64-arendell-ave",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-671-us-64-arendell-ave",
+        "name": "US 64 & Arendell Ave",
+        "url": "https://www.drivenc.gov/map/Cctv/5560",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Zebulon",
+        "coordinates": {
+          "lat": 35.83452,
+          "lng": -78.32145
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-672-us-64-shepard-school-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-672-us-64-shepard-school-rd",
+        "name": "US 64 & Shepard School Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5561",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Zebulon",
+        "coordinates": {
+          "lat": 35.83382,
+          "lng": -78.31377
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-673-us-64-old-bunn-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-673-us-64-old-bunn-rd",
+        "name": "US 64 & Old Bunn Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5562",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Zebulon",
+        "coordinates": {
+          "lat": 35.83652,
+          "lng": -78.30149
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-674-us-264-east-of-us-64",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-674-us-264-east-of-us-64",
+        "name": "US 264 east of US 64",
+        "url": "https://www.drivenc.gov/map/Cctv/5655",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Zebulon",
+        "coordinates": {
+          "lat": 35.83344,
+          "lng": -78.29632
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1138-us70-mechanical-blvd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1138-us70-mechanical-blvd",
+        "name": "US70 @ Mechanical Blvd",
+        "url": "https://www.drivenc.gov/map/Cctv/5572",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.72498,
+          "lng": -78.64872
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1139-us-70-timber-dr",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1139-us-70-timber-dr",
+        "name": "US 70 @ Timber Dr",
+        "url": "https://www.drivenc.gov/map/Cctv/5571",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.71878,
+          "lng": -78.63815
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1140-us-70-yeargan-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1140-us-70-yeargan-rd",
+        "name": "US 70 @ Yeargan Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5573",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.71481,
+          "lng": -78.63057
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1141-us-70-vandora-springs-dr",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1141-us-70-vandora-springs-dr",
+        "name": "US 70 @ Vandora Springs Dr",
+        "url": "https://www.drivenc.gov/map/Cctv/5576",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.7108,
+          "lng": -78.62301
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1143-us-70-new-rand-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1143-us-70-new-rand-rd",
+        "name": "US 70 @ New Rand Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5578",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.70213,
+          "lng": -78.60156
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1562-i-540-capital-blvd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1562-i-540-capital-blvd",
+        "name": "I-540 @ Capital Blvd",
+        "url": "https://www.drivenc.gov/map/Cctv/5634",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Rolesville",
+        "coordinates": {
+          "lat": 35.87584,
+          "lng": -78.57695
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1576-i-540-neuse-river-bridge",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1576-i-540-neuse-river-bridge",
+        "name": "I-540 @ Neuse River Bridge",
+        "url": "https://www.drivenc.gov/map/Cctv/5638",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.85501,
+          "lng": -78.53212
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1579-us-70-auburn-knightdale-rd",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1579-us-70-auburn-knightdale-rd",
+        "name": "US 70 @ Auburn-Knightdale Rd",
+        "url": "https://www.drivenc.gov/map/Cctv/5580",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.68734,
+          "lng": -78.55015
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1786-i40-mm305",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1786-i40-mm305",
+        "name": "I40_mm305",
+        "url": "https://www.drivenc.gov/map/Cctv/5608",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.70281,
+          "lng": -78.58265
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-1833-cctv04-i40-314e",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-1833-cctv04-i40-314e",
+        "name": "CCTV04-I40-314E",
+        "url": "https://www.drivenc.gov/map/Cctv/5454",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Clayton",
+        "coordinates": {
+          "lat": 35.57789,
+          "lng": -78.57683
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-214-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-214-2",
+        "name": "GP CCTV N1 606A",
+        "url": "https://www.i-traffic.co.za/map/Cctv/214--2",
+        "city": "City Of Johannesburg",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -26.033996,
+          "lng": 28.030179
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "za-226-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-226-2",
+        "name": "GP CCTV N1 634B",
+        "url": "https://www.i-traffic.co.za/map/Cctv/226--2",
+        "city": "City Of Johannesburg",
+        "country": "ZA",
+        "location": "Ramp to Rand Show Rd (M34/M12), South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -26.25716,
+          "lng": 27.96167
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "za-229-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-229-2",
+        "name": "GP CCTV N3 320",
+        "url": "https://www.i-traffic.co.za/map/Cctv/229--2",
+        "city": "Ekurhuleni",
+        "country": "ZA",
+        "location": "M2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -26.213174,
+          "lng": 28.135745
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "za-247-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-247-2",
+        "name": "GP CCTV N1 048",
+        "url": "https://www.i-traffic.co.za/map/Cctv/247--2",
+        "city": "City Of Johannesburg",
+        "country": "ZA",
+        "location": "M1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -26.04713,
+          "lng": 28.09626
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "za-294-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-294-2",
+        "name": "GP CCTV N3 304",
+        "url": "https://www.i-traffic.co.za/map/Cctv/294--2",
+        "city": "City Of Johannesburg",
+        "country": "ZA",
+        "location": "N3, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -26.104604,
+          "lng": 28.124651
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "za-308-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-308-2",
+        "name": "GP CCTV N1 205C",
+        "url": "https://www.i-traffic.co.za/map/Cctv/308--2",
+        "city": "City Of Tshwane",
+        "country": "ZA",
+        "location": "Atterbury Rd (M11 East) Ramp to N1 South, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -25.779,
+          "lng": 28.2721
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "za-309-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-309-2",
+        "name": "GP CCTV N1 205E",
+        "url": "https://www.i-traffic.co.za/map/Cctv/309--2",
+        "city": "City Of Tshwane",
+        "country": "ZA",
+        "location": "Atterbury Rd (M11 East) Ramp to N1 South, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -25.779,
+          "lng": 28.27235
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "za-268-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-268-2",
+        "name": "GP CCTV N3 310",
+        "url": "https://www.i-traffic.co.za/map/Cctv/268--2",
+        "city": "Ekurhuleni",
+        "country": "ZA",
+        "location": "N3, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -26.15891,
+          "lng": 28.13354
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "za-319-2",
+      "provider": "www.i-traffic.co.za",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-319-2",
+        "name": "GP CCTV 208B",
+        "url": "https://www.i-traffic.co.za/map/Cctv/319--2",
+        "city": "City Of Tshwane",
+        "country": "ZA",
+        "location": "N1 at Rigel Ave, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -25.8095,
+          "lng": 28.25917
+        },
+        "verified": false,
+        "auth": false
+      }
+    },
+    {
+      "id": "ut-123564",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-123564",
+        "name": "US-191 RWIS NB @ Bassett Spring / MP 376.75, UN",
+        "url": "https://udottraffic.utah.gov/map/Cctv/123564",
+        "category": "highway",
+        "location": "Union, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Union",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.724,
+          "lng": -109.4688
+        }
+      }
+    },
+    {
+      "id": "ut-123585",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-123585",
+        "name": "SR-12 @ Milepost 97.28, GA",
+        "url": "https://udottraffic.utah.gov/map/Cctv/123585",
+        "category": "highway",
+        "location": "Grantsville, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Grantsville",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 38.01171,
+          "lng": -111.37049
+        }
+      }
+    },
+    {
+      "id": "ut-123625",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-123625",
+        "name": "SR-248 / 1040 W @ Jordanelle Pkwy / Browns Canyon Rd / 13970 N / MP 4.88, WA",
+        "url": "https://udottraffic.utah.gov/map/Cctv/123625",
+        "category": "highway",
+        "location": "Washington, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Washington",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.67715,
+          "lng": -111.4321
+        }
+      }
+    },
+    {
+      "id": "nyc-5-ave-e-58-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-5-ave-e-58-st",
+        "name": "5 Ave @ E 58 St",
+        "url": "https://nyctmc.org/api/cameras/6d3a21dd-0434-4d92-a0d1-3ca8b77297db/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.763753,
+          "lng": -73.973548
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-2-ave-72-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-2-ave-72-st",
+        "name": "2 Ave @ 72 St",
+        "url": "https://nyctmc.org/api/cameras/5674d0ea-703a-43c3-bea7-2b372d1eb00b/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.768801,
+          "lng": -73.958427
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-7-ave-43-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-7-ave-43-st",
+        "name": "7 Ave @ 43 St",
+        "url": "https://nyctmc.org/api/cameras/45cb119b-0e4a-442e-9410-b810ab8c255d/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.756691,
+          "lng": -73.986476
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-rogers-ave-montgomery-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-rogers-ave-montgomery-st",
+        "name": "Rogers Ave @ Montgomery St",
+        "url": "https://nyctmc.org/api/cameras/1b874f5c-e1c6-481d-bb85-8d7d92c1793b/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.6656,
+          "lng": -73.9536
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-5-ave-59-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-5-ave-59-st",
+        "name": "5 Ave @ 59 St",
+        "url": "https://nyctmc.org/api/cameras/b5a78bda-3ca9-4ad4-bd03-4cee70baba2d/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.764289,
+          "lng": -73.973023
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-broadway-chambers-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-broadway-chambers-st",
+        "name": "Broadway @ Chambers St",
+        "url": "https://nyctmc.org/api/cameras/0952329e-6b6f-4286-b5e3-b682eae94e52/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.714177,
+          "lng": -74.006307
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5413",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5413",
+        "name": "CCTV04-I40-311E",
+        "url": "https://www.drivenc.gov/map/Cctv/5413",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Clayton",
+        "coordinates": {
+          "lat": 35.62281,
+          "lng": -78.56731
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5444",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5444",
+        "name": "CCTV04-I40-313W_CLEVELAND",
+        "url": "https://www.drivenc.gov/map/Cctv/5444",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Clayton",
+        "coordinates": {
+          "lat": 35.59745,
+          "lng": -78.56483
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5564",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5564",
+        "name": "CCTV05-US64BUS-W_OLDMILBURNIE",
+        "url": "https://www.drivenc.gov/map/Cctv/5564",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.796,
+          "lng": -78.53459
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5569",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5569",
+        "name": "CCTV05-US70-309W_WILMINGTON",
+        "url": "https://www.drivenc.gov/map/Cctv/5569",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.74097,
+          "lng": -78.64898
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5577",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5577",
+        "name": "CCTV05-US70-314E_WHITEOAK",
+        "url": "https://www.drivenc.gov/map/Cctv/5577",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.69622,
+          "lng": -78.5848
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5579",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5579",
+        "name": "CCTV05-US70BUS_GUY",
+        "url": "https://www.drivenc.gov/map/Cctv/5579",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Clayton",
+        "coordinates": {
+          "lat": 35.67652,
+          "lng": -78.52109
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5601",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5601",
+        "name": "CCTV05-I40-297W_LAKEWHEELER",
+        "url": "https://www.drivenc.gov/map/Cctv/5601",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.75775,
+          "lng": -78.66476
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5602",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5602",
+        "name": "CCTV05-I40-298E_US70",
+        "url": "https://www.drivenc.gov/map/Cctv/5602",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.75247,
+          "lng": -78.64949
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5604",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5604",
+        "name": "CCTV05-I40-300.5W_I440",
+        "url": "https://www.drivenc.gov/map/Cctv/5604",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.7532,
+          "lng": -78.5959
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5607",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5607",
+        "name": "CCTV05-I40-303W_JONESSAUSAGE",
+        "url": "https://www.drivenc.gov/map/Cctv/5607",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.72249,
+          "lng": -78.58421
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5609",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5609",
+        "name": "CCTV05-I40-306W_US70BUS",
+        "url": "https://www.drivenc.gov/map/Cctv/5609",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.69503,
+          "lng": -78.57488
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5610",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5610",
+        "name": "CCTV05-I40-307.5E_WHITEOAK",
+        "url": "https://www.drivenc.gov/map/Cctv/5610",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.66545,
+          "lng": -78.56401
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5611",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5611",
+        "name": "CCTV05-I40-307W",
+        "url": "https://www.drivenc.gov/map/Cctv/5611",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Garner",
+        "coordinates": {
+          "lat": 35.6772,
+          "lng": -78.56404
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5613",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5613",
+        "name": "CCTV05-I440-12E_YONKERS",
+        "url": "https://www.drivenc.gov/map/Cctv/5613",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.80494,
+          "lng": -78.59665
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5618",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5618",
+        "name": "CCTV05-I440-16.5W_SUNNYBROOK",
+        "url": "https://www.drivenc.gov/map/Cctv/5618",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Raleigh",
+        "coordinates": {
+          "lat": 35.7533,
+          "lng": -78.5848
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5635",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5635",
+        "name": "CCTV05-I540-17W_TRIANGLETOWN",
+        "url": "https://www.drivenc.gov/map/Cctv/5635",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Rolesville",
+        "coordinates": {
+          "lat": 35.87372,
+          "lng": -78.56775
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5643",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5643",
+        "name": "CCTV05-I540-25M_OLDFAISON",
+        "url": "https://www.drivenc.gov/map/Cctv/5643",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.77289,
+          "lng": -78.50665
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5674",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5674",
+        "name": "D06-PCCTV-I-6064-03 (I-95 N MM",
+        "url": "https://www.drivenc.gov/map/Cctv/5674",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Fairmont",
+        "coordinates": {
+          "lat": 34.57864,
+          "lng": -79.14752
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5687",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5687",
+        "name": "CCTV06-I95-25M_US301",
+        "url": "https://www.drivenc.gov/map/Cctv/5687",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Saint Pauls",
+        "coordinates": {
+          "lat": 34.720053,
+          "lng": -78.997651
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-6011",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-6011",
+        "name": "CCTV05-US64BUS_FIRST",
+        "url": "https://www.drivenc.gov/map/Cctv/6011",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.79905,
+          "lng": -78.47473
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-6012",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-6012",
+        "name": "CCTV05-US64BUS_PARKSIDE",
+        "url": "https://www.drivenc.gov/map/Cctv/6012",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.79861,
+          "lng": -78.49523
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-6014",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-6014",
+        "name": "CCTV05-US64BUS_HODGE",
+        "url": "https://www.drivenc.gov/map/Cctv/6014",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Knightdale",
+        "coordinates": {
+          "lat": 35.79526,
+          "lng": -78.52062
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-6042",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-04T04:04:44.618Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-6042",
+        "name": "CCTV06-I295-34W_US301",
+        "url": "https://www.drivenc.gov/map/Cctv/6042",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Eastover",
+        "coordinates": {
+          "lat": 35.12482,
+          "lng": -78.7603
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }
