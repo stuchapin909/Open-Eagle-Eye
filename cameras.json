@@ -192127,27 +192127,6 @@
     }
   },
   {
-    "id": "fl-386-1824n-75-s-o-sumter-blvd-m182",
-    "name": "1824N_75_S/O_SUMTER_BLVD_M182",
-    "url": "https://www.fl511.com/map/Cctv/386",
-    "category": "highway",
-    "location": "Sarasota, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Sarasota",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 27.09975,
-      "lng": -82.203
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "fl-387-1519n-75-s-o-tuckers-grd-m151",
     "name": "1519N_75_S/O_Tuckers_Grd_M151",
     "url": "https://www.fl511.com/map/Cctv/387",
@@ -196403,48 +196382,6 @@
     "coordinates": {
       "lat": 29.484436,
       "lng": -82.283992
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-675-i-4-mm-62-9-wb",
-    "name": "I-4 @ MM 62.9 WB",
-    "url": "https://www.fl511.com/map/Cctv/675",
-    "category": "highway",
-    "location": "Osceola, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Osceola",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 28.319239,
-      "lng": -81.559064
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-676-i-4-mm-63-2-m",
-    "name": "I-4 @ MM 63.2 M",
-    "url": "https://www.fl511.com/map/Cctv/676",
-    "category": "highway",
-    "location": "Osceola, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Osceola",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 28.322371,
-      "lng": -81.555078
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -203803,27 +203740,6 @@
     }
   },
   {
-    "id": "fl-1165-i-4-mm-107-4-eb",
-    "name": "I-4 @ MM 107.4 EB",
-    "url": "https://www.fl511.com/map/Cctv/1165",
-    "category": "highway",
-    "location": "Volusia, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Volusia",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 28.865891,
-      "lng": -81.285481
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "fl-1167-i-4-mm-125-4-eb",
     "name": "I-4 @ MM 125.4 EB",
     "url": "https://www.fl511.com/map/Cctv/1167",
@@ -205496,27 +205412,6 @@
     "coordinates": {
       "lat": 30.232833,
       "lng": -82.290722
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-1286-i-10-wb-e-of-us-17",
-    "name": "I-10 WB E of US-17",
-    "url": "https://www.fl511.com/map/Cctv/1286",
-    "category": "highway",
-    "location": "Duval, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Duval",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 30.32184,
-      "lng": -81.694915
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -402959,26 +402854,6 @@
     "coordinates": {
       "lat": 42.95439,
       "lng": -71.403443
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "ne-nh-i-89-so-1412",
-    "name": "89 S, MM 20.2",
-    "url": "https://newengland511.org/map/Cctv/1412",
-    "category": "highway",
-    "location": "89 S, MM 20.2, New Hampshire",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "New Hampshire",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 43.291855,
-      "lng": -71.838514
     },
     "completeness": {
       "level": "full",
@@ -830900,27 +830775,6 @@
     "coordinates": {
       "lat": 27.958227,
       "lng": -82.539263
-    },
-    "source_id": "us-florida-fdot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-5804-ipv-us441007-brw-n59ter-sb",
-    "name": "IPV-US441007-BRW-N59TER-SB",
-    "url": "https://www.fl511.com/map/Cctv/5804",
-    "category": "highway",
-    "location": "US-441, Broward, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "West Hollywood",
-    "coordinates": {
-      "lat": 26.035238,
-      "lng": -80.208734
     },
     "source_id": "us-florida-fdot",
     "verified": true,
