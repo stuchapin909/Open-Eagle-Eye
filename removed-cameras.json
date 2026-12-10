@@ -70263,6 +70263,549 @@
           "missing": []
         }
       }
+    },
+    {
+      "id": "fl-763-i-95-mm-244-nb",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-763-i-95-mm-244-nb",
+        "name": "I-95 @ MM 244 NB",
+        "url": "https://www.fl511.com/map/Cctv/763",
+        "category": "highway",
+        "location": "Volusia, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Volusia",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 28.95333,
+          "lng": -80.9473
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-2070-hollywood-blvd-west-of-n-35th-avenue",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-2070-hollywood-blvd-west-of-n-35th-avenue",
+        "name": "Hollywood Blvd west of N 35th Avenue",
+        "url": "https://www.fl511.com/map/Cctv/2070",
+        "category": "highway",
+        "location": "Broward, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Broward",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 26.010742,
+          "lng": -80.182148
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-2689-i-275-median-at-54th-ave-s",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-2689-i-275-median-at-54th-ave-s",
+        "name": "I-275 median at 54th Ave S",
+        "url": "https://www.fl511.com/map/Cctv/2689",
+        "category": "highway",
+        "location": "Pinellas, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Pinellas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 27.718955,
+          "lng": -82.678242
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3066-tpke-mm-241-5",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3066-tpke-mm-241-5",
+        "name": "Tpke MM 241.5",
+        "url": "https://www.fl511.com/map/Cctv/3066",
+        "category": "highway",
+        "location": "Osceola, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Osceola",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 28.251015,
+          "lng": -81.329383
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3117-sr-869-s-at-mm-8-9",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3117-sr-869-s-at-mm-8-9",
+        "name": "SR-869 S at MM 8.9",
+        "url": "https://www.fl511.com/map/Cctv/3117",
+        "category": "highway",
+        "location": "Broward, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Broward",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 26.242077,
+          "lng": -80.297462
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-4229-vcam-lejuene",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-4229-vcam-lejuene",
+        "name": "(VCAM) Lejuene",
+        "url": "https://www.fl511.com/map/Cctv/4229",
+        "category": "highway",
+        "location": "Miami-Dade, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Miami-Dade",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 25.781884,
+          "lng": -80.263645
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-5551-sa-us41-albee-rd-1052-882",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-5551-sa-us41-albee-rd-1052-882",
+        "name": "SA US41 @ Albee Rd 1052/882",
+        "url": "https://www.fl511.com/map/Cctv/5550",
+        "category": "highway",
+        "location": "Sarasota, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Sarasota",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 27.124614,
+          "lng": -82.453777
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-28-northbound-5349",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-28-northbound-5349",
+        "name": "28N @ Hulton Bridge",
+        "url": "https://www.511pa.com/map/Cctv/5349",
+        "category": "highway",
+        "location": "PA 28, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 28",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.529293,
+          "lng": -79.850519
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-28-southbound-5350",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-28-southbound-5350",
+        "name": "28S @ Cheswick",
+        "url": "https://www.511pa.com/map/Cctv/5350",
+        "category": "highway",
+        "location": "PA 28, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 28",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.555895,
+          "lng": -79.812301
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-28-northbound-5351",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-28-northbound-5351",
+        "name": "28N @ Butler Road",
+        "url": "https://www.511pa.com/map/Cctv/5351",
+        "category": "highway",
+        "location": "PA 28, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 28",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.558999,
+          "lng": -79.802423
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-28-southbound-5586",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-28-southbound-5586",
+        "name": "28S @ Creighton",
+        "url": "https://www.511pa.com/map/Cctv/5586",
+        "category": "highway",
+        "location": "PA 28, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 28",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.587286,
+          "lng": -79.777631
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-79-southbound-5740",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-79-southbound-5740",
+        "name": "I-79 @ MM 155",
+        "url": "https://www.511pa.com/map/Cctv/5740",
+        "category": "highway",
+        "location": "I-79, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-79",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 41.731407,
+          "lng": -80.20442
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-28-southbound-5870",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-28-southbound-5870",
+        "name": "28S @ Pittsburgh Mills Mall",
+        "url": "https://www.511pa.com/map/Cctv/5870",
+        "category": "highway",
+        "location": "PA 28, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 28",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.56907,
+          "lng": -79.798007
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "az-962",
+      "provider": "az511.com",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "az-962",
+        "name": "SR-101 EB 27.10 @E of 7th St",
+        "url": "https://az511.com/map/Cctv/1021",
+        "category": "highway",
+        "location": "Phoenix, Maricopa, Arizona, United States",
+        "timezone": "America/Phoenix",
+        "country": "US",
+        "city": "Phoenix",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 33.668816,
+          "lng": -112.050554
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-37-4",
+      "provider": "za-itraffic",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-37-4",
+        "name": "WC CCTV R300 311",
+        "url": "https://www.i-traffic.co.za/map/Cctv/37--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "R300, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.906332,
+          "lng": 18.673499
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ga-13007-i-20w",
+      "provider": "us-georgia-511",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ga-13007-i-20w",
+        "name": "GDOT-0319: I-20 W at SixFlagsPkwy MM 47.2 (Cobb)",
+        "url": "https://511ga.org/map/Cctv/20417",
+        "category": "highway",
+        "location": "Cobb, Georgia, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Cobb",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 33.773008,
+          "lng": -84.551445
+        },
+        "source_id": "us-georgia-511",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-ak-511-57",
+      "provider": "511.alaska.gov",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-ak-511-57",
+        "name": "Mitkof Highway @ Banana Point 27.4",
+        "url": "https://511.alaska.gov/map/Cctv/268",
+        "category": "highway",
+        "location": "Mitkof Highway @ Banana Point 27.4, Alaska, USA",
+        "timezone": "America/Anchorage",
+        "country": "US",
+        "city": "Petersburg",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 56.55018,
+          "lng": -132.65496
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-drivenc-5494",
+      "provider": "us-north-carolina",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-drivenc-5494",
+        "name": "CCTV05-I85-231S_WLMCT",
+        "url": "https://www.drivenc.gov/map/Cctv/5494",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Norlina",
+        "coordinates": {
+          "lat": 36.51341,
+          "lng": -78.20708
+        },
+        "source_id": "us-north-carolina",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-5694-cot-322-florida-columbus",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-10T17:55:07.781Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-5694-cot-322-florida-columbus",
+        "name": "CoT 322 Florida @ Columbus",
+        "url": "https://www.fl511.com/map/Cctv/5694",
+        "category": "highway",
+        "location": "for City of Tampa cameras, Hillsborough, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Tampa",
+        "coordinates": {
+          "lat": 27.966982,
+          "lng": -82.459377
+        },
+        "source_id": "us-florida-fdot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }
