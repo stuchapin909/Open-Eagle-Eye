@@ -190006,27 +190006,6 @@
     }
   },
   {
-    "id": "fl-155-1361s-75-at-colonial",
-    "name": "1361S_75_At_Colonial",
-    "url": "https://www.fl511.com/map/Cctv/155",
-    "category": "highway",
-    "location": "Lee, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Lee",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 26.612414,
-      "lng": -81.803448
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "fl-272-1895n-75-s-o-south-moon-dr-m189",
     "name": "1895N_75_S/O_SOUTH_MOON_DR_M189",
     "url": "https://www.fl511.com/map/Cctv/272",
@@ -199763,27 +199742,6 @@
     "coordinates": {
       "lat": 28.636756,
       "lng": -81.359487
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-892-us-17-92-at-fairbanks",
-    "name": "US-17/92 at Fairbanks",
-    "url": "https://www.fl511.com/map/Cctv/892",
-    "category": "highway",
-    "location": "Orange, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Orange",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 28.593188,
-      "lng": -81.361312
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -217537,27 +217495,6 @@
     }
   },
   {
-    "id": "fl-1951-i-95-n-of-boynton",
-    "name": "I-95 N of Boynton",
-    "url": "https://www.fl511.com/map/Cctv/1951",
-    "category": "highway",
-    "location": "Palm Beach, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Palm Beach",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 26.538532,
-      "lng": -80.072771
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "fl-1952-i-95-n-of-gateway",
     "name": "I-95 N of Gateway",
     "url": "https://www.fl511.com/map/Cctv/1952",
@@ -224921,27 +224858,6 @@
     "coordinates": {
       "lat": 27.792307,
       "lng": -82.335216
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-2348-sr-60-spuce-to-sr-589",
-    "name": "SR-60 / Spuce to SR-589",
-    "url": "https://www.fl511.com/map/Cctv/2348",
-    "category": "highway",
-    "location": "Hillsborough, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Hillsborough",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 27.959478,
-      "lng": -82.538117
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -233056,27 +232972,6 @@
     }
   },
   {
-    "id": "fl-2851-sr-23-mm-41-0-nb",
-    "name": "SR-23 MM 41.0 NB",
-    "url": "https://www.fl511.com/map/Cctv/2851",
-    "category": "highway",
-    "location": "Duval, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Duval",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 30.241093,
-      "lng": -81.843323
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "fl-2852-sr-23-mm-41-7-nb",
     "name": "SR-23 MM 41.7 NB",
     "url": "https://www.fl511.com/map/Cctv/2852",
@@ -234014,27 +233909,6 @@
     "coordinates": {
       "lat": 26.824009,
       "lng": -80.130885
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-2901-tpke-mm-109-1-at-pga-blvd",
-    "name": "Tpke MM 109.1 at PGA Blvd",
-    "url": "https://www.fl511.com/map/Cctv/2901",
-    "category": "highway",
-    "location": "Palm Beach, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Palm Beach",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 26.839634,
-      "lng": -80.130297
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -240188,27 +240062,6 @@
     "coordinates": {
       "lat": 27.791857,
       "lng": -80.983936
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-3286-tpke-mm-207-5-t-n",
-    "name": "Tpke MM 207.5 T N",
-    "url": "https://www.fl511.com/map/Cctv/3286",
-    "category": "highway",
-    "location": "Osceola, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Osceola",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 27.866073,
-      "lng": -81.015922
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -251221,27 +251074,6 @@
     }
   },
   {
-    "id": "fl-3830-us231-mm-26-1sb-fountain-park",
-    "name": "US231-MM 26.1SB-Fountain Park",
-    "url": "https://www.fl511.com/map/Cctv/3830",
-    "category": "highway",
-    "location": "Bay, Florida, USA",
-    "timezone": "America/Chicago",
-    "country": "US",
-    "city": "Bay",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 30.462171,
-      "lng": -85.423631
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "fl-3831-i10-mm-007-0m-pine-forest-rd",
     "name": "I10-MM 007.0M-Pine Forest Rd",
     "url": "https://www.fl511.com/map/Cctv/3831",
@@ -251255,27 +251087,6 @@
     "coordinates": {
       "lat": 30.521611,
       "lng": -87.313997
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-3832-i10-mm-186-1wb",
-    "name": "I10-MM 186.1WB",
-    "url": "https://www.fl511.com/map/Cctv/3832",
-    "category": "highway",
-    "location": "Gadsden, Florida, USA",
-    "timezone": "America/Chicago",
-    "country": "US",
-    "city": "Gadsden",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 30.528687,
-      "lng": -84.503747
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -251591,27 +251402,6 @@
     "coordinates": {
       "lat": 30.87249,
       "lng": -85.361164
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-3848-i10-mm-186-1eb",
-    "name": "I10-MM 186.1EB",
-    "url": "https://www.fl511.com/map/Cctv/3848",
-    "category": "highway",
-    "location": "Gadsden, Florida, USA",
-    "timezone": "America/Chicago",
-    "country": "US",
-    "city": "Gadsden",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 30.527888,
-      "lng": -84.504131
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -252578,27 +252368,6 @@
     "coordinates": {
       "lat": 28.386169,
       "lng": -81.258623
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-3901-sr-417-s-of-sr-50",
-    "name": "SR-417 S of SR-50",
-    "url": "https://www.fl511.com/map/Cctv/3901",
-    "category": "highway",
-    "location": "Orange, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Orange",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 28.567999,
-      "lng": -81.266579
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -259508,27 +259277,6 @@
     "coordinates": {
       "lat": 27.96464,
       "lng": -82.45341
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-4305-i-4-eb-side-at-21st-st",
-    "name": "I-4 EB side at 21st St",
-    "url": "https://www.fl511.com/map/Cctv/4305",
-    "category": "highway",
-    "location": "Hillsborough, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Hillsborough",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 27.964451,
-      "lng": -82.435417
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -270499,27 +270247,6 @@
     }
   },
   {
-    "id": "fl-5088-not-provided",
-    "name": "[not provided]",
-    "url": "https://www.fl511.com/map/Cctv/5088",
-    "category": "highway",
-    "location": "Polk, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Polk",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 28.154135,
-      "lng": -81.846757
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "fl-5089-not-provided",
     "name": "[not provided]",
     "url": "https://www.fl511.com/map/Cctv/5089",
@@ -275342,27 +275069,6 @@
     "coordinates": {
       "lat": 25.189139,
       "lng": -80.39525
-    },
-    "source_id": "us-florida-fdot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "fl-5524-us-1-at-mile-marker-102-5",
-    "name": "US-1 at Mile Marker 102.5",
-    "url": "https://www.fl511.com/map/Cctv/5523",
-    "category": "highway",
-    "location": "Monroe, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Monroe",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 25.126331,
-      "lng": -80.411861
     },
     "source_id": "us-florida-fdot",
     "completeness": {
@@ -299936,26 +299642,6 @@
     }
   },
   {
-    "id": "pa-us-322-westbound-4865",
-    "name": "US 322 @ PA 970",
-    "url": "https://www.511pa.com/map/Cctv/4865",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.0001,
-      "lng": -78.34763
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-380-northbound-4866",
     "name": "I-380 @ EXIT 20 (PA 307 DALEVILLE/MOSCOW)",
     "url": "https://www.511pa.com/map/Cctv/4866",
@@ -299969,26 +299655,6 @@
     "coordinates": {
       "lat": 41.31345,
       "lng": -75.54613
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-4867",
-    "name": "I-80 @ EXIT 256 (PA 93 NESCOPECK/CONYNGHAM)",
-    "url": "https://www.511pa.com/map/Cctv/4867",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.02643,
-      "lng": -76.07929
     },
     "completeness": {
       "level": "full",
@@ -301496,46 +301162,6 @@
     }
   },
   {
-    "id": "pa-us-322-northbound-4948",
-    "name": "US 322 @ RAIL ROAD STREET (PHILIPSBURG)",
-    "url": "https://www.511pa.com/map/Cctv/4948",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.901942,
-      "lng": -78.225364
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-219-northbound-4949",
-    "name": "US 219 @ MILL ST",
-    "url": "https://www.511pa.com/map/Cctv/4949",
-    "category": "highway",
-    "location": "US 219, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 219",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.9645,
-      "lng": -78.6384
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-81-bothdirections-4951",
     "name": "I-81 @ MM 166.8 (Blackman Street)",
     "url": "https://www.511pa.com/map/Cctv/4951",
@@ -301609,166 +301235,6 @@
     "coordinates": {
       "lat": 42.04929,
       "lng": -80.08182
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-northbound-4956",
-    "name": "US 322 @ GRAYS WOODS BLVD",
-    "url": "https://www.511pa.com/map/Cctv/4956",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.81767,
-      "lng": -77.93973
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-22-westbound-4957",
-    "name": "US 22/322 @ NARROWS (EAST END)",
-    "url": "https://www.511pa.com/map/Cctv/4957",
-    "category": "highway",
-    "location": "US 22, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 22",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.61156,
-      "lng": -77.44722
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-219-southbound-4958",
-    "name": "US 219 @ TUNA CROSS RD (NEW YORK LINE)",
-    "url": "https://www.511pa.com/map/Cctv/4958",
-    "category": "highway",
-    "location": "US 219, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 219",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.99627,
-      "lng": -78.62043
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-99-northbound-4959",
-    "name": "I-99 @ EXIT 71 (TOFTREES/WOODYCREST)",
-    "url": "https://www.511pa.com/map/Cctv/4959",
-    "category": "highway",
-    "location": "I-99, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-99",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.8182,
-      "lng": -77.9002
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-atherton-st-westbound-4960",
-    "name": "ATHERTON ST @ VAIRO BLVD",
-    "url": "https://www.511pa.com/map/Cctv/4960",
-    "category": "highway",
-    "location": "Atherton St., Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Atherton St.",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.808,
-      "lng": -77.8951
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-atherton-st-eastbound-4961",
-    "name": "ATHERTON ST @ PARK AVE",
-    "url": "https://www.511pa.com/map/Cctv/4961",
-    "category": "highway",
-    "location": "Atherton St., Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Atherton St.",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7966,
-      "lng": -77.8724
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-99-northbound-4962",
-    "name": "I-99 @ EXIT 52 (PA 350 BALD EAGLE/PHILIPSBURG)",
-    "url": "https://www.511pa.com/map/Cctv/4962",
-    "category": "highway",
-    "location": "I-99, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-99",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7107,
-      "lng": -78.18892
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-northbound-4963",
-    "name": "US 322 @ MIDDLE OF SEVEN MOUNTAINS",
-    "url": "https://www.511pa.com/map/Cctv/4963",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7424,
-      "lng": -77.6257
     },
     "completeness": {
       "level": "full",
@@ -303516,26 +302982,6 @@
     }
   },
   {
-    "id": "pa-i-80-bothdirections-5065",
-    "name": "I-80 @ MM 215",
-    "url": "https://www.511pa.com/map/Cctv/5065",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.02088,
-      "lng": -76.79275
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-30-eastbound-5066",
     "name": "US-30 (BYPASS) EAST OF AIRPORT RD",
     "url": "https://www.511pa.com/map/Cctv/5066",
@@ -303676,26 +303122,6 @@
     }
   },
   {
-    "id": "pa-pa-153-northbound-5076",
-    "name": "PA-153 Boone Mtn",
-    "url": "https://www.511pa.com/map/Cctv/5076",
-    "category": "highway",
-    "location": "PA 153, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 153",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.2517,
-      "lng": -78.642214
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-95-southbound-5077",
     "name": "PA TURNPIKE WB TO I-95 SB",
     "url": "https://www.511pa.com/map/Cctv/5077",
@@ -303829,206 +303255,6 @@
     "coordinates": {
       "lat": 41.292972,
       "lng": -75.77865
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-84-eastbound-5087",
-    "name": "I-84 E @ EXIT 46 (PA 6 MILFORD)",
-    "url": "https://www.511pa.com/map/Cctv/5087",
-    "category": "highway",
-    "location": "I-84, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-84",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.338267,
-      "lng": -74.837144
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-westbound-5088",
-    "name": "US 322 EAST OF PA 26 (E COLLEGE AVE)",
-    "url": "https://www.511pa.com/map/Cctv/5088",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7962,
-      "lng": -77.82116
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-eastbound-5089",
-    "name": "I-80 @ EXIT 147 (PA 144 SNOW SHOE)",
-    "url": "https://www.511pa.com/map/Cctv/5089",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.02368,
-      "lng": -77.93469
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-220-southbound-5090",
-    "name": "US 220 @ PA 477 SALONA EXIT",
-    "url": "https://www.511pa.com/map/Cctv/5090",
-    "category": "highway",
-    "location": "US 220, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 220",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.0868,
-      "lng": -77.47683
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-bothdirections-5091",
-    "name": "I-80 @ EXIT 241 (US 11 LIME RIDGE/BERWICK)",
-    "url": "https://www.511pa.com/map/Cctv/5091",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.03351,
-      "lng": -76.33552
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-5092",
-    "name": "I-80 @ EXIT 133 (PA 53 KYLERTOWN/PHILIPSBURG)",
-    "url": "https://www.511pa.com/map/Cctv/5092",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.98878,
-      "lng": -78.16869
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-eastbound-5093",
-    "name": "I-80 @ EXIT 178 (US 220 NORTH LOCK HAVEN)",
-    "url": "https://www.511pa.com/map/Cctv/5093",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.05427,
-      "lng": -77.4363
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-atherton-st-eastbound-5094",
-    "name": "ATHERTON ST @ VALLEY VISTA DR",
-    "url": "https://www.511pa.com/map/Cctv/5094",
-    "category": "highway",
-    "location": "Atherton St., Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Atherton St.",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.8116,
-      "lng": -77.9221
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-atherton-st-westbound-5095",
-    "name": "ATHERTON ST @ COLONNADE BLVD",
-    "url": "https://www.511pa.com/map/Cctv/5095",
-    "category": "highway",
-    "location": "Atherton St., Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Atherton St.",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.8094,
-      "lng": -77.9079
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-northbound-5096",
-    "name": "US 322 @ TOP OF SEVEN MOUNTAINS",
-    "url": "https://www.511pa.com/map/Cctv/5096",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7486,
-      "lng": -77.6257
     },
     "completeness": {
       "level": "full",
@@ -306016,66 +305242,6 @@
     }
   },
   {
-    "id": "pa-i-80-westbound-5207",
-    "name": "I-80 MM 193.5 WB-DMS 46 REST AREA",
-    "url": "https://www.511pa.com/map/Cctv/5207",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.0512,
-      "lng": -77.153
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-pa-26-northbound-5208",
-    "name": "PA 26 @ PINE GROVE MOUNTAIN",
-    "url": "https://www.511pa.com/map/Cctv/5208",
-    "category": "highway",
-    "location": "PA 26, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 26",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.715488,
-      "lng": -77.894737
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-bothdirections-5209",
-    "name": "I-80 @ MM 93",
-    "url": "https://www.511pa.com/map/Cctv/5209",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.149422,
-      "lng": -78.850159
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-north-george-st-southbound-5210",
     "name": "PA 181 at 83 North Ramp",
     "url": "https://www.511pa.com/map/Cctv/5210",
@@ -306149,126 +305315,6 @@
     "coordinates": {
       "lat": 42.153403,
       "lng": -79.892017
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-5216",
-    "name": "1-80 WB @ EXIT 158 (PA 150/US 220 MILESBURG)",
-    "url": "https://www.511pa.com/map/Cctv/5216",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.95608,
-      "lng": -77.7672
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-99-bothdirections-5217",
-    "name": "I-99 @ EXIT 61 (PORT MATILDA)",
-    "url": "https://www.511pa.com/map/Cctv/5217",
-    "category": "highway",
-    "location": "I-99, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-99",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.80393,
-      "lng": -78.06375
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-255-northbound-5219",
-    "name": "PA 255 @ SHAFFER RD",
-    "url": "https://www.511pa.com/map/Cctv/5219",
-    "category": "highway",
-    "location": "US 255, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 255",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.12245,
-      "lng": -78.72905
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-westbound-5221",
-    "name": "US 322 @ PA 153",
-    "url": "https://www.511pa.com/map/Cctv/5221",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.02645,
-      "lng": -78.4383
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-atherton-st-westbound-5222",
-    "name": "ATHERTON ST @ NORTH HILLS PLAZA",
-    "url": "https://www.511pa.com/map/Cctv/5222",
-    "category": "highway",
-    "location": "Atherton St., Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Atherton St.",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.8051,
-      "lng": -77.8872
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-eastbound-5223",
-    "name": "I-80 @ EXIT 192 (PA-880 JERSEY SHORE)",
-    "url": "https://www.511pa.com/map/Cctv/5223",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.05129,
-      "lng": -77.18851
     },
     "completeness": {
       "level": "full",
@@ -308396,86 +307442,6 @@
     }
   },
   {
-    "id": "pa-us-322-westbound-5341",
-    "name": "US-322 @ SR-144 POTTERS MILLS EXIT",
-    "url": "https://www.511pa.com/map/Cctv/5341",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.796603,
-      "lng": -77.630504
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-eastbound-5342",
-    "name": "US-322 @ BOALSBURG",
-    "url": "https://www.511pa.com/map/Cctv/5342",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.778963,
-      "lng": -77.771515
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-westbound-5343",
-    "name": "US-322 @ POTTERS MILLS EAST",
-    "url": "https://www.511pa.com/map/Cctv/5343",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.773098,
-      "lng": -77.615389
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-bothdirections-5347",
-    "name": "I-80 @ MM 244.6 (MIFFLINVILLE)",
-    "url": "https://www.511pa.com/map/Cctv/5347",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.011852,
-      "lng": -76.272426
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-pa-82-northbound-5348",
     "name": "PA-82 (MANOR) RD @ PA-340/KINGS HWY",
     "url": "https://www.511pa.com/map/Cctv/5348",
@@ -308529,86 +307495,6 @@
     "coordinates": {
       "lat": 41.94312,
       "lng": -80.50145
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-eastbound-5355",
-    "name": "US 322/22 @ US 522",
-    "url": "https://www.511pa.com/map/Cctv/5355",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.6158,
-      "lng": -77.5761
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-219-northbound-5356",
-    "name": "US 219 @ PA 46 SOUTH KENDALL AVE EXIT",
-    "url": "https://www.511pa.com/map/Cctv/5356",
-    "category": "highway",
-    "location": "US 219, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 219",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.96843,
-      "lng": -78.6297
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-219-northbound-5357",
-    "name": "US 219 @ PA 255",
-    "url": "https://www.511pa.com/map/Cctv/5357",
-    "category": "highway",
-    "location": "US 219, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 219",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.12688,
-      "lng": -78.75511
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-15-westbound-5358",
-    "name": "US 15 @ I-180/US 220",
-    "url": "https://www.511pa.com/map/Cctv/5358",
-    "category": "highway",
-    "location": "US 15, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 15",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.23905,
-      "lng": -76.99975
     },
     "completeness": {
       "level": "full",
@@ -310216,26 +309102,6 @@
     }
   },
   {
-    "id": "pa-pa-28-eastbound-5445",
-    "name": "PA 28 @ PA 910 HARMAR EXIT",
-    "url": "https://www.511pa.com/map/Cctv/5445",
-    "category": "highway",
-    "location": "PA 28, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 28",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.54392,
-      "lng": -79.8373
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-mcknight-rd-southbound-5446",
     "name": "MCKNIGHT RD @ PATRICK PLACE",
     "url": "https://www.511pa.com/map/Cctv/5446",
@@ -310309,26 +309175,6 @@
     "coordinates": {
       "lat": 41.048538,
       "lng": -80.126426
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-bothdirections-5450",
-    "name": "I-80 @ EXIT 60 (PA 66 SHIPPENVILLE)",
-    "url": "https://www.511pa.com/map/Cctv/5450",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.19278,
-      "lng": -79.42664
     },
     "completeness": {
       "level": "full",
@@ -310556,26 +309402,6 @@
     }
   },
   {
-    "id": "pa-i-80-bothdirections-5464",
-    "name": "I-80 @ MM 204.4 (PORTABLE)",
-    "url": "https://www.511pa.com/map/Cctv/5464",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.074204,
-      "lng": -76.971085
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-202-northbound-5465",
     "name": "US 202 & SWAMP RD & PA 313",
     "url": "https://www.511pa.com/map/Cctv/5465",
@@ -310596,46 +309422,6 @@
     }
   },
   {
-    "id": "pa-us-219-northbound-5466",
-    "name": "US-219 @ OWENS WAY",
-    "url": "https://www.511pa.com/map/Cctv/5466",
-    "category": "highway",
-    "location": "US 219, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 219",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.9297,
-      "lng": -78.6486
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-219-northbound-5467",
-    "name": "US 219 @ ELM ST",
-    "url": "https://www.511pa.com/map/Cctv/5467",
-    "category": "highway",
-    "location": "US 219, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 219",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.9531,
-      "lng": -78.6461
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-176-southbound-5468",
     "name": "I-176 @ EXIT 11 (US 422)",
     "url": "https://www.511pa.com/map/Cctv/5468",
@@ -310649,26 +309435,6 @@
     "coordinates": {
       "lat": 40.307,
       "lng": -75.8983
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-pa-45-northbound-5469",
-    "name": "PA 45/PA 144 INTERSECTION",
-    "url": "https://www.511pa.com/map/Cctv/5469",
-    "category": "highway",
-    "location": "PA 45, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 45",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.835046,
-      "lng": -77.672478
     },
     "completeness": {
       "level": "full",
@@ -310709,106 +309475,6 @@
     "coordinates": {
       "lat": 42.03173,
       "lng": -80.1225
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-5472",
-    "name": "I-80 @ EXIT 173 (PA 64 LAMAR)",
-    "url": "https://www.511pa.com/map/Cctv/5472",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.03155,
-      "lng": -77.51908
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-bothdirections-5473",
-    "name": "I-80 @ EXIT 101 (PA 255 DUBOIS/PENFIELD)",
-    "url": "https://www.511pa.com/map/Cctv/5473",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.12956,
-      "lng": -78.70846
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-5474",
-    "name": "I-80 @ EXIT 120 (PA 879 CLEARFIELD)",
-    "url": "https://www.511pa.com/map/Cctv/5474",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.03959,
-      "lng": -78.39835
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-eastbound-5475",
-    "name": "I-80 @ EXIT 123 (PA 970 WOODLAND/SHAWVILLE)",
-    "url": "https://www.511pa.com/map/Cctv/5475",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.02231,
-      "lng": -78.3505
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-atherton-st-westbound-5476",
-    "name": "ATHERTON ST @ WEST BEAVER AVE",
-    "url": "https://www.511pa.com/map/Cctv/5476",
-    "category": "highway",
-    "location": "Atherton St., Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Atherton St.",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7909,
-      "lng": -77.8638
     },
     "completeness": {
       "level": "full",
@@ -312496,26 +311162,6 @@
     }
   },
   {
-    "id": "pa-i-80-westbound-5580",
-    "name": "I-80 @ MM 53 CANOE RIPPLE ROAD",
-    "url": "https://www.511pa.com/map/Cctv/5580",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.185175,
-      "lng": -79.541742
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-22-eastbound-5581",
     "name": "US 22 @ FERGUSON LANE",
     "url": "https://www.511pa.com/map/Cctv/5581",
@@ -312556,26 +311202,6 @@
     }
   },
   {
-    "id": "pa-i-80-eastbound-5583",
-    "name": "I-80 @ MM 105.7 (ANDERSON CREEK ROAD)",
-    "url": "https://www.511pa.com/map/Cctv/5583",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.120912,
-      "lng": -78.621794
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-30-eastbound-5584",
     "name": "US-30 (BYPASS) WEST OF PA-82",
     "url": "https://www.511pa.com/map/Cctv/5584",
@@ -312589,26 +311215,6 @@
     "coordinates": {
       "lat": 39.997099,
       "lng": -75.8374
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-pa-28-southbound-5585",
-    "name": "28S @ Murray Hill Road",
-    "url": "https://www.511pa.com/map/Cctv/5585",
-    "category": "highway",
-    "location": "PA 28, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 28",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.579479,
-      "lng": -79.784872
     },
     "completeness": {
       "level": "full",
@@ -312696,26 +311302,6 @@
     }
   },
   {
-    "id": "pa-i-80-eastbound-5594",
-    "name": "I-80 EB @ EXIT 158 (PA 150/US 220 MILESBURG)",
-    "url": "https://www.511pa.com/map/Cctv/5594",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.95588,
-      "lng": -77.77533
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-81-northbound-5595",
     "name": "I-81 @ EXIT 190 (DICKSON CITY/MAIN AVENUE)",
     "url": "https://www.511pa.com/map/Cctv/5595",
@@ -312729,26 +311315,6 @@
     "coordinates": {
       "lat": 41.45072,
       "lng": -75.63922
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-northbound-5596",
-    "name": "US 322 @ BOTTOM OF SEVEN MOUNTAINS",
-    "url": "https://www.511pa.com/map/Cctv/5596",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7344,
-      "lng": -77.6356
     },
     "completeness": {
       "level": "full",
@@ -312809,26 +311375,6 @@
     "coordinates": {
       "lat": 41.05364,
       "lng": -75.95936
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-atherton-st-westbound-5601",
-    "name": "ATHERTON ST @ WEST COLLEGE AVE",
-    "url": "https://www.511pa.com/map/Cctv/5601",
-    "category": "highway",
-    "location": "Atherton St., Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Atherton St.",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7918,
-      "lng": -77.8652
     },
     "completeness": {
       "level": "full",
@@ -313476,26 +312022,6 @@
     }
   },
   {
-    "id": "pa-us-1-southbound-5641",
-    "name": "US-1 @ STONEY HILL RD/ TYBURN RD",
-    "url": "https://www.511pa.com/map/Cctv/5641",
-    "category": "highway",
-    "location": "US 1, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 1",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.19563,
-      "lng": -74.83158
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-202-southbound-5642",
     "name": "US-202 SOUTH OF PA-29",
     "url": "https://www.511pa.com/map/Cctv/5642",
@@ -313996,46 +312522,6 @@
     }
   },
   {
-    "id": "pa-pa-28-eastbound-5668",
-    "name": "PA 28 NORTH OF POWERS RUN RD",
-    "url": "https://www.511pa.com/map/Cctv/5668",
-    "category": "highway",
-    "location": "PA 28, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 28",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.51845,
-      "lng": -79.85367
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-5669",
-    "name": "I-80 @ EXIT 210A B (US 15 SOUTH/NORTH LEWISBURG/WILLIAMSPORT)",
-    "url": "https://www.511pa.com/map/Cctv/5669",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.052461,
-      "lng": -76.86987
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-19-southbound-5670",
     "name": "US-19 @ INTERCHANGE RD",
     "url": "https://www.511pa.com/map/Cctv/5670",
@@ -314116,26 +312602,6 @@
     }
   },
   {
-    "id": "pa-i-99-northbound-5674",
-    "name": "I-99 @ MM 20.7",
-    "url": "https://www.511pa.com/map/Cctv/5674",
-    "category": "highway",
-    "location": "I-99, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-99",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.33604,
-      "lng": -78.429523
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-279-parkway-north-southbound-5675",
     "name": "I-279 @ MM 0.3 (FT DUQUESNE BLVD)",
     "url": "https://www.511pa.com/map/Cctv/5675",
@@ -314149,26 +312615,6 @@
     "coordinates": {
       "lat": 40.44332,
       "lng": -80.00902
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-northbound-5676",
-    "name": "US 322 @ PA 655 REEDSVILLE/BELLEVILLE EXIT",
-    "url": "https://www.511pa.com/map/Cctv/5676",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.6681,
-      "lng": -77.6037
     },
     "completeness": {
       "level": "full",
@@ -314336,26 +312782,6 @@
     }
   },
   {
-    "id": "pa-i-80-eastbound-5686",
-    "name": "I-80 @ EXIT 212B (I-180 WEST WILLIAMSPORT)",
-    "url": "https://www.511pa.com/map/Cctv/5686",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.04938,
-      "lng": -76.83976
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-76-eastbound-5687",
     "name": "I-76 MM 328 (EAST OF US202 )",
     "url": "https://www.511pa.com/map/Cctv/5687",
@@ -314369,26 +312795,6 @@
     "coordinates": {
       "lat": 40.07906,
       "lng": -75.37833
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-322-westbound-5688",
-    "name": "322 TOP PORT MTN",
-    "url": "https://www.511pa.com/map/Cctv/5688",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.841945,
-      "lng": -78.132366
     },
     "completeness": {
       "level": "full",
@@ -314896,26 +313302,6 @@
     }
   },
   {
-    "id": "pa-pa-150-northbound-5714",
-    "name": "PA 150 @ PA 26",
-    "url": "https://www.511pa.com/map/Cctv/5714",
-    "category": "highway",
-    "location": "PA 150, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 150",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.8295,
-      "lng": -77.8051
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-pa-283-westbound-5715",
     "name": "PA 283 @ PA 743 HERSHEY/ELIZABETHTOWN EXIT",
     "url": "https://www.511pa.com/map/Cctv/5715",
@@ -315196,26 +313582,6 @@
     }
   },
   {
-    "id": "pa-us-322-westbound-5734",
-    "name": "US 322 @ FILTER PLANT RD",
-    "url": "https://www.511pa.com/map/Cctv/5734",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7314,
-      "lng": -77.6162
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-30-business-eastbound-5735",
     "name": "US-30 BUSINESS (LINCOLN HWY) @ STODE AVE",
     "url": "https://www.511pa.com/map/Cctv/5735",
@@ -315289,26 +313655,6 @@
     "coordinates": {
       "lat": 40.06932,
       "lng": -75.34299
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-5739",
-    "name": "I-80 @ EXIT 163",
-    "url": "https://www.511pa.com/map/Cctv/5739",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.964034,
-      "lng": -77.67227
     },
     "completeness": {
       "level": "full",
@@ -315656,26 +314002,6 @@
     }
   },
   {
-    "id": "pa-pa-150-northbound-5764",
-    "name": "PA 150 @ MILL HALL RD",
-    "url": "https://www.511pa.com/map/Cctv/5764",
-    "category": "highway",
-    "location": "PA 150, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 150",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.1141,
-      "lng": -77.4813
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-99-southbound-5765",
     "name": "I-99 @ EXIT 33 (17TH ST)",
     "url": "https://www.511pa.com/map/Cctv/5765",
@@ -315749,26 +314075,6 @@
     "coordinates": {
       "lat": 40.237668,
       "lng": -75.652098
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-79-bothdirections-5770",
-    "name": "I-79 @ EXIT 116 A B (I-80)",
-    "url": "https://www.511pa.com/map/Cctv/5770",
-    "category": "highway",
-    "location": "I-79, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-79",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.19868,
-      "lng": -80.15989
     },
     "completeness": {
       "level": "full",
@@ -316236,46 +314542,6 @@
     }
   },
   {
-    "id": "pa-us-322-westbound-5799",
-    "name": "US 322 @ PA 879",
-    "url": "https://www.511pa.com/map/Cctv/5799",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.0239,
-      "lng": -78.4163
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-pa-28-eastbound-5800",
-    "name": "PA 28 @ BLAWNOX EXIT 9",
-    "url": "https://www.511pa.com/map/Cctv/5800",
-    "category": "highway",
-    "location": "PA 28, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 28",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.49074,
-      "lng": -79.87627
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-70-westbound-5801",
     "name": "I-70 @ MM 47 (YOUGHIOGHENY RIVER)",
     "url": "https://www.511pa.com/map/Cctv/5801",
@@ -316349,26 +314615,6 @@
     "coordinates": {
       "lat": 40.68562,
       "lng": -80.09475
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-5805",
-    "name": "I-80 @ EXIT 111 (PA 153 PENFIELD)",
-    "url": "https://www.511pa.com/map/Cctv/5805",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.09858,
-      "lng": -78.52572
     },
     "completeness": {
       "level": "full",
@@ -316456,26 +314702,6 @@
     }
   },
   {
-    "id": "pa-i-99-northbound-5810",
-    "name": "I-99 @ US-322",
-    "url": "https://www.511pa.com/map/Cctv/5810",
-    "category": "highway",
-    "location": "I-99, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-99",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.82867,
-      "lng": -77.8403
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-70-westbound-5811",
     "name": "I-70 @ MM 16.5 (PA 18)",
     "url": "https://www.511pa.com/map/Cctv/5811",
@@ -316536,46 +314762,6 @@
     }
   },
   {
-    "id": "pa-pa-28-eastbound-5814",
-    "name": "PA 28 @ RIDC DR EXIT 10",
-    "url": "https://www.511pa.com/map/Cctv/5814",
-    "category": "highway",
-    "location": "PA 28, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 28",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.501,
-      "lng": -79.8623
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-99-northbound-5815",
-    "name": "I-99 @ MM 82.3 (PA 550 BELLEFONTE/ZION)",
-    "url": "https://www.511pa.com/map/Cctv/5815",
-    "category": "highway",
-    "location": "I-99, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-99",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.89655,
-      "lng": -77.73637
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-76-eastbound-5817",
     "name": "I-76 @ MM 335.9",
     "url": "https://www.511pa.com/map/Cctv/5817",
@@ -316616,46 +314802,6 @@
     }
   },
   {
-    "id": "pa-i-99-southbound-5819",
-    "name": "I-99 Crossover Skytop",
-    "url": "https://www.511pa.com/map/Cctv/5819",
-    "category": "highway",
-    "location": "I-99, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-99",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.81578,
-      "lng": -78.02536
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-eastbound-5821",
-    "name": "I-80 @ EXIT 232 (PA 42 BUCKHORN)",
-    "url": "https://www.511pa.com/map/Cctv/5821",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.012193,
-      "lng": -76.490601
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-pa-413-northbound-5822",
     "name": "PA 413 SOUTH OF I-295",
     "url": "https://www.511pa.com/map/Cctv/5822",
@@ -316689,26 +314835,6 @@
     "coordinates": {
       "lat": 40.275,
       "lng": -75.259
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-eastbound-5824",
-    "name": "I-80 @ EXIT 97 (US 219 BROCKWAY/DUBOIS)",
-    "url": "https://www.511pa.com/map/Cctv/5824",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.14678,
-      "lng": -78.78988
     },
     "completeness": {
       "level": "full",
@@ -316909,26 +315035,6 @@
     "coordinates": {
       "lat": 40.16041,
       "lng": -74.93934
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-1-northbound-5837",
-    "name": "US-1 NORTH OF OXFORD VALLEY RD",
-    "url": "https://www.511pa.com/map/Cctv/5837",
-    "category": "highway",
-    "location": "US 1, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 1",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.19369,
-      "lng": -74.84804
     },
     "completeness": {
       "level": "full",
@@ -317476,26 +315582,6 @@
     }
   },
   {
-    "id": "pa-us-11-northbound-5867",
-    "name": "SR 11 NB/ I-80 APPROACH (BLOOMSBURG)",
-    "url": "https://www.511pa.com/map/Cctv/5867",
-    "category": "highway",
-    "location": "US 11, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 11",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.016252,
-      "lng": -76.395732
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-79-bothdirections-5868",
     "name": "I-79 @ MM 51.2 (NORTH OF ALPINE RD)",
     "url": "https://www.511pa.com/map/Cctv/5868",
@@ -317536,46 +315622,6 @@
     }
   },
   {
-    "id": "pa-atherton-st-westbound-5871",
-    "name": "ATHERTON ST @ ROLLING RIDGE DRIVE",
-    "url": "https://www.511pa.com/map/Cctv/5871",
-    "category": "highway",
-    "location": "Atherton St., Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Atherton St.",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.784483,
-      "lng": -77.827288
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-pa-144-southbound-5872",
-    "name": "PA 144 SEG 0140/0433",
-    "url": "https://www.511pa.com/map/Cctv/5872",
-    "category": "highway",
-    "location": "PA 144, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 144",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.844121,
-      "lng": -77.709487
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-376-parkway-west-bothdirections-5873",
     "name": "I-376 @ EXIT 69A (US 19 SOUTH BANKSVILLE RD)",
     "url": "https://www.511pa.com/map/Cctv/5873",
@@ -317589,26 +315635,6 @@
     "coordinates": {
       "lat": 40.42862,
       "lng": -80.02976
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-pa-28-northbound-5874",
-    "name": "28N @ Butler Logan Road",
-    "url": "https://www.511pa.com/map/Cctv/5874",
-    "category": "highway",
-    "location": "PA 28, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 28",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.572937,
-      "lng": -79.788115
     },
     "completeness": {
       "level": "full",
@@ -318056,26 +316082,6 @@
     }
   },
   {
-    "id": "pa-us-322-westbound-5901",
-    "name": "US 322 @ POTTERS MILLS MIDDLE",
-    "url": "https://www.511pa.com/map/Cctv/5901",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.788702,
-      "lng": -77.621759
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-476-northbound-5902",
     "name": "I-476 @ MM 4.5 (BEATTY RD)",
     "url": "https://www.511pa.com/map/Cctv/5902",
@@ -318116,26 +316122,6 @@
     }
   },
   {
-    "id": "pa-us-219-northbound-5904",
-    "name": "US 219 @ FORMAN ST/HILTON ST EXIT",
-    "url": "https://www.511pa.com/map/Cctv/5904",
-    "category": "highway",
-    "location": "US 219, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 219",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.9583,
-      "lng": -78.64243
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-202-southbound-5905",
     "name": "US-202 SOUTH OF GREEN TREE RD",
     "url": "https://www.511pa.com/map/Cctv/5905",
@@ -318169,26 +316155,6 @@
     "coordinates": {
       "lat": 40.47846,
       "lng": -79.967754
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-bothdirections-5907",
-    "name": "I-80 @ MM 103.8",
-    "url": "https://www.511pa.com/map/Cctv/5907",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.12147,
-      "lng": -78.65643
     },
     "completeness": {
       "level": "full",
@@ -318696,66 +316662,6 @@
     }
   },
   {
-    "id": "pa-us-322-westbound-5937",
-    "name": "US 322 WEST OF I-99",
-    "url": "https://www.511pa.com/map/Cctv/5937",
-    "category": "highway",
-    "location": "US 322, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 322",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.81152,
-      "lng": -78.07475
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-219-southbound-5939",
-    "name": "US 219 @ PA 346 FOSTER BROOK EXIT",
-    "url": "https://www.511pa.com/map/Cctv/5939",
-    "category": "highway",
-    "location": "US 219, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 219",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.97802,
-      "lng": -78.62585
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-pa-147-northbound-5940",
-    "name": "PA 147 @ RIDGE ROAD",
-    "url": "https://www.511pa.com/map/Cctv/5940",
-    "category": "highway",
-    "location": "PA 147, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 147",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.915112,
-      "lng": -76.834316
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-i-76-bothdirections-5941",
     "name": "I-76 IN THE MEDIAN ON THE RAMP FROM I-76 EB TO US 1 NB",
     "url": "https://www.511pa.com/map/Cctv/5941",
@@ -318949,26 +316855,6 @@
     "coordinates": {
       "lat": 40.06936,
       "lng": -75.27956
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-22-westbound-5952",
-    "name": "US 22 @ US 522 NORTH WALNUT ST EXIT",
-    "url": "https://www.511pa.com/map/Cctv/5952",
-    "category": "highway",
-    "location": "US 22, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 22",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.605,
-      "lng": -77.56418
     },
     "completeness": {
       "level": "full",
@@ -319269,26 +317155,6 @@
     "coordinates": {
       "lat": 40.1645,
       "lng": -75.8837
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-pa-28-eastbound-5970",
-    "name": "PA 28 @ RUSSELTON RD",
-    "url": "https://www.511pa.com/map/Cctv/5970",
-    "category": "highway",
-    "location": "PA 28, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "PA 28",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.54953,
-      "lng": -79.81956
     },
     "completeness": {
       "level": "full",
@@ -319956,26 +317822,6 @@
     }
   },
   {
-    "id": "pa-i-80-westbound-6012",
-    "name": "I-80 MM 79.1 BROOKVILLE",
-    "url": "https://www.511pa.com/map/Cctv/6012",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.17057,
-      "lng": -79.08744
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-us-22-eastbound-6013",
     "name": "US 22/322 @ PA 849",
     "url": "https://www.511pa.com/map/Cctv/6013",
@@ -320029,26 +317875,6 @@
     "coordinates": {
       "lat": 39.878013,
       "lng": -75.344576
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-us-22-eastbound-6020",
-    "name": "US 22/322 @ SR 35 (MIFFLINTOWN)",
-    "url": "https://www.511pa.com/map/Cctv/6020",
-    "category": "highway",
-    "location": "US 22, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "US 22",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.580392,
-      "lng": -77.372557
     },
     "completeness": {
       "level": "full",
@@ -320196,26 +318022,6 @@
     }
   },
   {
-    "id": "pa-i-80-eastbound-6028",
-    "name": "I-80 @ EXIT 161 (I-99 INT) PORTABLE",
-    "url": "https://www.511pa.com/map/Cctv/6028",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.943163,
-      "lng": -77.723976
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "pa-pa-28-southbound-6029",
     "name": "PA 28 at Saxonburg Road",
     "url": "https://www.511pa.com/map/Cctv/6029",
@@ -320229,26 +318035,6 @@
     "coordinates": {
       "lat": 40.652991,
       "lng": -79.725017
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-bothdirections-6032",
-    "name": "I-80 @ MM 109 (STATE PARK RD)",
-    "url": "https://www.511pa.com/map/Cctv/6032",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.117862,
-      "lng": -78.548297
     },
     "completeness": {
       "level": "full",
@@ -321009,26 +318795,6 @@
     "coordinates": {
       "lat": 41.250906,
       "lng": -75.823466
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-i-80-westbound-6078",
-    "name": "I-80 @ MM 45 (EMLENTON BRIDGE)",
-    "url": "https://www.511pa.com/map/Cctv/6078",
-    "category": "highway",
-    "location": "I-80, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "I-80",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.17999,
-      "lng": -79.69006
     },
     "completeness": {
       "level": "full",
@@ -557253,27 +555019,6 @@
     }
   },
   {
-    "id": "us-minnesota-mndot-C040",
-    "name": "I-35E NB @ Little Canada Rd",
-    "url": "https://public.carsprogram.org/cameras/MN/C040",
-    "city": "Little Canada",
-    "country": "US",
-    "location": "I-35E, Minnesota",
-    "category": "highway",
-    "timezone": "America/Chicago",
-    "coordinates": {
-      "lat": 45.023279,
-      "lng": -93.089556
-    },
-    "verified": true,
-    "auth": false,
-    "source_id": "us-minnesota-mndot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "us-minnesota-mndot-C620",
     "name": "I-35W NB @ 46th St",
     "url": "https://public.carsprogram.org/cameras/MN/C620",
@@ -670928,26 +668673,6 @@
     }
   },
   {
-    "id": "us-ak-511-56",
-    "name": "Mitkof Highway @ Blaquiere Point MP 33",
-    "url": "https://511.alaska.gov/map/Cctv/266",
-    "category": "highway",
-    "location": "Mitkof Highway @ Blaquiere Point MP 33, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Petersburg",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 56.585419,
-      "lng": -132.54265
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "us-ak-511-58",
     "name": "Richardson Highway @ Keystone Canyon MP 12.3",
     "url": "https://511.alaska.gov/map/Cctv/269",
@@ -709648,27 +707373,6 @@
     }
   },
   {
-    "id": "nc-918-us264-raleigh-rd-pkwy",
-    "name": "US264 @ Raleigh Rd Pkwy",
-    "url": "https://www.drivenc.gov/map/Cctv/5480",
-    "category": "highway",
-    "location": "North Carolina, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Wilson",
-    "coordinates": {
-      "lat": 35.76217,
-      "lng": -78.02807
-    },
-    "source_id": "us-north-carolina",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "nc-919-us264-nc42",
     "name": "US264 @ NC42",
     "url": "https://www.drivenc.gov/map/Cctv/5446",
@@ -713880,27 +711584,6 @@
     "coordinates": {
       "lat": 36.03577,
       "lng": -79.8191
-    },
-    "source_id": "us-north-carolina",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "nc-1764-nc12-oregoninletsouth",
-    "name": "NC12_OregonInletSouth",
-    "url": "https://www.drivenc.gov/map/Cctv/5361",
-    "category": "highway",
-    "location": "North Carolina, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Wanchese",
-    "coordinates": {
-      "lat": 35.76505,
-      "lng": -75.52022
     },
     "source_id": "us-north-carolina",
     "verified": true,
@@ -756355,27 +754038,6 @@
     "verified": false,
     "auth": false,
     "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "nc-534-i-73-at-hester-park",
-    "name": "I-73 at Hester Park",
-    "url": "https://www.drivenc.gov/map/Cctv/5846",
-    "category": "highway",
-    "location": "North Carolina, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Jamestown",
-    "coordinates": {
-      "lat": 36.02121,
-      "lng": -79.85862
-    },
-    "source_id": "us-north-carolina",
-    "verified": true,
-    "auth": false,
     "completeness": {
       "level": "full",
       "missing": []
@@ -802737,27 +800399,6 @@
     }
   },
   {
-    "id": "nc-drivenc-5678",
-    "name": "D06-PCCTV-I-6064-07 (I-95 N MM",
-    "url": "https://www.drivenc.gov/map/Cctv/5678",
-    "category": "highway",
-    "location": "North Carolina, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Lumberton",
-    "coordinates": {
-      "lat": 34.64107,
-      "lng": -79.01633
-    },
-    "source_id": "us-north-carolina",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "nc-drivenc-5680",
     "name": "D06-PCCTV01_I-5987-WC (I-95M M",
     "url": "https://www.drivenc.gov/map/Cctv/5680",
@@ -829911,27 +827552,6 @@
     }
   },
   {
-    "id": "fl-5656-cot-050-21st-columbus",
-    "name": "CoT 050 21st @ Columbus",
-    "url": "https://www.fl511.com/map/Cctv/5656",
-    "category": "highway",
-    "location": "for City of Tampa cameras, Hillsborough, Florida, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Tampa",
-    "coordinates": {
-      "lat": 27.966823,
-      "lng": -82.435534
-    },
-    "source_id": "us-florida-fdot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "fl-5674-cot-265-himes-mlk",
     "name": "CoT 265 Himes @ MLK",
     "url": "https://www.fl511.com/map/Cctv/5674",
@@ -848561,27 +846181,6 @@
     "coordinates": {
       "lat": 40.06682,
       "lng": -75.31865
-    },
-    "source_id": "us-pennsylvania",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "pa-6521-camera-is-located-in-the-median",
-    "name": "Camera is located in the median",
-    "url": "https://www.511pa.com/map/Cctv/6521",
-    "category": "highway",
-    "location": "I-80, Clinton, Pennsylvania, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "Castanea",
-    "coordinates": {
-      "lat": 41.05061,
-      "lng": -77.30752
     },
     "source_id": "us-pennsylvania",
     "verified": true,
@@ -876467,300 +874066,6 @@
       "missing": [
         "city"
       ]
-    }
-  },
-  {
-    "id": "us-ak-511-520-intersection-overview",
-    "name": "Intersection overview",
-    "url": "https://511.alaska.gov/map/Cctv/520",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.836037,
-      "lng": -147.715216
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-521-airport-way-pavement",
-    "name": "Airport Way pavement",
-    "url": "https://511.alaska.gov/map/Cctv/521",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.836037,
-      "lng": -147.715216
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-522-airport-way-advance",
-    "name": "Airport Way advance",
-    "url": "https://511.alaska.gov/map/Cctv/522",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.836037,
-      "lng": -147.715216
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-523-noble-street-approach-and-pavement",
-    "name": "Noble Street approach and pavement",
-    "url": "https://511.alaska.gov/map/Cctv/523",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.836037,
-      "lng": -147.715216
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-524-intersection-overview",
-    "name": "Intersection overview",
-    "url": "https://511.alaska.gov/map/Cctv/524",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.837008,
-      "lng": -147.726188
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-525-airport-way-advance",
-    "name": "Airport Way advance",
-    "url": "https://511.alaska.gov/map/Cctv/525",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.837008,
-      "lng": -147.726188
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-526-barnette-gillam-approach",
-    "name": "Barnette/Gillam approach",
-    "url": "https://511.alaska.gov/map/Cctv/526",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.837008,
-      "lng": -147.726188
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-527-airport-way-opposing-pavement",
-    "name": "Airport Way opposing pavement",
-    "url": "https://511.alaska.gov/map/Cctv/527",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.837008,
-      "lng": -147.726188
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-528-barnette-gillam-pavement",
-    "name": "Barnette/Gillam pavement",
-    "url": "https://511.alaska.gov/map/Cctv/528",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.837008,
-      "lng": -147.726188
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-529-intersection-overview",
-    "name": "Intersection overview",
-    "url": "https://511.alaska.gov/map/Cctv/529",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.83709,
-      "lng": -147.739192
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-530-airport-way-approach",
-    "name": "Airport Way approach",
-    "url": "https://511.alaska.gov/map/Cctv/530",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.83709,
-      "lng": -147.739192
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-531-airport-way-advance",
-    "name": "Airport Way advance",
-    "url": "https://511.alaska.gov/map/Cctv/531",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.83709,
-      "lng": -147.739192
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-532-cowles-street-approach",
-    "name": "Cowles Street approach",
-    "url": "https://511.alaska.gov/map/Cctv/532",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.83709,
-      "lng": -147.739192
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "us-ak-511-533-airport-way-pavement",
-    "name": "Airport Way pavement",
-    "url": "https://511.alaska.gov/map/Cctv/533",
-    "category": "highway",
-    "location": "Airport Way, Alaska, USA",
-    "timezone": "America/Anchorage",
-    "country": "US",
-    "city": "Fairbanks",
-    "coordinates": {
-      "lat": 64.83709,
-      "lng": -147.739192
-    },
-    "source_id": "us-alaska-511",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
     }
   },
   {
