@@ -74565,6 +74565,1513 @@
           "missing": []
         }
       }
+    },
+    {
+      "id": "fl-2169-university-drive-at-nw-3rd-street",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-2169-university-drive-at-nw-3rd-street",
+        "name": "University Drive at NW 3rd Street",
+        "url": "https://www.fl511.com/map/Cctv/2169",
+        "category": "highway",
+        "location": "Broward, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Broward",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 26.126293,
+          "lng": -80.255985
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-2354-us-301-at-balm-rd",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-2354-us-301-at-balm-rd",
+        "name": "US-301 at Balm Rd",
+        "url": "https://www.fl511.com/map/Cctv/2354",
+        "category": "highway",
+        "location": "Hillsborough, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Hillsborough",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 27.769853,
+          "lng": -82.334679
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-2626-i-75-231-1-nb",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-2626-i-75-231-1-nb",
+        "name": "I-75 231.1 NB",
+        "url": "https://www.fl511.com/map/Cctv/2626",
+        "category": "highway",
+        "location": "Manatee, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Manatee",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 27.61185,
+          "lng": -82.491123
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-2802-tpke-mm-49-8",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-2802-tpke-mm-49-8",
+        "name": "Tpke MM 49.8",
+        "url": "https://www.fl511.com/map/Cctv/2802",
+        "category": "highway",
+        "location": "Broward, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Broward",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 26.005947,
+          "lng": -80.215017
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3443-tpke-mm-41-1",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3443-tpke-mm-41-1",
+        "name": "Tpke MM 41.1",
+        "url": "https://www.fl511.com/map/Cctv/3443",
+        "category": "highway",
+        "location": "Broward, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Broward",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 25.968185,
+          "lng": -80.327812
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3444-tpke-mm-42-5",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3444-tpke-mm-42-5",
+        "name": "Tpke MM 42.5",
+        "url": "https://www.fl511.com/map/Cctv/3444",
+        "category": "highway",
+        "location": "Broward, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Broward",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 25.970955,
+          "lng": -80.307429
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3449-tpke-mm-46-9",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3449-tpke-mm-46-9",
+        "name": "Tpke MM 46.9",
+        "url": "https://www.fl511.com/map/Cctv/3449",
+        "category": "highway",
+        "location": "Broward, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Broward",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 25.973219,
+          "lng": -80.235468
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3585-i10-mm-202-6wb-capital-circle",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3585-i10-mm-202-6wb-capital-circle",
+        "name": "I10-MM 202.6WB-Capital Circle",
+        "url": "https://www.fl511.com/map/Cctv/3585",
+        "category": "highway",
+        "location": "Leon, Florida, USA",
+        "timezone": "America/Chicago",
+        "country": "US",
+        "city": "Leon",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 30.502082,
+          "lng": -84.247992
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3784-i10-mm-175-4eb-hosford-hwy",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3784-i10-mm-175-4eb-hosford-hwy",
+        "name": "I10-MM 175.4EB-Hosford Hwy",
+        "url": "https://www.fl511.com/map/Cctv/3784",
+        "category": "highway",
+        "location": "Gadsden, Florida, USA",
+        "timezone": "America/Chicago",
+        "country": "US",
+        "city": "Gadsden",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 30.570122,
+          "lng": -84.673147
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3813-us231-mm-26-8sb-wilmington-ct",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3813-us231-mm-26-8sb-wilmington-ct",
+        "name": "US231-MM 26.8SB-Wilmington Ct",
+        "url": "https://www.fl511.com/map/Cctv/3813",
+        "category": "highway",
+        "location": "Jackson, Florida, USA",
+        "timezone": "America/Chicago",
+        "country": "US",
+        "city": "Jackson",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 30.928947,
+          "lng": -85.386763
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3842-us231-mm-20-2nb-sr73",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3842-us231-mm-20-2nb-sr73",
+        "name": "US231-MM 20.2NB-SR73",
+        "url": "https://www.fl511.com/map/Cctv/3842",
+        "category": "highway",
+        "location": "Jackson, Florida, USA",
+        "timezone": "America/Chicago",
+        "country": "US",
+        "city": "Jackson",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 30.841424,
+          "lng": -85.346069
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3847-us231-mm-22-6sb-springfield-rd",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3847-us231-mm-22-6sb-springfield-rd",
+        "name": "US231-MM 22.6SB-Springfield Rd",
+        "url": "https://www.fl511.com/map/Cctv/3847",
+        "category": "highway",
+        "location": "Jackson, Florida, USA",
+        "timezone": "America/Chicago",
+        "country": "US",
+        "city": "Jackson",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 30.87249,
+          "lng": -85.361164
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-3931-sr-417-n-of-boggy-creek",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-3931-sr-417-n-of-boggy-creek",
+        "name": "SR-417 N of Boggy Creek",
+        "url": "https://www.fl511.com/map/Cctv/3931",
+        "category": "highway",
+        "location": "Orange, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Orange",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 28.36735,
+          "lng": -81.331372
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "fl-5329-1252s-75-s-o-alico-m125",
+      "provider": "us-florida-fdot",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "fl-5329-1252s-75-s-o-alico-m125",
+        "name": "1252S_75_S/O_Alico_M125",
+        "url": "https://www.fl511.com/map/Cctv/5329",
+        "category": "highway",
+        "location": "Lee, Florida, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Lee",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 26.459393,
+          "lng": -81.787376
+        },
+        "source_id": "us-florida-fdot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-95-southbound-4891",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-95-southbound-4891",
+        "name": "I-95 @ MM 38 (SOUTH OF PA-413)",
+        "url": "https://www.511pa.com/map/Cctv/4891",
+        "category": "highway",
+        "location": "I-95, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-95",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.10422,
+          "lng": -74.90356
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-81-southbound-4964",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-81-southbound-4964",
+        "name": "I-81 @ MM 158 (REST AREA NUANGOLA)",
+        "url": "https://www.511pa.com/map/Cctv/4964",
+        "category": "highway",
+        "location": "I-81, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-81",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 41.12996,
+          "lng": -75.96322
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-sumneytown-pike-northbound-4980",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-sumneytown-pike-northbound-4980",
+        "name": "SUMNEYTOWN PIKE @ KULP RD",
+        "url": "https://www.511pa.com/map/Cctv/4980",
+        "category": "highway",
+        "location": "Sumneytown Pike, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Sumneytown Pike",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.276,
+          "lng": -75.382
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-309-northbound-4991",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-309-northbound-4991",
+        "name": "PA-309 SOUTH OF SUSQUEHANNA AVE",
+        "url": "https://www.511pa.com/map/Cctv/4991",
+        "category": "highway",
+        "location": "PA 309, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 309",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.15565,
+          "lng": -75.20112
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-95-southbound-5077",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-95-southbound-5077",
+        "name": "PA TURNPIKE WB TO I-95 SB",
+        "url": "https://www.511pa.com/map/Cctv/5077",
+        "category": "highway",
+        "location": "I-95, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-95",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.128562,
+          "lng": -74.883236
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-309-northbound-5106",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-309-northbound-5106",
+        "name": "PA 309 NB NORTH OF SUSQUEHANNA RD.",
+        "url": "https://www.511pa.com/map/Cctv/5106",
+        "category": "highway",
+        "location": "PA 309, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 309",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.165211,
+          "lng": -75.202755
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-95-northbound-5151",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-95-northbound-5151",
+        "name": "I-95 @ EXIT 39 (PA-413/ BRISTOL)",
+        "url": "https://www.511pa.com/map/Cctv/5151",
+        "category": "highway",
+        "location": "I-95, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-95",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.10957,
+          "lng": -74.89137
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-80-westbound-5228",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-80-westbound-5228",
+        "name": "I-80 WB @ EXIT 304 (US 209 SPLIT)",
+        "url": "https://www.511pa.com/map/Cctv/5228",
+        "category": "highway",
+        "location": "I-80, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-80",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.9848,
+          "lng": -75.21715
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-309-northbound-5252",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-309-northbound-5252",
+        "name": "PA-309 @ NORRISTOWN RD",
+        "url": "https://www.511pa.com/map/Cctv/5252",
+        "category": "highway",
+        "location": "PA 309, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 309",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.17974,
+          "lng": -75.21188
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-309-northbound-5253",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-309-northbound-5253",
+        "name": "PA-309 NORTH OF NORRISTOWN RD",
+        "url": "https://www.511pa.com/map/Cctv/5253",
+        "category": "highway",
+        "location": "PA 309, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 309",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.18495,
+          "lng": -75.21044
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-95-southbound-5279",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-95-southbound-5279",
+        "name": "I-95 @ MM 38 (NORTH OF US-13)",
+        "url": "https://www.511pa.com/map/Cctv/5279",
+        "category": "highway",
+        "location": "I-95, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-95",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.10007,
+          "lng": -74.91152
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-376-parkway-central-westbound-5307",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-376-parkway-central-westbound-5307",
+        "name": "I-376 @ EXIT 71B (SECOND AVE)",
+        "url": "https://www.511pa.com/map/Cctv/5307",
+        "category": "highway",
+        "location": "I-376 Parkway Central, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-376 Parkway Central",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.43472,
+          "lng": -79.98727
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-132-westbound-5339",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-132-westbound-5339",
+        "name": "STREET RD. WEST OF I-276/PA TNPK",
+        "url": "https://www.511pa.com/map/Cctv/5339",
+        "category": "highway",
+        "location": "PA 132, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 132",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.133953,
+          "lng": -74.978713
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-81-bothdirections-5362",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-81-bothdirections-5362",
+        "name": "I-81 @ EXIT 124 (PA 61)",
+        "url": "https://www.511pa.com/map/Cctv/5362",
+        "category": "highway",
+        "location": "I-81, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-81",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.773,
+          "lng": -76.225
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-81-southbound-5481",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-81-southbound-5481",
+        "name": "I-81 @ SOUTHBOUND WELCOME CENTER",
+        "url": "https://www.511pa.com/map/Cctv/5481",
+        "category": "highway",
+        "location": "I-81, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-81",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 41.98418,
+          "lng": -75.74763
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-295-bothdirections-5526",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-295-bothdirections-5526",
+        "name": "I-295 @ MM 1 (I-276)",
+        "url": "https://www.511pa.com/map/Cctv/5526",
+        "category": "highway",
+        "location": "I-295, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-295",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.13748,
+          "lng": -74.89316
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-95-bothdirections-5527",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-95-bothdirections-5527",
+        "name": "I-95 @ Exit 40 PA TURNPIKE",
+        "url": "https://www.511pa.com/map/Cctv/5527",
+        "category": "highway",
+        "location": "I-95, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-95",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.12413,
+          "lng": -74.88823
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-80-bothdirections-5600",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-80-bothdirections-5600",
+        "name": "I-80 @ EXIT 262 (PA 309 MOUNTAIN TOP/HAZLETON)",
+        "url": "https://www.511pa.com/map/Cctv/5600",
+        "category": "highway",
+        "location": "I-80, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-80",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 41.05364,
+          "lng": -75.95936
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-309-northbound-5607",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-309-northbound-5607",
+        "name": "PA-309 @ BETHLEHEM PIKE OVERPASS",
+        "url": "https://www.511pa.com/map/Cctv/5607",
+        "category": "highway",
+        "location": "PA 309, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 309",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.1958,
+          "lng": -75.22398
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-95-northbound-5648",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-95-northbound-5648",
+        "name": "I-95 @ EXIT 37 (PA-132/STREET RD)",
+        "url": "https://www.511pa.com/map/Cctv/5648",
+        "category": "highway",
+        "location": "I-95, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-95",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.08325,
+          "lng": -74.93477
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-113-westbound-5744",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-113-westbound-5744",
+        "name": "PA 113 @ PA 63 MAIN ST",
+        "url": "https://www.511pa.com/map/Cctv/5744",
+        "category": "highway",
+        "location": "PA 113, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 113",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.283,
+          "lng": -75.392
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-95-northbound-5760",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-95-northbound-5760",
+        "name": "I-95 @ MM 35.2 (SOUTH OF of PA-132/STREET RD)",
+        "url": "https://www.511pa.com/map/Cctv/5760",
+        "category": "highway",
+        "location": "I-95, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-95",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.07406,
+          "lng": -74.94883
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-sumneytown-pike-westbound-5886",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-sumneytown-pike-westbound-5886",
+        "name": "SUMNEYTOWN PIKE @ RUTH RD",
+        "url": "https://www.511pa.com/map/Cctv/5886",
+        "category": "highway",
+        "location": "Sumneytown Pike, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Sumneytown Pike",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.262,
+          "lng": -75.368
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-i-81-northbound-5891",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-i-81-northbound-5891",
+        "name": "I-81 @ MM 156 (REST AREA DORRANCE)",
+        "url": "https://www.511pa.com/map/Cctv/5891",
+        "category": "highway",
+        "location": "I-81, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "I-81",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 41.10136,
+          "lng": -75.96087
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-sumneytown-pike-northbound-5919",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-sumneytown-pike-northbound-5919",
+        "name": "SUMNEYTOWN PIKE @ WALNUT ST",
+        "url": "https://www.511pa.com/map/Cctv/5919",
+        "category": "highway",
+        "location": "Sumneytown Pike, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Sumneytown Pike",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.211,
+          "lng": -75.278
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-sumneytown-pike-northbound-5968",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-sumneytown-pike-northbound-5968",
+        "name": "SUMNEYTOWN PIKE @ ALLENTOWN RD",
+        "url": "https://www.511pa.com/map/Cctv/5968",
+        "category": "highway",
+        "location": "Sumneytown Pike, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Sumneytown Pike",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.219,
+          "lng": -75.297
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-63-northbound-6079",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-63-northbound-6079",
+        "name": "63 W-7.8 Ruth Rd",
+        "url": "https://www.511pa.com/map/Cctv/6079",
+        "category": "highway",
+        "location": "PA 63, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 63",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.262186,
+          "lng": -75.368406
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-63-northbound-6080",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-63-northbound-6080",
+        "name": "63 W-7.62 Quarry Rd",
+        "url": "https://www.511pa.com/map/Cctv/6080",
+        "category": "highway",
+        "location": "PA 63, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 63",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.264011,
+          "lng": -75.3707
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-63-northbound-6081",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-63-northbound-6081",
+        "name": "63 W-7.24 Clemens Rd",
+        "url": "https://www.511pa.com/map/Cctv/6081",
+        "category": "highway",
+        "location": "PA 63, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 63",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.267452,
+          "lng": -75.376429
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-pa-63-northbound-6082",
+      "provider": "www.511pa.com",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-pa-63-northbound-6082",
+        "name": "63 W-7 Oak/Alderfers",
+        "url": "https://www.511pa.com/map/Cctv/6082",
+        "category": "highway",
+        "location": "PA 63, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "PA 63",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.269795,
+          "lng": -75.37949
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ne-me-me-161-ea-2315",
+      "provider": "newengland511.org",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ne-me-me-161-ea-2315",
+        "name": "Rt 161 mile 81 (Allagash)",
+        "url": "https://newengland511.org/map/Cctv/2315",
+        "category": "highway",
+        "location": "Rt 161 mile 81 (Allagash), Maine",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Allagash",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 47.10757,
+          "lng": -68.95663
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ga-13036-i-75n",
+      "provider": "us-georgia-511",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ga-13036-i-75n",
+        "name": "GDOT-0420: I-75 N at CantonRoadConn MM 266.7 (Cobb)",
+        "url": "https://511ga.org/map/Cctv/20446",
+        "category": "highway",
+        "location": "Cobb, Georgia, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Cobb",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 33.98494,
+          "lng": -84.542066
+        },
+        "source_id": "us-georgia-511",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ga-13443-i-20e",
+      "provider": "us-georgia-511",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ga-13443-i-20e",
+        "name": "GDOT-0364: I-20 E before GreshamRd MM 62.5 (DeKalb)",
+        "url": "https://511ga.org/map/Cctv/20853",
+        "category": "highway",
+        "location": "DeKalb, Georgia, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "DeKalb",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 33.719357,
+          "lng": -84.318286
+        },
+        "source_id": "us-georgia-511",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ga-13717-sr166e",
+      "provider": "us-georgia-511",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ga-13717-sr166e",
+        "name": "GDOT-1342: SR166 E at PerkersonRd MM 14 (Fulton)",
+        "url": "https://511ga.org/map/Cctv/21127",
+        "category": "highway",
+        "location": "Fulton, Georgia, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Fulton",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 33.696427,
+          "lng": -84.412075
+        },
+        "source_id": "us-georgia-511",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-6313-traffic-closest-to-camera-is-traveling-eastbound",
+      "provider": "us-pennsylvania",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-6313-traffic-closest-to-camera-is-traveling-eastbound",
+        "name": "Traffic closest to camera is traveling Eastbound",
+        "url": "https://www.511pa.com/map/Cctv/6313",
+        "category": "highway",
+        "location": "PA 63, Montgomery, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Kulpsville",
+        "coordinates": {
+          "lat": 40.25583,
+          "lng": -75.35468
+        },
+        "source_id": "us-pennsylvania",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-6365-traffic-closest-to-camera-is-traveling-northbound",
+      "provider": "us-pennsylvania",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-6365-traffic-closest-to-camera-is-traveling-northbound",
+        "name": "Traffic closest to camera is traveling Northbound",
+        "url": "https://www.511pa.com/map/Cctv/6365",
+        "category": "highway",
+        "location": "PA33, Pennsylvania, USA",
+        "timezone": "",
+        "country": "US",
+        "city": "",
+        "coordinates": null,
+        "source_id": "us-pennsylvania",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "minimal",
+          "missing": [
+            "city",
+            "timezone",
+            "coordinates"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pa-6368-traffic-closest-to-camera-is-traveling-northbound",
+      "provider": "us-pennsylvania",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-6368-traffic-closest-to-camera-is-traveling-northbound",
+        "name": "Traffic closest to camera is traveling Northbound",
+        "url": "https://www.511pa.com/map/Cctv/6368",
+        "category": "highway",
+        "location": "US 13, Bucks, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Tullytown",
+        "coordinates": {
+          "lat": 40.12877,
+          "lng": -74.83485
+        },
+        "source_id": "us-pennsylvania",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-6369-traffic-closest-to-camera-is-traveling-northbound",
+      "provider": "us-pennsylvania",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-6369-traffic-closest-to-camera-is-traveling-northbound",
+        "name": "Traffic closest to camera is traveling Northbound",
+        "url": "https://www.511pa.com/map/Cctv/6369",
+        "category": "highway",
+        "location": "US 13, Bucks, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Bristol",
+        "coordinates": {
+          "lat": 40.11343,
+          "lng": -74.85096
+        },
+        "source_id": "us-pennsylvania",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "pa-6370-traffic-closest-to-camera-is-traveling-southbound",
+      "provider": "us-pennsylvania",
+      "removed_at": "2026-12-12T17:55:01.634Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "pa-6370-traffic-closest-to-camera-is-traveling-southbound",
+        "name": "Traffic closest to camera is traveling Southbound",
+        "url": "https://www.511pa.com/map/Cctv/6370",
+        "category": "highway",
+        "location": "US 13, Bucks, Pennsylvania, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Bristol",
+        "coordinates": {
+          "lat": 40.1178,
+          "lng": -74.84584
+        },
+        "source_id": "us-pennsylvania",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }
