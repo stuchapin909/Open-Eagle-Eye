@@ -744893,5 +744893,138 @@
       "level": "full",
       "missing": []
     }
+  },
+  {
+    "id": "us-minnesota-mndot-C30060",
+    "name": "U.S.169 SB @ T.H.41 (Co Rd 78 - MP 106.5)",
+    "url": "https://public.carsprogram.org/cameras/MN/C30060",
+    "city": "2 miles south of Chaska",
+    "country": "US",
+    "location": "MN 41, Minnesota",
+    "category": "highway",
+    "timezone": "America/Chicago",
+    "coordinates": {
+      "lat": 44.766012,
+      "lng": -93.578856
+    },
+    "verified": true,
+    "auth": {
+      "required": false
+    },
+    "source_id": "us-minnesota-mndot",
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-123615",
+    "name": "Blacksmith Fork Canyon Rd / SR-101 @ Hyrum City Park / MP 14.2, CA",
+    "url": "https://udottraffic.utah.gov/map/Cctv/123615",
+    "category": "highway",
+    "location": "Callao, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Callao",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 41.627232,
+      "lng": -111.68774
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "us-minnesota-mndot-C30582",
+    "name": "I-35 NB @ Co Rd 25 (MP 16.1)",
+    "url": "https://public.carsprogram.org/cameras/MN/C30582",
+    "city": "4 miles north of Albert Lea",
+    "country": "US",
+    "location": "I-35, Minnesota",
+    "category": "highway",
+    "timezone": "America/Chicago",
+    "coordinates": {
+      "lat": 43.724528,
+      "lng": -93.320465
+    },
+    "verified": true,
+    "auth": {
+      "required": false
+    },
+    "source_id": "us-minnesota-mndot",
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "us-minnesota-mndot-C30678",
+    "name": "I-94 EB @ U.S.75",
+    "url": "https://public.carsprogram.org/cameras/MN/C30678",
+    "city": "Moorhead",
+    "country": "US",
+    "location": "I-94, Minnesota",
+    "category": "highway",
+    "timezone": "America/Chicago",
+    "coordinates": {
+      "lat": 46.846966,
+      "lng": -96.769133
+    },
+    "verified": true,
+    "auth": {
+      "required": false
+    },
+    "source_id": "us-minnesota-mndot",
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "us-minnesota-mndot-C9426",
+    "name": "I-94 WB E of Co Rd 24 (94-36.69)",
+    "url": "https://public.carsprogram.org/cameras/MN/C9426",
+    "city": "2 miles east of Rothsay",
+    "country": "US",
+    "location": "I-94, Minnesota",
+    "category": "highway",
+    "timezone": "America/Chicago",
+    "coordinates": {
+      "lat": 46.469314,
+      "lng": -96.262125
+    },
+    "verified": true,
+    "auth": {
+      "required": false
+    },
+    "source_id": "us-minnesota-mndot",
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "za-37-4",
+    "name": "WC CCTV R300 311",
+    "url": "https://www.i-traffic.co.za/map/Cctv/37--4",
+    "city": "City Of Cape Town",
+    "country": "ZA",
+    "location": "R300, South Africa",
+    "category": "highway",
+    "timezone": "Africa/Johannesburg",
+    "coordinates": {
+      "lat": -33.906332,
+      "lng": 18.673499
+    },
+    "verified": false,
+    "auth": false,
+    "source_id": "za-itraffic",
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
   }
 ]
