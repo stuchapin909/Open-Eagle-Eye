@@ -268377,6 +268377,62 @@
         }
       },
       "last_reason": "Security/HTTP: HTTP 403"
+    },
+    {
+      "id": "ut-122588",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-14T18:48:03.015Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-122588",
+        "name": "SR-31 @ Milepost 13.15, SP",
+        "url": "https://udottraffic.utah.gov/map/Cctv/122588",
+        "category": "highway",
+        "location": "Springville, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Springville",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.6207,
+          "lng": -111.31337
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ut-123069",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-14T18:48:03.015Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-123069",
+        "name": "I-70 RWIS @ SR-24 / MP 49.33, SIG",
+        "url": "https://udottraffic.utah.gov/map/Cctv/123069",
+        "category": "city",
+        "location": "Utah, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Utah",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 38.87622,
+          "lng": -111.95875
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }
