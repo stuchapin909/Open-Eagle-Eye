@@ -413357,6 +413357,63 @@
           "missing": []
         }
       }
+    },
+    {
+      "id": "ut-123126",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-18T09:20:32.390Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-123126",
+        "name": "I-15 SB @ Milepost 217.7, JU",
+        "url": "https://udottraffic.utah.gov/map/Cctv/123126",
+        "category": "highway",
+        "location": "Juab, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Juab",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.62688,
+          "lng": -111.90504
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-fordham-rd-grand-concourse",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-18T09:20:32.390Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-fordham-rd-grand-concourse",
+        "name": "Fordham Rd @  Grand Concourse",
+        "url": "https://nyctmc.org/api/cameras/f6ca5824-45da-48a9-8268-2725eed58b79/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.862444,
+          "lng": -73.897131
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }
