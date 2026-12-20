@@ -592042,5 +592042,353 @@
       "level": "full",
       "missing": []
     }
+  },
+  {
+    "id": "ut-118146",
+    "name": "SR-44 @ Milepost 5.24, DG",
+    "url": "https://udottraffic.utah.gov/map/Cctv/118146",
+    "category": "highway",
+    "location": "Daggett, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Daggett",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 40.85234,
+      "lng": -109.57328
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-120364",
+    "name": "US-91 @ UT/ID State Line / MP 45.27, CA",
+    "url": "https://udottraffic.utah.gov/map/Cctv/120364",
+    "category": "highway",
+    "location": "Callao, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Callao",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 41.99872,
+      "lng": -111.81256
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-120456",
+    "name": "SR-65 RWIS NB @ Big Mountain Pass / SL-MN Co Line / MP 8.4, SL",
+    "url": "https://udottraffic.utah.gov/map/Cctv/120456",
+    "category": "city",
+    "location": "Salt Lake City, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Salt Lake City",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 40.82739,
+      "lng": -111.65433
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-121852",
+    "name": "US-6 @ Billies Mtn / MP 186.37, UT",
+    "url": "https://udottraffic.utah.gov/map/Cctv/121852",
+    "category": "highway",
+    "location": "Utah, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Utah",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 40.00091,
+      "lng": -111.48781
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-122067",
+    "name": "SR-35 RWIS EB @ Wolf Creek Pass / MP 19.33, WA",
+    "url": "https://udottraffic.utah.gov/map/Cctv/122067",
+    "category": "city",
+    "location": "Washington, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Washington",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 40.4872,
+      "lng": -111.0344
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-122124",
+    "name": "US-89 RWIS SB @ Piute Reservoir / MP 171.8, PT",
+    "url": "https://udottraffic.utah.gov/map/Cctv/122124",
+    "category": "highway",
+    "location": "Parowan, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Parowan",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 38.33885,
+      "lng": -112.21789
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-122144",
+    "name": "US-6 RWIS EB @ Red Narrows / MP 192.9, UT",
+    "url": "https://udottraffic.utah.gov/map/Cctv/122144",
+    "category": "city",
+    "location": "Utah, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Utah",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 39.989,
+      "lng": -111.37
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-122369",
+    "name": "North Ogden Canyon Rd @ Ben Lomond Trailhead, WB",
+    "url": "https://udottraffic.utah.gov/map/Cctv/122369",
+    "category": "city",
+    "location": "Woodruff, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Woodruff",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 41.32069,
+      "lng": -111.89926
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-122567",
+    "name": "I-15 RWIS NB @ 4000 N / MP 368.83, BE",
+    "url": "https://udottraffic.utah.gov/map/Cctv/122567",
+    "category": "highway",
+    "location": "Pleasant Grove, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Pleasant Grove",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 41.58227,
+      "lng": -112.07223
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-123616",
+    "name": "SR-12 RWIS NB @ Boulder Summit / MP 100.86, GA",
+    "url": "https://udottraffic.utah.gov/map/Cctv/123616",
+    "category": "highway",
+    "location": "Grantsville, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Grantsville",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 38.0432,
+      "lng": -111.3269
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "nyc-rt-9a-morris-north-104-100-80",
+    "name": "Rt. 9A @ Morris North - 104.100:80",
+    "url": "https://nyctmc.org/api/cameras/1aa06d0b-9acb-4642-b7c2-aa7e45eb6122/image",
+    "category": "city",
+    "location": "New York City, New York, USA",
+    "timezone": "America/New_York",
+    "country": "US",
+    "city": "New York",
+    "coordinates": {
+      "lat": 40.706699,
+      "lng": -74.015881
+    },
+    "source_id": "us-nyc-dot",
+    "verified": true,
+    "auth": false,
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "nyc-5-ave-65-st",
+    "name": "5 Ave @ 65 St",
+    "url": "https://nyctmc.org/api/cameras/536e3949-f21d-4fa1-b395-8827e812e689/image",
+    "category": "city",
+    "location": "New York City, New York, USA",
+    "timezone": "America/New_York",
+    "country": "US",
+    "city": "New York",
+    "coordinates": {
+      "lat": 40.768025,
+      "lng": -73.970282
+    },
+    "source_id": "us-nyc-dot",
+    "verified": true,
+    "auth": false,
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "nyc-henry-hudson-pkwy-99-st",
+    "name": "Henry Hudson Pkwy @ 99 St",
+    "url": "https://nyctmc.org/api/cameras/bb39deae-1c17-429a-a493-e7144408d011/image",
+    "category": "city",
+    "location": "New York City, New York, USA",
+    "timezone": "America/New_York",
+    "country": "US",
+    "city": "New York",
+    "coordinates": {
+      "lat": 40.798398,
+      "lng": -73.97536
+    },
+    "source_id": "us-nyc-dot",
+    "verified": true,
+    "auth": false,
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-122588",
+    "name": "SR-31 @ Milepost 13.15, SP",
+    "url": "https://udottraffic.utah.gov/map/Cctv/122588",
+    "category": "highway",
+    "location": "Springville, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Springville",
+    "verified": true,
+    "auth": false,
+    "coordinates": {
+      "lat": 39.6207,
+      "lng": -111.31337
+    },
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "us-minnesota-mndot-C30007",
+    "name": "T.H.371 SB @ Co Rd 77 WB (CR77 West/CR13 East)",
+    "url": "https://public.carsprogram.org/cameras/MN/C30007",
+    "city": "Nisswa",
+    "country": "US",
+    "location": "MN 371, Minnesota",
+    "category": "highway",
+    "timezone": "America/Chicago",
+    "coordinates": {
+      "lat": 46.500095,
+      "lng": -94.298007
+    },
+    "verified": true,
+    "auth": {
+      "required": false
+    },
+    "source_id": "us-minnesota-mndot",
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "nyc-fordham-rd-grand-concourse",
+    "name": "Fordham Rd @  Grand Concourse",
+    "url": "https://nyctmc.org/api/cameras/f6ca5824-45da-48a9-8268-2725eed58b79/image",
+    "category": "city",
+    "location": "New York City, New York, USA",
+    "timezone": "America/New_York",
+    "country": "US",
+    "city": "New York",
+    "coordinates": {
+      "lat": 40.862444,
+      "lng": -73.897131
+    },
+    "source_id": "us-nyc-dot",
+    "verified": true,
+    "auth": false,
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
+  },
+  {
+    "id": "ut-180417-9000-s-sr-209-450-w-snd",
+    "name": "9000 S / SR-209 @ 450 W, SND",
+    "url": "https://udottraffic.utah.gov/map/Cctv/180417",
+    "category": "highway",
+    "location": "SR-209, Utah, USA",
+    "timezone": "America/Denver",
+    "country": "US",
+    "city": "Sandy",
+    "coordinates": {
+      "lat": 40.587978,
+      "lng": -111.904062
+    },
+    "source_id": "us-utah-udot",
+    "verified": true,
+    "auth": false,
+    "completeness": {
+      "level": "full",
+      "missing": []
+    }
   }
 ]
