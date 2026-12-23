@@ -539407,6 +539407,63 @@
           "missing": []
         }
       }
+    },
+    {
+      "id": "us-minnesota-mndot-C30244",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2026-12-23T09:48:35.535Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C30244",
+        "name": "T.H.10 EB @ Round Lake Blvd NB",
+        "url": "https://public.carsprogram.org/cameras/MN/C30244",
+        "city": "Coon Rapids",
+        "country": "US",
+        "location": "US 10, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 45.204204,
+          "lng": -93.357544
+        },
+        "verified": true,
+        "auth": false,
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ut-120455",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-23T09:48:35.535Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-120455",
+        "name": "SR-62 @ Milepost 26.28, PT",
+        "url": "https://udottraffic.utah.gov/map/Cctv/120455",
+        "category": "highway",
+        "location": "Parowan, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Parowan",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 38.35963,
+          "lng": -111.94249
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }
