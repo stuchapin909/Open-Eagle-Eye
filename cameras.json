@@ -354511,26 +354511,6 @@
     }
   },
   {
-    "id": "de-wendelstein-observatory",
-    "name": "Wendelstein Observatory",
-    "url": "https://www.foto-webcam.eu/webcam/wendelstein/current/1200.jpg",
-    "country": "DE",
-    "city": "Bayern",
-    "category": "aurora",
-    "location": "Wendelstein Observatory, Bayern, Germany",
-    "timezone": "Europe/Berlin",
-    "coordinates": {
-      "lat": 47.7,
-      "lng": 12
-    },
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "auth": false,
     "category": "highway",
     "city": "East St. Louis",
@@ -514654,26 +514634,6 @@
     }
   },
   {
-    "id": "ut-122362",
-    "name": "US-89 @ Milepost 35.7, KN",
-    "url": "https://udottraffic.utah.gov/map/Cctv/122362",
-    "category": "highway",
-    "location": "Kanosh, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Kanosh",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 37.14454,
-      "lng": -112.06985
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "ut-123065",
     "name": "US-191 @ Cedar Springs Rd / MP 391.77, DG",
     "url": "https://udottraffic.utah.gov/map/Cctv/123065",
@@ -550821,26 +550781,6 @@
     }
   },
   {
-    "id": "ut-123566",
-    "name": "SR-24 @ Milepost 40.98, WE",
-    "url": "https://udottraffic.utah.gov/map/Cctv/123566",
-    "category": "highway",
-    "location": "Utah, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Utah",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 38.4502,
-      "lng": -111.82265
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "ut-170413-little-cottonwood-rd-sr-210-entry-2",
     "name": "Little Cottonwood Rd / SR-210 @ Entry 2",
     "url": "https://udottraffic.utah.gov/map/Cctv/170413",
@@ -553627,26 +553567,6 @@
     "coordinates": {
       "lat": 38.90374,
       "lng": -110.562
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "ut-123071",
-    "name": "I-15 RWIS NB @ Rocky Ridge / MP 241.4, JU",
-    "url": "https://udottraffic.utah.gov/map/Cctv/123071",
-    "category": "highway",
-    "location": "Juab, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Juab",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 39.93695,
-      "lng": -111.8114
     },
     "completeness": {
       "level": "full",
