@@ -345260,27 +345260,6 @@
     }
   },
   {
-    "id": "za-287-4",
-    "name": "WC CCTV N1 C194",
-    "url": "https://www.i-traffic.co.za/map/Cctv/287--4",
-    "city": "Cape Winelands",
-    "country": "ZA",
-    "location": "N1, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -33.48675,
-      "lng": 19.66258
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "za-288-3",
     "name": "N3-CCTV-201C",
     "url": "https://www.i-traffic.co.za/map/Cctv/288--3",
@@ -376532,26 +376511,6 @@
       "missing": [
         "coordinates"
       ]
-    }
-  },
-  {
-    "id": "us-lake-barcroft-dam",
-    "name": "Lake Barcroft Dam",
-    "url": "https://www.worldcam.pl/images/webcams/420x236/64b51b2b67041.jpg",
-    "country": "US",
-    "city": "Falls Church",
-    "category": "dam",
-    "location": "Lake Barcroft Dam, Falls Church, Virginia, USA",
-    "timezone": "America/New_York",
-    "coordinates": {
-      "lat": 38.8524,
-      "lng": -77.1689
-    },
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
     }
   },
   {
@@ -524726,27 +524685,6 @@
     }
   },
   {
-    "id": "nyc-c5-gcp-07-eb-at-ditmars-blvd-ex9",
-    "name": "C5-GCP-07-EB_at_Ditmars_Blvd-Ex9",
-    "url": "https://nyctmc.org/api/cameras/d3503d31-e652-4618-9442-cf613600ea0b/image",
-    "category": "city",
-    "location": "New York City, New York, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "New York",
-    "coordinates": {
-      "lat": 40.759784,
-      "lng": -73.856583
-    },
-    "source_id": "us-nyc-dot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "nyc-3-ave-76-st",
     "name": "3 AVE @ 76 St",
     "url": "https://nyctmc.org/api/cameras/3df06012-4c10-46e1-81d0-55405342e8df/image",
@@ -539273,27 +539211,6 @@
     }
   },
   {
-    "id": "nyc-c1-mde-05-sb-at-e-153rd-st-ex4",
-    "name": "C1-MDE-05-SB_at_E.153rd_St-Ex4",
-    "url": "https://nyctmc.org/api/cameras/bfdc1e75-c363-49c6-8236-7e9e9c9c1cdd/image",
-    "category": "city",
-    "location": "New York City, New York, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "New York",
-    "coordinates": {
-      "lat": 40.825097,
-      "lng": -73.931354
-    },
-    "source_id": "us-nyc-dot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "nyc-main-st-roosevelt-ave",
     "name": "Main St @ Roosevelt Ave",
     "url": "https://nyctmc.org/api/cameras/23605598-4eb1-46c2-8b80-8a8c124f020a/image",
@@ -553487,26 +553404,6 @@
     "coordinates": {
       "lat": 38.56908,
       "lng": -111.5002
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "ut-122553",
-    "name": "Redwood Rd / SR-68 RWIS SB @ Milepost 16.3, UT",
-    "url": "https://udottraffic.utah.gov/map/Cctv/122553",
-    "category": "highway",
-    "location": "Utah, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Utah",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.1768,
-      "lng": -111.92455
     },
     "completeness": {
       "level": "full",
