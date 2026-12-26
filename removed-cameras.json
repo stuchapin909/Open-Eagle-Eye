@@ -539719,6 +539719,4310 @@
           "missing": []
         }
       }
+    },
+    {
+      "id": "nv-durango-dr-south-cc-215-eb-ramp-4773",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-durango-dr-south-cc-215-eb-ramp-4773",
+        "name": "Durango Dr & South CC 215 EB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/4773",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.06517,
+          "lng": -115.27937
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-515-sb-s-i-215-4811",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-515-sb-s-i-215-4811",
+        "name": "I-515 SB S I-215",
+        "url": "https://www.nvroads.com/map/Cctv/4811",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.03586,
+          "lng": -115.01715
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-cc-215-eb-n-jones-4857",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-cc-215-eb-n-jones-4857",
+        "name": "CC-215 EB N Jones",
+        "url": "https://www.nvroads.com/map/Cctv/4857",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.2747,
+          "lng": -115.2247
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-nb-las-vegas-blvd-4880",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-nb-las-vegas-blvd-4880",
+        "name": "I-15 NB Las Vegas Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/4880",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.31,
+          "lng": -114.9532
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us93-ely-wp-mm54-4942",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us93-ely-wp-mm54-4942",
+        "name": "US93 ELY WP MM54",
+        "url": "https://www.nvroads.com/map/Cctv/4942",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.25853,
+          "lng": -114.86148
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr318-sunnyside-ny-mm22-4960",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr318-sunnyside-ny-mm22-4960",
+        "name": "SR318 Sunnyside NY MM22",
+        "url": "https://www.nvroads.com/map/Cctv/4960",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 38.45188,
+          "lng": -115.01271
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr305-austin-mm-0-4978",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr305-austin-mm-0-4978",
+        "name": "SR305 Austin MM 0",
+        "url": "https://www.nvroads.com/map/Cctv/4978",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.50136,
+          "lng": -117.08388
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i580-moana-5000",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i580-moana-5000",
+        "name": "I580 @ Moana",
+        "url": "https://www.nvroads.com/map/Cctv/5000",
+        "category": "highway",
+        "location": "Reno, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Reno",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.4933,
+          "lng": -119.7842
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us395-parr-blvd-ne-5074",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us395-parr-blvd-ne-5074",
+        "name": "US395 @ Parr Blvd NE",
+        "url": "https://www.nvroads.com/map/Cctv/5074",
+        "category": "highway",
+        "location": "Reno, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Reno",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.5734,
+          "lng": -119.80861
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-decatur-blvd-russell-rd-5197",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-decatur-blvd-russell-rd-5197",
+        "name": "Decatur Blvd & Russell Rd",
+        "url": "https://www.nvroads.com/map/Cctv/5197",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.08654,
+          "lng": -115.20768
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-rainbow-blvd-oakey-blvd-5198",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-rainbow-blvd-oakey-blvd-5198",
+        "name": "Rainbow Blvd & Oakey Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5198",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15151,
+          "lng": -115.24356
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-charleston-blvd-buffalo-dr-5199",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-charleston-blvd-buffalo-dr-5199",
+        "name": "Charleston Blvd & Buffalo Dr",
+        "url": "https://www.nvroads.com/map/Cctv/5199",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15896,
+          "lng": -115.26202
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-boulder-hwy-lake-mead-pkwy-5200",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-boulder-hwy-lake-mead-pkwy-5200",
+        "name": "Boulder Hwy & Lake Mead Pkwy",
+        "url": "https://www.nvroads.com/map/Cctv/5200",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.03965,
+          "lng": -114.98167
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-boulder-hwy-flamingo-blvd-5201",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-boulder-hwy-flamingo-blvd-5201",
+        "name": "Boulder Hwy & Flamingo Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5201",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.11483,
+          "lng": -115.06663
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-durango-dr-north-cc-215-wb-ramp-5202",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-durango-dr-north-cc-215-wb-ramp-5202",
+        "name": "Durango Dr & North CC 215 WB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5202",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.28085,
+          "lng": -115.28783
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-charleston-blvd-cc-215-nb-ramp-5203",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-charleston-blvd-cc-215-nb-ramp-5203",
+        "name": "Charleston Blvd & CC 215 NB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5203",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15879,
+          "lng": -115.33663
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-grand-central-pkwy-premium-outlet-mall-5204",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-grand-central-pkwy-premium-outlet-mall-5204",
+        "name": "Grand Central Pkwy & Premium Outlet Mall",
+        "url": "https://www.nvroads.com/map/Cctv/5204",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.16165,
+          "lng": -115.15772
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-grand-central-pkwy-bonneville-alta-5205",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-grand-central-pkwy-bonneville-alta-5205",
+        "name": "Grand Central Pkwy & Bonneville-Alta",
+        "url": "https://www.nvroads.com/map/Cctv/5205",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.16648,
+          "lng": -115.15552
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-lake-mead-n-5206",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-lake-mead-n-5206",
+        "name": "I-15 SB Lake Mead N",
+        "url": "https://www.nvroads.com/map/Cctv/5206",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.19612,
+          "lng": -115.13946
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-rainbow-blvd-south-cc-215-wb-ramp-5207",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-rainbow-blvd-south-cc-215-wb-ramp-5207",
+        "name": "Rainbow Blvd & South CC 215 WB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5207",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.06758,
+          "lng": -115.24245
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-flamingo-rd-cc-215-nb-ramp-5209",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-flamingo-rd-cc-215-nb-ramp-5209",
+        "name": "Flamingo Rd & CC 215 NB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5209",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.11514,
+          "lng": -115.30127
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sunset-rd-cc-215-nb-ramp-5210",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sunset-rd-cc-215-nb-ramp-5210",
+        "name": "Sunset Rd & CC 215 NB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5210",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.07033,
+          "lng": -115.28778
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-russell-rd-cc-215-nb-ramp-5211",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-russell-rd-cc-215-nb-ramp-5211",
+        "name": "Russell Rd & CC 215 NB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5211",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.08521,
+          "lng": -115.28754
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-durango-dr-south-cc215-wb-ramp-5212",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-durango-dr-south-cc215-wb-ramp-5212",
+        "name": "Durango Dr & South CC215 WB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5212",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.06737,
+          "lng": -115.27939
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-town-center-dr-cc-215-5213",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-town-center-dr-cc-215-5213",
+        "name": "Town Center Dr & CC 215",
+        "url": "https://www.nvroads.com/map/Cctv/5213",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.1221,
+          "lng": -115.3259
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sahara-ave-cc-215-nb-5214",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sahara-ave-cc-215-nb-5214",
+        "name": "Sahara Ave & CC 215 NB",
+        "url": "https://www.nvroads.com/map/Cctv/5214",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.14436,
+          "lng": -115.33578
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-elkhorn-rd-grand-montecito-pkwy-5215",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-elkhorn-rd-grand-montecito-pkwy-5215",
+        "name": "Elkhorn Rd & Grand Montecito Pkwy",
+        "url": "https://www.nvroads.com/map/Cctv/5215",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.29199,
+          "lng": -115.28417
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-jones-blvd-south-cc-215-215-wb-ramp-5216",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-jones-blvd-south-cc-215-215-wb-ramp-5216",
+        "name": "Jones Blvd & South CC 215 215 WB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5216",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.068,
+          "lng": -115.22447
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-nb-carey-5217",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-nb-carey-5217",
+        "name": "I-15 NB Carey",
+        "url": "https://www.nvroads.com/map/Cctv/5217",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.20319,
+          "lng": -115.13412
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-between-cheyenne-and-carey-5218",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-between-cheyenne-and-carey-5218",
+        "name": "I-15 SB between Cheyenne and Carey",
+        "url": "https://www.nvroads.com/map/Cctv/5218",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.2148,
+          "lng": -115.12679
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-cheyenne-5219",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-cheyenne-5219",
+        "name": "I-15 SB Cheyenne",
+        "url": "https://www.nvroads.com/map/Cctv/5219",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.21801,
+          "lng": -115.12426
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-alexander-5220",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-alexander-5220",
+        "name": "I-15 SB Alexander",
+        "url": "https://www.nvroads.com/map/Cctv/5220",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.2291,
+          "lng": -115.11623
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-nb-craig-rd-speed-5221",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-nb-craig-rd-speed-5221",
+        "name": "I-15 NB Craig Rd Speed",
+        "url": "https://www.nvroads.com/map/Cctv/5221",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.23994,
+          "lng": -115.10147
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-blue-diamond-rd-rainbow-blvd-5222",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-blue-diamond-rd-rainbow-blvd-5222",
+        "name": "Blue DIamond Rd & Rainbow Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5222",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.02222,
+          "lng": -115.24378
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-blue-diamond-rd-jones-blvd-5223",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-blue-diamond-rd-jones-blvd-5223",
+        "name": "Blue Diamond Rd & Jones Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5223",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.02529,
+          "lng": -115.22588
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-blue-diamond-rd-valley-view-blvd-5224",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-blue-diamond-rd-valley-view-blvd-5224",
+        "name": "Blue Diamond Rd & Valley View Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5224",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.0401,
+          "lng": -115.19041
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-blue-diamond-rd-decatur-blvd-5225",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-blue-diamond-rd-decatur-blvd-5225",
+        "name": "Blue Diamond Rd & Decatur Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5225",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.03209,
+          "lng": -115.20818
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-summerlin-pkwy-durango-dr-wb-ramp-5226",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-summerlin-pkwy-durango-dr-wb-ramp-5226",
+        "name": "Summerlin Pkwy & Durango Dr WB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5226",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17864,
+          "lng": -115.2785
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-summerlin-pkwy-durango-dr-eb-ramp-5227",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-summerlin-pkwy-durango-dr-eb-ramp-5227",
+        "name": "Summerlin Pkwy & Durango Dr EB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5227",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.1763,
+          "lng": -115.27842
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-casino-center-blvd-ogden-ave-5228",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-casino-center-blvd-ogden-ave-5228",
+        "name": "Casino Center Blvd & Ogden Ave",
+        "url": "https://www.nvroads.com/map/Cctv/5228",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17195,
+          "lng": -115.14314
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-casino-center-blvd-bonneville-ave-5229",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-casino-center-blvd-bonneville-ave-5229",
+        "name": "Casino Center Blvd & Bonneville Ave",
+        "url": "https://www.nvroads.com/map/Cctv/5229",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.16489,
+          "lng": -115.14809
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sahara-ave-paradise-rd-festival-5230",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sahara-ave-paradise-rd-festival-5230",
+        "name": "Sahara Ave & Paradise Rd - Festival",
+        "url": "https://www.nvroads.com/map/Cctv/5230",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.14388,
+          "lng": -115.15459
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-nb-s-i-215-dual-5232",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-nb-s-i-215-dual-5232",
+        "name": "I-15 NB S I-215 (dual)",
+        "url": "https://www.nvroads.com/map/Cctv/5232",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.06285,
+          "lng": -115.18025
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-flamingo-5235",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-flamingo-5235",
+        "name": "I-15 SB Flamingo",
+        "url": "https://www.nvroads.com/map/Cctv/5235",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.11115,
+          "lng": -115.18105
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-west-4th-st-woodland-roundabout-5236",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-west-4th-st-woodland-roundabout-5236",
+        "name": "West 4th St @ Woodland Roundabout",
+        "url": "https://www.nvroads.com/map/Cctv/5236",
+        "category": "highway",
+        "location": "Reno, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Reno",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.50925,
+          "lng": -119.89655
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-spring-mtn-5237",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-spring-mtn-5237",
+        "name": "I-15 SB Spring Mtn",
+        "url": "https://www.nvroads.com/map/Cctv/5237",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.12193,
+          "lng": -115.181
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-oakey-5240",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-oakey-5240",
+        "name": "I-15 SB Oakey",
+        "url": "https://www.nvroads.com/map/Cctv/5240",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15136,
+          "lng": -115.16545
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-charleston-on-5241",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-charleston-on-5241",
+        "name": "I-15 SB Charleston On",
+        "url": "https://www.nvroads.com/map/Cctv/5241",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.16268,
+          "lng": -115.16164
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-charleston-blvd-jones-blvd-5242",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-charleston-blvd-jones-blvd-5242",
+        "name": "Charleston Blvd & Jones Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5242",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15907,
+          "lng": -115.22369
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-charleston-blvd-durango-dr-5243",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-charleston-blvd-durango-dr-5243",
+        "name": "Charleston Blvd & Durango Dr",
+        "url": "https://www.nvroads.com/map/Cctv/5243",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15923,
+          "lng": -115.28056
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-durango-dr-us-95-nb-ramp-5244",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-durango-dr-us-95-nb-ramp-5244",
+        "name": "Durango Dr & US 95 NB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5244",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.29934,
+          "lng": -115.28528
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-nb-lake-mead-s-5245",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-nb-lake-mead-s-5245",
+        "name": "I-15 NB Lake Mead S",
+        "url": "https://www.nvroads.com/map/Cctv/5245",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.19567,
+          "lng": -115.13847
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-515-nb-pecos-5246",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-515-nb-pecos-5246",
+        "name": "I-515 NB Pecos",
+        "url": "https://www.nvroads.com/map/Cctv/5246",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.1673,
+          "lng": -115.09924
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-charleston-blvd-town-center-dr-5249",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-charleston-blvd-town-center-dr-5249",
+        "name": "Charleston Blvd & Town Center Dr",
+        "url": "https://www.nvroads.com/map/Cctv/5249",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15914,
+          "lng": -115.32291
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-515-sb-i-15-turtles-5250",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-515-sb-i-15-turtles-5250",
+        "name": "I-515 SB I-15 (Turtles)",
+        "url": "https://www.nvroads.com/map/Cctv/5250",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17385,
+          "lng": -115.15308
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-charleston-blvd-pavilion-center-dr-5251",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-charleston-blvd-pavilion-center-dr-5251",
+        "name": "Charleston Blvd & Pavilion Center Dr",
+        "url": "https://www.nvroads.com/map/Cctv/5251",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15924,
+          "lng": -115.33089
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-215-wb-i-15-5252",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-215-wb-i-15-5252",
+        "name": "I-215 WB I-15",
+        "url": "https://www.nvroads.com/map/Cctv/5252",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.06615,
+          "lng": -115.18214
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-craig-rd-decatur-blvd-5253",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-craig-rd-decatur-blvd-5253",
+        "name": "Craig Rd & Decatur Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5253",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.23903,
+          "lng": -115.20789
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-craig-rd-martin-luther-king-blvd-5254",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-craig-rd-martin-luther-king-blvd-5254",
+        "name": "Craig Rd & Martin Luther King Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5254",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.23926,
+          "lng": -115.16167
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-desert-inn-rd-wb-tunnel-exit-5255",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-desert-inn-rd-wb-tunnel-exit-5255",
+        "name": "Desert Inn Rd WB TUNNEL EXIT",
+        "url": "https://www.nvroads.com/map/Cctv/5255",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.13146,
+          "lng": -115.16647
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-craig-rd-losee-rd-speed-5256",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-craig-rd-losee-rd-speed-5256",
+        "name": "Craig Rd & Losee Rd - Speed",
+        "url": "https://www.nvroads.com/map/Cctv/5256",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.24008,
+          "lng": -115.11707
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-blue-diamond-rd-buffalo-dr-5257",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-blue-diamond-rd-buffalo-dr-5257",
+        "name": "Blue Diamond Rd & Buffalo Dr",
+        "url": "https://www.nvroads.com/map/Cctv/5257",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.01995,
+          "lng": -115.26145
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-desert-inn-rd-wb-tunnel-entrance-5258",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-desert-inn-rd-wb-tunnel-entrance-5258",
+        "name": "Desert Inn Rd WB TUNNEL ENTRANCE",
+        "url": "https://www.nvroads.com/map/Cctv/5258",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.13077,
+          "lng": -115.16479
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-desert-inn-rd-eb-tunnel-exit-5259",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-desert-inn-rd-eb-tunnel-exit-5259",
+        "name": "Desert Inn Rd EB TUNNEL EXIT",
+        "url": "https://www.nvroads.com/map/Cctv/5259",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.13057,
+          "lng": -115.16497
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-desert-inn-rd-eb-tunnel-entrance-5260",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-desert-inn-rd-eb-tunnel-entrance-5260",
+        "name": "Desert Inn Rd EB TUNNEL ENTRANCE",
+        "url": "https://www.nvroads.com/map/Cctv/5260",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.13124,
+          "lng": -115.16653
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-lamb-blvd-speed-5261",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-lamb-blvd-speed-5261",
+        "name": "Las Vegas Blvd & Lamb Blvd Speed",
+        "url": "https://www.nvroads.com/map/Cctv/5261",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.22541,
+          "lng": -115.07991
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sandhill-blvd-i-15-5262",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sandhill-blvd-i-15-5262",
+        "name": "Sandhill Blvd & I-15",
+        "url": "https://www.nvroads.com/map/Cctv/5262",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.81208,
+          "lng": -114.06374
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-washington-ave-5263",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-washington-ave-5263",
+        "name": "Las Vegas Blvd & Washington Ave",
+        "url": "https://www.nvroads.com/map/Cctv/5263",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.18102,
+          "lng": -115.13436
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr431-mt-rose-summit-5265",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr431-mt-rose-summit-5265",
+        "name": "SR431 Mt Rose Summit",
+        "url": "https://www.nvroads.com/map/Cctv/5265",
+        "category": "highway",
+        "location": "Reno, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Reno",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.31161,
+          "lng": -119.89967
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-charleston-blvd-grand-central-pkwy-5269",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-charleston-blvd-grand-central-pkwy-5269",
+        "name": "Charleston Blvd & Grand Central Pkwy",
+        "url": "https://www.nvroads.com/map/Cctv/5269",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15918,
+          "lng": -115.15814
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-rainbow-blvd-spring-mountain-rd-5271",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-rainbow-blvd-spring-mountain-rd-5271",
+        "name": "Rainbow Blvd & Spring Mountain Rd",
+        "url": "https://www.nvroads.com/map/Cctv/5271",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.1256,
+          "lng": -115.2433
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-50-austin-la-mm11-5272",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-50-austin-la-mm11-5272",
+        "name": "US-50 Austin LA MM11",
+        "url": "https://www.nvroads.com/map/Cctv/5272",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.4783,
+          "lng": -117.298
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sahara-ave-jones-blvd-5273",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sahara-ave-jones-blvd-5273",
+        "name": "Sahara Ave & Jones Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5273",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.14452,
+          "lng": -115.22553
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-nb-s-of-alexander-5274",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-nb-s-of-alexander-5274",
+        "name": "US 95 NB S of Alexander",
+        "url": "https://www.nvroads.com/map/Cctv/5274",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.22949,
+          "lng": -115.24636
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sahara-ave-rancho-dr-5275",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sahara-ave-rancho-dr-5275",
+        "name": "Sahara Ave & Rancho Dr",
+        "url": "https://www.nvroads.com/map/Cctv/5275",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.1441,
+          "lng": -115.17313
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-charleston-blvd-rainbow-blvd-5277",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-charleston-blvd-rainbow-blvd-5277",
+        "name": "Charleston Blvd & Rainbow Blvd",
+        "url": "https://www.nvroads.com/map/Cctv/5277",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.15896,
+          "lng": -115.24397
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-ann-rd-5278",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-ann-rd-5278",
+        "name": "US 95 SB Ann Rd",
+        "url": "https://www.nvroads.com/map/Cctv/5278",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.26402,
+          "lng": -115.25551
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-nb-n-rancho-5279",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-nb-n-rancho-5279",
+        "name": "US 95 NB N Rancho",
+        "url": "https://www.nvroads.com/map/Cctv/5279",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.25526,
+          "lng": -115.24667
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-boulder-hwy-us-95-sb-ramp-5280",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-boulder-hwy-us-95-sb-ramp-5280",
+        "name": "Boulder Hwy & US 95 SB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5280",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.13683,
+          "lng": -115.09138
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-tropicana-ave-paradise-rd-t-m-5281",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-tropicana-ave-paradise-rd-t-m-5281",
+        "name": "Tropicana Ave & Paradise Rd T&M",
+        "url": "https://www.nvroads.com/map/Cctv/5281",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.10125,
+          "lng": -115.15003
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-st-rose-pkwy-i-15-5282",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-st-rose-pkwy-i-15-5282",
+        "name": "St Rose Pkwy & I-15",
+        "url": "https://www.nvroads.com/map/Cctv/5282",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 35.96191,
+          "lng": -115.18235
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-eastern-ave-cc-215-eb-ramp-5283",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-eastern-ave-cc-215-eb-ramp-5283",
+        "name": "Eastern Ave & CC 215 EB Ramp",
+        "url": "https://www.nvroads.com/map/Cctv/5283",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.02265,
+          "lng": -115.11822
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-lake-mead-blvd-civic-center-dr-5284",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-lake-mead-blvd-civic-center-dr-5284",
+        "name": "Lake Mead Blvd & Civic Center Dr",
+        "url": "https://www.nvroads.com/map/Cctv/5284",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.19609,
+          "lng": -115.11664
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-lake-mead-5285",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-lake-mead-5285",
+        "name": "US 95 SB Lake Mead",
+        "url": "https://www.nvroads.com/map/Cctv/5285",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.19572,
+          "lng": -115.2457
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-craig-rd-speed-5286",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-craig-rd-speed-5286",
+        "name": "Las Vegas Blvd & Craig Rd - Speed",
+        "url": "https://www.nvroads.com/map/Cctv/5286",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.24045,
+          "lng": -115.05499
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-range-rd-speed-5287",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-range-rd-speed-5287",
+        "name": "Las Vegas Blvd & Range Rd - Speed",
+        "url": "https://www.nvroads.com/map/Cctv/5287",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.24631,
+          "lng": -115.04483
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-cheyenne-ave-speed-5288",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-cheyenne-ave-speed-5288",
+        "name": "Las Vegas Blvd & Cheyenne Ave - Speed",
+        "url": "https://www.nvroads.com/map/Cctv/5288",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.2179,
+          "lng": -115.09274
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-nb-n-of-smoke-ranch-5289",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-nb-n-of-smoke-ranch-5289",
+        "name": "US 95 NB N of Smoke Ranch",
+        "url": "https://www.nvroads.com/map/Cctv/5289",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.2071,
+          "lng": -115.2427
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-craig-rd-commerce-st-5291",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-craig-rd-commerce-st-5291",
+        "name": "Craig Rd & Commerce St",
+        "url": "https://www.nvroads.com/map/Cctv/5291",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.23934,
+          "lng": -115.14351
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-eastern-ave-serene-ave-5292",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-eastern-ave-serene-ave-5292",
+        "name": "Eastern Ave & Serene Ave",
+        "url": "https://www.nvroads.com/map/Cctv/5292",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.02068,
+          "lng": -115.11836
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-93-sb-nv-way-dms-73-5293",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-93-sb-nv-way-dms-73-5293",
+        "name": "US-93 SB NV Way (DMS 73)",
+        "url": "https://www.nvroads.com/map/Cctv/5293",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 35.9885,
+          "lng": -114.8328
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-harmon-ave-aria-wy-vdara-wy-cosmo-5294",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-harmon-ave-aria-wy-vdara-wy-cosmo-5294",
+        "name": "Harmon Ave & Aria Wy-Vdara Wy-Cosmo",
+        "url": "https://www.nvroads.com/map/Cctv/5294",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.10874,
+          "lng": -115.17767
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-bob-stupak-5295",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-bob-stupak-5295",
+        "name": "Las Vegas Blvd & Bob Stupak",
+        "url": "https://www.nvroads.com/map/Cctv/5295",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.14635,
+          "lng": -115.15547
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-nb-washington-5296",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-nb-washington-5296",
+        "name": "US 95 NB Washington",
+        "url": "https://www.nvroads.com/map/Cctv/5296",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.181,
+          "lng": -115.243
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-liset-wy-festival-5297",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-liset-wy-festival-5297",
+        "name": "Las Vegas Blvd & Liset Wy - Festival",
+        "url": "https://www.nvroads.com/map/Cctv/5297",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.14187,
+          "lng": -115.15894
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-wynn-f1-5298",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-wynn-f1-5298",
+        "name": "Las Vegas Blvd & Wynn F1",
+        "url": "https://www.nvroads.com/map/Cctv/5298",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.12778,
+          "lng": -115.16753
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-fashion-show-f1-5299",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-fashion-show-f1-5299",
+        "name": "Las Vegas Blvd & Fashion Show F1",
+        "url": "https://www.nvroads.com/map/Cctv/5299",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.12765,
+          "lng": -115.16815
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-mgm-park-ave-arena-5300",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-mgm-park-ave-arena-5300",
+        "name": "Las Vegas Blvd & MGM_Park Ave  Arena",
+        "url": "https://www.nvroads.com/map/Cctv/5300",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.10403,
+          "lng": -115.17266
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-park-ave-s-median-5301",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-park-ave-s-median-5301",
+        "name": "Las Vegas Blvd & Park Ave S Median",
+        "url": "https://www.nvroads.com/map/Cctv/5301",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.10376,
+          "lng": -115.17306
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-nb-washington-5305",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-nb-washington-5305",
+        "name": "I-15 NB Washington",
+        "url": "https://www.nvroads.com/map/Cctv/5305",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.18077,
+          "lng": -115.1449
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-15-sb-owens-5306",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-15-sb-owens-5306",
+        "name": "I-15 SB Owens",
+        "url": "https://www.nvroads.com/map/Cctv/5306",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.18822,
+          "lng": -115.14362
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-nb-w-of-valley-view-5307",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-nb-w-of-valley-view-5307",
+        "name": "US 95 NB W of Valley View",
+        "url": "https://www.nvroads.com/map/Cctv/5307",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17433,
+          "lng": -115.20078
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-decatur-5308",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-decatur-5308",
+        "name": "US 95 SB Decatur",
+        "url": "https://www.nvroads.com/map/Cctv/5308",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17301,
+          "lng": -115.20561
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-515-nb-main-street-5309",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-515-nb-main-street-5309",
+        "name": "I-515 NB Main Street",
+        "url": "https://www.nvroads.com/map/Cctv/5309",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17579,
+          "lng": -115.14654
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i-515-sb-main-street-5310",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i-515-sb-main-street-5310",
+        "name": "I-515 SB Main Street",
+        "url": "https://www.nvroads.com/map/Cctv/5310",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17535,
+          "lng": -115.14664
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-nb-w-of-decatur-5311",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-nb-w-of-decatur-5311",
+        "name": "US 95 NB W of Decatur",
+        "url": "https://www.nvroads.com/map/Cctv/5311",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17429,
+          "lng": -115.21579
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-jones-5312",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-jones-5312",
+        "name": "US 95 SB Jones",
+        "url": "https://www.nvroads.com/map/Cctv/5312",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17372,
+          "lng": -115.22437
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-nb-torrey-pines-5313",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-nb-torrey-pines-5313",
+        "name": "US 95 NB Torrey Pines",
+        "url": "https://www.nvroads.com/map/Cctv/5313",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17397,
+          "lng": -115.2333
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-e-of-rainbow-5314",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-e-of-rainbow-5314",
+        "name": "US 95 SB E of Rainbow",
+        "url": "https://www.nvroads.com/map/Cctv/5314",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17333,
+          "lng": -115.23962
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-city-center-aria-ne-arena-f1-5315",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-city-center-aria-ne-arena-f1-5315",
+        "name": "Las Vegas Blvd & City Center-Aria NE Arena F1",
+        "url": "https://www.nvroads.com/map/Cctv/5315",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.10675,
+          "lng": -115.1727
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-rancho-dr-craig-rd-5316",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-rancho-dr-craig-rd-5316",
+        "name": "Rancho Dr & Craig Rd",
+        "url": "https://www.nvroads.com/map/Cctv/5316",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.23941,
+          "lng": -115.23264
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-s-rancho-5317",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-s-rancho-5317",
+        "name": "US 95 SB S Rancho",
+        "url": "https://www.nvroads.com/map/Cctv/5317",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.1744,
+          "lng": -115.1729
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-lake-mead-blvd-pecos-rd-5318",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-lake-mead-blvd-pecos-rd-5318",
+        "name": "Lake Mead Blvd & Pecos Rd",
+        "url": "https://www.nvroads.com/map/Cctv/5318",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.19602,
+          "lng": -115.09866
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-fort-apache-rd-cc-215-nb-5319",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-fort-apache-rd-cc-215-nb-5319",
+        "name": "Fort Apache Rd & CC 215 NB",
+        "url": "https://www.nvroads.com/map/Cctv/5319",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.11096,
+          "lng": -115.29728
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-w-of-rancho-5320",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-w-of-rancho-5320",
+        "name": "US 95 SB W of Rancho",
+        "url": "https://www.nvroads.com/map/Cctv/5320",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.175,
+          "lng": -115.1826
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-valley-view-5321",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-valley-view-5321",
+        "name": "US 95 SB Valley View",
+        "url": "https://www.nvroads.com/map/Cctv/5321",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.17579,
+          "lng": -115.19281
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-harmon-ave-median-cosmo-f1-5322",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-harmon-ave-median-cosmo-f1-5322",
+        "name": "Las Vegas Blvd & Harmon Ave Median-Cosmo F1",
+        "url": "https://www.nvroads.com/map/Cctv/5322",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.10908,
+          "lng": -115.173
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i580-sb-south-of-bellevue-5323",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i580-sb-south-of-bellevue-5323",
+        "name": "I580 SB South of Bellevue",
+        "url": "https://www.nvroads.com/map/Cctv/5323",
+        "category": "highway",
+        "location": "Reno, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Reno",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.24041,
+          "lng": -119.81271
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i80-imlay-mm144-pe55-8-5324",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i80-imlay-mm144-pe55-8-5324",
+        "name": "I80 Imlay MM144 PE55.8",
+        "url": "https://www.nvroads.com/map/Cctv/5324",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.65135,
+          "lng": -118.165
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-i80-dunphy-mm252-la26-87-5325",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-i80-dunphy-mm252-la26-87-5325",
+        "name": "I80 Dunphy MM252 LA26.87",
+        "url": "https://www.nvroads.com/map/Cctv/5325",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.68638,
+          "lng": -116.594
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr445-calle-de-la-plata-5327",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr445-calle-de-la-plata-5327",
+        "name": "SR445 @ Calle De La Plata",
+        "url": "https://www.nvroads.com/map/Cctv/5327",
+        "category": "highway",
+        "location": "Reno, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Reno",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.66608,
+          "lng": -119.70401
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-6-wb-montgomery-pass-5329",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-6-wb-montgomery-pass-5329",
+        "name": "US 6 WB Montgomery Pass",
+        "url": "https://www.nvroads.com/map/Cctv/5329",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 37.97781,
+          "lng": -118.32243
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95nb-goldfield-summit-5332",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95nb-goldfield-summit-5332",
+        "name": "US 95NB Goldfield Summit",
+        "url": "https://www.nvroads.com/map/Cctv/5332",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 37.68243,
+          "lng": -117.2296
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr445-los-altos-5334",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr445-los-altos-5334",
+        "name": "SR445 @ Los Altos",
+        "url": "https://www.nvroads.com/map/Cctv/5334",
+        "category": "highway",
+        "location": "Reno, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Reno",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.5832,
+          "lng": -119.74353
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr445-goldenview-5335",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr445-goldenview-5335",
+        "name": "SR445 @ Goldenview",
+        "url": "https://www.nvroads.com/map/Cctv/5335",
+        "category": "highway",
+        "location": "Reno, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Reno",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.59369,
+          "lng": -119.73904
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-las-vegas-blvd-warm-springs-rd-5336",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-las-vegas-blvd-warm-springs-rd-5336",
+        "name": "Las Vegas Blvd & Warm Springs Rd",
+        "url": "https://www.nvroads.com/map/Cctv/5336",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.05714,
+          "lng": -115.1721
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr-157-nb-kyle-canyon-5337",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr-157-nb-kyle-canyon-5337",
+        "name": "SR-157 NB Kyle Canyon",
+        "url": "https://www.nvroads.com/map/Cctv/5337",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 36.27574,
+          "lng": -115.51627
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us-95-sb-tonopah-5338",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us-95-sb-tonopah-5338",
+        "name": "US 95 SB TONOPAH",
+        "url": "https://www.nvroads.com/map/Cctv/5338",
+        "category": "highway",
+        "location": "Las Vegas, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Las Vegas",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 38.05355,
+          "lng": -117.2162
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-us93-connors-wp-mm24-5339",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-us93-connors-wp-mm24-5339",
+        "name": "US93 Connors WP MM24",
+        "url": "https://www.nvroads.com/map/Cctv/5339",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.01003,
+          "lng": -114.547
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr227-boyd-k-mm08-el-5340",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr227-boyd-k-mm08-el-5340",
+        "name": "SR227 Boyd K MM08 EL",
+        "url": "https://www.nvroads.com/map/Cctv/5340",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.77875,
+          "lng": -115.65147
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-sr227-spvlypkwy-mm6-7-5341",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-sr227-spvlypkwy-mm6-7-5341",
+        "name": "SR227 SpVlyPkwy MM6.7",
+        "url": "https://www.nvroads.com/map/Cctv/5341",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.78612,
+          "lng": -115.68146
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nv-ir80-susie-cr-mm282-el04-5342",
+      "provider": "www.nvroads.com",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nv-ir80-susie-cr-mm282-el04-5342",
+        "name": "IR80 SUSIE CR MM282 EL04",
+        "url": "https://www.nvroads.com/map/Cctv/5342",
+        "category": "highway",
+        "location": "Elko, Nevada, USA",
+        "timezone": "America/Los_Angeles",
+        "country": "US",
+        "city": "Elko",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.72556,
+          "lng": -116.08346
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-minnesota-mndot-C30231",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C30231",
+        "name": "U.S.169 SB N of Main St",
+        "url": "https://public.carsprogram.org/cameras/MN/C30231",
+        "city": "Elk River",
+        "country": "US",
+        "location": "US 169, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 45.306533,
+          "lng": -93.556021
+        },
+        "verified": true,
+        "auth": false,
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-minnesota-mndot-C30194",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C30194",
+        "name": "U.S.8 EB @ Akerson St",
+        "url": "https://public.carsprogram.org/cameras/MN/C30194",
+        "city": "Lindstrom",
+        "country": "US",
+        "location": "US 8, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 45.390765,
+          "lng": -92.836215
+        },
+        "verified": true,
+        "auth": false,
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-minnesota-mndot-C30235",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C30235",
+        "name": "U.S.169 SB N of Jackson Ave NW",
+        "url": "https://public.carsprogram.org/cameras/MN/C30235",
+        "city": "Elk River",
+        "country": "US",
+        "location": "US 169, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 45.324448,
+          "lng": -93.561453
+        },
+        "verified": true,
+        "auth": false,
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "no-kjell-henriksen-observatory-svalbard",
+      "provider": "kho.unis.no",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: ",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "no-kjell-henriksen-observatory-svalbard",
+        "name": "Kjell Henriksen Observatory, Svalbard",
+        "url": "https://kho.unis.no/Quicklooks/kho_sony.jpg",
+        "country": "NO",
+        "city": "Longyearbyen",
+        "category": "aurora",
+        "location": "Kjell Henriksen Observatory, Svalbard",
+        "timezone": "Arctic/Longyearbyen",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "partial",
+          "missing": [
+            "coordinates"
+          ]
+        }
+      }
+    },
+    {
+      "id": "za-24-4",
+      "provider": "za-itraffic",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-24-4",
+        "name": "WC CCTV N2 218",
+        "url": "https://www.i-traffic.co.za/map/Cctv/24--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.99375,
+          "lng": 18.61437
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-200-4",
+      "provider": "za-itraffic",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-200-4",
+        "name": "WC CCTV N2 218A",
+        "url": "https://www.i-traffic.co.za/map/Cctv/200--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.99772,
+          "lng": 18.62481
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-minnesota-mndot-C221",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C221",
+        "name": "T.H.100 NB @ 36th Ave",
+        "url": "https://public.carsprogram.org/cameras/MN/C221",
+        "city": "Robbinsdale",
+        "country": "US",
+        "location": "MN 100, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 45.021963,
+          "lng": -93.348286
+        },
+        "verified": true,
+        "auth": {
+          "required": false
+        },
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "es-dgt-167982",
+      "provider": "es-dgt",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Image too small (0 bytes)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "es-dgt-167982",
+        "name": "N-6 km 56.5 (-)",
+        "url": "https://etraffic.dgt.es/camarasEtraffic/167982.jpg",
+        "city": "Segovia",
+        "country": "ES",
+        "location": "N-6, Segovia, Spain",
+        "category": "highway",
+        "timezone": "Europe/Madrid",
+        "coordinates": {
+          "lat": 40.71443,
+          "lng": -4.1562
+        },
+        "source_id": "es-dgt",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-minnesota-mndot-C30239",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C30239",
+        "name": "I-694 EB @ Silver Lake Rd NB",
+        "url": "https://public.carsprogram.org/cameras/MN/C30239",
+        "city": "New Brighton",
+        "country": "US",
+        "location": "I-694, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 45.064449,
+          "lng": -93.21782
+        },
+        "verified": true,
+        "auth": {
+          "required": false
+        },
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-minnesota-mndot-C1652",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C1652",
+        "name": "U.S.169 SB @ Main St",
+        "url": "https://public.carsprogram.org/cameras/MN/C1652",
+        "city": "Elk River",
+        "country": "US",
+        "location": "US 169, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 45.30322,
+          "lng": -93.554478
+        },
+        "verified": true,
+        "auth": {
+          "required": false
+        },
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-2-ave-74-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-2-ave-74-st",
+        "name": "2 Ave @ 74 St",
+        "url": "https://nyctmc.org/api/cameras/6316453d-6161-4b98-a8e7-0e36c69d267c/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.770142,
+          "lng": -73.957381
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-pelham-pkwy-stillwell-ave",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-pelham-pkwy-stillwell-ave",
+        "name": "Pelham Pkwy @ Stillwell Ave",
+        "url": "https://nyctmc.org/api/cameras/6029af32-7e3c-412f-804e-b34166300799/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.856678,
+          "lng": -73.836682
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-c2-bqe-04-wb-at-sackett-st-ex26-2",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-c2-bqe-04-wb-at-sackett-st-ex26-2",
+        "name": "C2-BQE-04_WB_at_Sackett_St-Ex26",
+        "url": "https://nyctmc.org/api/cameras/1da7a29e-9993-4b93-b13a-e29b40c2069d/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.684718,
+          "lng": -74.001218
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-northern-blvd-little-neck-pkwy",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-northern-blvd-little-neck-pkwy",
+        "name": "Northern Blvd @ Little Neck Pkwy",
+        "url": "https://nyctmc.org/api/cameras/a23d8461-9d7c-4e11-a392-777ef35b48ba/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.770649,
+          "lng": -73.735503
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-grand-central-pkwy-springfield-blvd-0-98",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-grand-central-pkwy-springfield-blvd-0-98",
+        "name": "Grand Central Pkwy @ Springfield Blvd - 0.98",
+        "url": "https://nyctmc.org/api/cameras/a7611e0c-1028-4975-b94b-14e75ec0b217/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.732333,
+          "lng": -73.746767
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nyc-wbb-6-south-rdwy-delancy-st-and-clinton-st",
+      "provider": "us-nyc-dot",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nyc-wbb-6-south-rdwy-delancy-st-and-clinton-st",
+        "name": "WBB-6 South Rdwy @ Delancy St and Clinton St",
+        "url": "https://nyctmc.org/api/cameras/2334b7bd-a237-4bf5-9224-5241bd4ee29e/image",
+        "category": "city",
+        "location": "New York City, New York, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "New York",
+        "coordinates": {
+          "lat": 40.717622,
+          "lng": -73.985843
+        },
+        "source_id": "us-nyc-dot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-107-4",
+      "provider": "za-itraffic",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-107-4",
+        "name": "WC CCTV N1 141",
+        "url": "https://www.i-traffic.co.za/map/Cctv/107--4",
+        "city": "Cape Winelands",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.74207,
+          "lng": 19.016891
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ut-120456",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-120456",
+        "name": "SR-65 RWIS NB @ Big Mountain Pass / SL-MN Co Line / MP 8.4, SL",
+        "url": "https://udottraffic.utah.gov/map/Cctv/120456",
+        "category": "city",
+        "location": "Salt Lake City, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Salt Lake City",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.82739,
+          "lng": -111.65433
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ut-122067",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-122067",
+        "name": "SR-35 RWIS EB @ Wolf Creek Pass / MP 19.33, WA",
+        "url": "https://udottraffic.utah.gov/map/Cctv/122067",
+        "category": "city",
+        "location": "Washington, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Washington",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 40.4872,
+          "lng": -111.0344
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ut-122124",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-122124",
+        "name": "US-89 RWIS SB @ Piute Reservoir / MP 171.8, PT",
+        "url": "https://udottraffic.utah.gov/map/Cctv/122124",
+        "category": "highway",
+        "location": "Parowan, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Parowan",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 38.33885,
+          "lng": -112.21789
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ut-122588",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2026-12-26T09:36:24.386Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-122588",
+        "name": "SR-31 @ Milepost 13.15, SP",
+        "url": "https://udottraffic.utah.gov/map/Cctv/122588",
+        "category": "highway",
+        "location": "Springville, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Springville",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 39.6207,
+          "lng": -111.31337
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }

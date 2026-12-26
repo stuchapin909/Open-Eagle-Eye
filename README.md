@@ -96,7 +96,7 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 ## Registry
 
 <!-- TOTAL_LINE_START -->
-~27k cameras across 40 country codes (27,121 in registry at last sync — counts refresh with the nightly validator):
+~27k cameras across 40 country codes (26,968 in registry at last sync — counts refresh with the nightly validator):
 <!-- TOTAL_LINE_END -->
 
 ![Global Coverage](docs/coverage-map.svg)
@@ -104,10 +104,10 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 <!-- COUNTRY_TABLE_START -->
 | Country | Count | Sources |
 |---|---|---|
-| US | 20,034 | State DOTs, 511 feeds, and municipal traffic cameras |
-| ES | 1,948 | Public / community sources |
+| US | 19,886 | State DOTs, 511 feeds, and municipal traffic cameras |
+| ES | 1,947 | Public / community sources |
 | FI | 1,412 | Digitraffic weather cameras (Fintraffic) |
-| ZA | 1,008 | i-traffic (South Africa) |
+| ZA | 1,005 | i-traffic (South Africa) |
 | HK | 995 | Hong Kong Transport Department |
 | GB | 558 | London TfL JamCams and other UK feeds |
 | NZ | 258 | NZTA nationwide highways |
@@ -115,7 +115,7 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 | BR | 215 | CET São Paulo urban traffic |
 | JP | 105 | NEXCO East expressways |
 | SG | 90 | Singapore LTA |
-| other | 250 | Smaller sources and incomplete country codes (??, CA, CH, NO, IT, DE, FR, MT, RU, SE, MX, XX, AR, TW, CW, TH, NL, PT, AT, KE, …) |
+| other | 249 | Smaller sources and incomplete country codes (??, CA, CH, IT, NO, DE, FR, MT, RU, SE, MX, XX, AR, TW, CW, TH, NL, PT, AT, KE, …) |
 <!-- COUNTRY_TABLE_END -->
 
 Every camera has `country`, `city`, `location`, `timezone`, and `coordinates` (lat/lng) when the source provides them.
