@@ -5464,16 +5464,6 @@
     "consecutive_failures": 1,
     "last_failure_reason": "Security/HTTP: HTTP 403"
   },
-  "ut-123050": {
-    "status": "offline",
-    "consecutive_failures": 2,
-    "last_failure_reason": "Rejected content-type: image/gif"
-  },
-  "ut-123588": {
-    "status": "offline",
-    "consecutive_failures": 2,
-    "last_failure_reason": "Rejected content-type: image/gif"
-  },
   "ut-123615": {
     "status": "suspect",
     "consecutive_failures": 1,
