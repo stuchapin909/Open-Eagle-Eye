@@ -96,7 +96,7 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 ## Registry
 
 <!-- TOTAL_LINE_START -->
-~27k cameras across 40 country codes (26,893 in registry at last sync — counts refresh with the nightly validator):
+~27k cameras across 40 country codes (26,525 in registry at last sync — counts refresh with the nightly validator):
 <!-- TOTAL_LINE_END -->
 
 ![Global Coverage](docs/coverage-map.svg)
@@ -106,7 +106,7 @@ Every tool returns structured JSON. Snapshots save to disk and return the file p
 |---|---|---|
 | US | 19,812 | State DOTs, 511 feeds, and municipal traffic cameras |
 | ES | 1,947 | Public / community sources |
-| FI | 1,412 | Digitraffic weather cameras (Fintraffic) |
+| FI | 1,044 | Digitraffic weather cameras (Fintraffic) |
 | ZA | 1,004 | i-traffic (South Africa) |
 | HK | 995 | Hong Kong Transport Department |
 | GB | 558 | London TfL JamCams and other UK feeds |
