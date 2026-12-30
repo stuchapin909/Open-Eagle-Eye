@@ -346610,27 +346610,6 @@
     }
   },
   {
-    "id": "za-90-3",
-    "name": "N2-CCTV-030A",
-    "url": "https://www.i-traffic.co.za/map/Cctv/90--3",
-    "city": "Ntuzuma",
-    "country": "ZA",
-    "location": "N2, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -29.776855,
-      "lng": 30.998988
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "za-91-2",
     "name": "GP CCTV N1 045",
     "url": "https://www.i-traffic.co.za/map/Cctv/91--2",
@@ -369857,61 +369836,6 @@
     }
   },
   {
-    "id": "ru-iq-gatchina-apartments-construction-webc",
-    "name": "IQ Gatchina Apartments Construction Webcam",
-    "url": "https://www.camscape.com/content/uploads/2022/01/iqgatchina.jpg",
-    "country": "RU",
-    "city": "Saint Petersburg",
-    "category": "construction",
-    "location": "IQ Gatchina, Saint Petersburg, Russia",
-    "timezone": "Europe/Moscow",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "ca-1-square-phillips-construction-cam-montr",
-    "name": "1 Square Phillips Construction Cam Montreal",
-    "url": "https://www.camscape.com/content/uploads/2023/09/1squarephillips.jpg",
-    "country": "CA",
-    "city": "Montreal",
-    "category": "construction",
-    "location": "1 Square Phillips, Montreal, Canada",
-    "timezone": "America/Montreal",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "fi-raisio-marina-and-science-park-construct",
-    "name": "Raisio Marina and Science Park Construction Webcams",
-    "url": "https://www.camscape.com/content/uploads/2023/08/raisiomarinandsciencepark.jpg",
-    "country": "FI",
-    "city": "Raisio",
-    "category": "construction",
-    "location": "Raisio Marina, Raisio, Finland",
-    "timezone": "Europe/Helsinki",
-    "verified": true,
-    "auth": false,
-    "source_id": "fi-digitraffic",
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
     "id": "us-gillette-stadium",
     "name": "Gillette Stadium",
     "url": "https://instacam.earthnetworks.com/instacamimg/FXBRG/FXBRG_l.jpg",
@@ -371655,240 +371579,6 @@
     "city": "At Sea",
     "category": "ferry",
     "location": "Norwegian Bliss Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-caribbean-bridge",
-    "name": "Caribbean Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/caribbean_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Caribbean Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-coral-bridge",
-    "name": "Coral Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/coral_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Coral Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-crown-bridge",
-    "name": "Crown Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/crown_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Crown Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-diamond-bridge",
-    "name": "Diamond Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/diamond_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Diamond Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-emerald-bridge",
-    "name": "Emerald Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/emerald_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Emerald Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-enchanted-bridge",
-    "name": "Enchanted Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/enchanted_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Enchanted Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-grand-bridge",
-    "name": "Grand Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/grand_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Grand Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-island-bridge",
-    "name": "Island Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/island_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Island Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-majestic-bridge",
-    "name": "Majestic Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/majestic_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Majestic Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-regal-bridge",
-    "name": "Regal Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/regal_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Regal Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-royal-bridge",
-    "name": "Royal Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/royal_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Royal Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-sapphire-bridge",
-    "name": "Sapphire Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/sapphire_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Sapphire Princess Bridge",
-    "timezone": "UTC",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
-    }
-  },
-  {
-    "id": "princess-sky-bridge",
-    "name": "Sky Princess Bridge Cam",
-    "url": "https://www.princess.com/webcam/sky_bridge.jpg",
-    "country": "US",
-    "city": "At Sea",
-    "category": "ferry",
-    "location": "Sky Princess Bridge",
     "timezone": "UTC",
     "verified": true,
     "auth": false,
@@ -389810,29 +389500,6 @@
     }
   },
   {
-    "id": "us-minnesota-mndot-C009",
-    "name": "T.H.36 WB @ T.H.61",
-    "url": "https://public.carsprogram.org/cameras/MN/C009",
-    "city": "Maplewood",
-    "country": "US",
-    "location": "MN 36, Minnesota",
-    "category": "highway",
-    "timezone": "America/Chicago",
-    "coordinates": {
-      "lat": 45.011694,
-      "lng": -93.055554
-    },
-    "verified": true,
-    "auth": {
-      "required": false
-    },
-    "source_id": "us-minnesota-mndot",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "oh-franklin-county-havens-corners-rd-at-taylor-station-rd",
     "name": "(Franklin County) Havens Corners Rd at Taylor Station Rd",
     "url": "https://itscameras.dot.state.oh.us/images/cmh/FCEO-HavensCorners-TaylorStation.jpg",
@@ -391331,27 +390998,6 @@
     "coordinates": {
       "lat": 40.74148,
       "lng": -73.9509
-    },
-    "source_id": "us-nyc-dot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "nyc-queens-plaza-n-at-northern-blvd",
-    "name": "Queens Plaza N @ Northern Blvd",
-    "url": "https://nyctmc.org/api/cameras/a0ecf291-582c-4c42-933f-0b9ed4ce885c/image",
-    "category": "city",
-    "location": "Queens, New York, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "New York",
-    "coordinates": {
-      "lat": 40.749897,
-      "lng": -73.937695
     },
     "source_id": "us-nyc-dot",
     "verified": true,
@@ -509788,26 +509434,6 @@
     }
   },
   {
-    "id": "ut-122259",
-    "name": "I-80 RWIS EB @ Tollgate Canyon Rd / MP 150.7, SU",
-    "url": "https://udottraffic.utah.gov/map/Cctv/122259",
-    "category": "highway",
-    "location": "Syracuse, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Syracuse",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.7749,
-      "lng": -111.4678
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "ut-123065",
     "name": "US-191 @ Cedar Springs Rd / MP 391.77, DG",
     "url": "https://udottraffic.utah.gov/map/Cctv/123065",
@@ -510966,27 +510592,6 @@
     "coordinates": {
       "lat": 40.824031,
       "lng": -73.94477
-    },
-    "source_id": "us-nyc-dot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "nyc-belt-pkwy-plumb-3-st",
-    "name": "Belt Pkwy @ Plumb 3 St",
-    "url": "https://nyctmc.org/api/cameras/111e79a9-eb5a-44d0-b062-481ac0a81901/image",
-    "category": "city",
-    "location": "New York City, New York, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "New York",
-    "coordinates": {
-      "lat": 40.585,
-      "lng": -73.9288
     },
     "source_id": "us-nyc-dot",
     "verified": true,
@@ -518578,27 +518183,6 @@
     }
   },
   {
-    "id": "nyc-west-shore-expy-south-ave",
-    "name": "West Shore Expy @ South Ave ",
-    "url": "https://nyctmc.org/api/cameras/a6b2c1c8-1124-4dec-aa22-c8d87f6835ec/image",
-    "category": "city",
-    "location": "New York City, New York, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "New York",
-    "coordinates": {
-      "lat": 40.60214,
-      "lng": -74.18784
-    },
-    "source_id": "us-nyc-dot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "nyc-qbb-nor-york-ave",
     "name": "QBB NOR @ York Ave",
     "url": "https://nyctmc.org/api/cameras/46181c0e-f2ae-4daa-8a94-74dd5b2bbc19/image",
@@ -525666,27 +525250,6 @@
     "coordinates": {
       "lat": 40.761501,
       "lng": -73.960542
-    },
-    "source_id": "us-nyc-dot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "nyc-henry-hudson-pkwy-exit-14-165-st-gwb-ramp",
-    "name": "Henry Hudson pkwy @ Exit 14 ,165 St/ GWB  ramp",
-    "url": "https://nyctmc.org/api/cameras/ffae5a99-c403-41aa-9985-0633aee4aeff/image",
-    "category": "city",
-    "location": "New York City, New York, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "New York",
-    "coordinates": {
-      "lat": 40.84148,
-      "lng": -73.9455
     },
     "source_id": "us-nyc-dot",
     "verified": true,
@@ -540649,26 +540212,6 @@
     }
   },
   {
-    "id": "ut-122756",
-    "name": "I-80 RWIS @ Wahsatch Hill / MP 191.2, SU",
-    "url": "https://udottraffic.utah.gov/map/Cctv/122756",
-    "category": "city",
-    "location": "Syracuse, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Syracuse",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.19522,
-      "lng": -111.11397
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "ut-115849",
     "name": "SR-72 @ Hogan Pass / MP 15.8, SE",
     "url": "https://udottraffic.utah.gov/map/Cctv/115849",
@@ -540722,26 +540265,6 @@
     "coordinates": {
       "lat": 39.2434,
       "lng": -111.6523
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "ut-123582",
-    "name": "US-40 @ Milepost 27.53, WA",
-    "url": "https://udottraffic.utah.gov/map/Cctv/123582",
-    "category": "highway",
-    "location": "Washington, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Washington",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.38758,
-      "lng": -111.3033
     },
     "completeness": {
       "level": "full",
@@ -540972,27 +540495,6 @@
     "coordinates": {
       "lat": -33.86283,
       "lng": 18.52987
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-47-4",
-    "name": "WC CCTV M5 500",
-    "url": "https://www.i-traffic.co.za/map/Cctv/47--4",
-    "city": "City Of Cape Town",
-    "country": "ZA",
-    "location": "M5, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -33.91704,
-      "lng": 18.48176
     },
     "verified": false,
     "auth": false,
@@ -541361,26 +540863,6 @@
     }
   },
   {
-    "id": "ut-123615",
-    "name": "Blacksmith Fork Canyon Rd / SR-101 @ Hyrum City Park / MP 14.2, CA",
-    "url": "https://udottraffic.utah.gov/map/Cctv/123615",
-    "category": "highway",
-    "location": "Callao, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Callao",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.627232,
-      "lng": -111.68774
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "us-minnesota-mndot-C30582",
     "name": "I-35 NB @ Co Rd 25 (MP 16.1)",
     "url": "https://public.carsprogram.org/cameras/MN/C30582",
@@ -541484,26 +540966,6 @@
     "coordinates": {
       "lat": 40.85234,
       "lng": -109.57328
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "ut-120364",
-    "name": "US-91 @ UT/ID State Line / MP 45.27, CA",
-    "url": "https://udottraffic.utah.gov/map/Cctv/120364",
-    "category": "highway",
-    "location": "Callao, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Callao",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 41.99872,
-      "lng": -111.81256
     },
     "completeness": {
       "level": "full",
@@ -542032,26 +541494,6 @@
     }
   },
   {
-    "id": "ut-122067",
-    "name": "SR-35 RWIS EB @ Wolf Creek Pass / MP 19.33, WA",
-    "url": "https://udottraffic.utah.gov/map/Cctv/122067",
-    "category": "city",
-    "location": "Washington, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Washington",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 40.4872,
-      "lng": -111.0344
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "ut-122124",
     "name": "US-89 RWIS SB @ Piute Reservoir / MP 171.8, PT",
     "url": "https://udottraffic.utah.gov/map/Cctv/122124",
@@ -542085,26 +541527,6 @@
     "coordinates": {
       "lat": 38.59155,
       "lng": -111.84966
-    },
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "ut-123050",
-    "name": "I-70 RWIS WB @ Rattlesnake Bench / MP 137.07, EM",
-    "url": "https://udottraffic.utah.gov/map/Cctv/123050",
-    "category": "city",
-    "location": "Emery, Utah, USA",
-    "timezone": "America/Denver",
-    "country": "US",
-    "city": "Emery",
-    "verified": true,
-    "auth": false,
-    "coordinates": {
-      "lat": 38.90374,
-      "lng": -110.562
     },
     "completeness": {
       "level": "full",
