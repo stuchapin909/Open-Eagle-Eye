@@ -561756,6 +561756,617 @@
           "missing": []
         }
       }
+    },
+    {
+      "id": "za-241-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Placeholder image: 511-platform 'no image' PNG (15,136 bytes; /map/Cctv/ sites such as fl511, 511pa, az511, drivenc)",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-241-4",
+        "name": "WC CCTV R300 314",
+        "url": "https://www.i-traffic.co.za/map/Cctv/241--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "R300, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.8789,
+          "lng": 18.67308
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-19-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-19-4",
+        "name": "WC CCTV N2 201D",
+        "url": "https://www.i-traffic.co.za/map/Cctv/19--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.94561,
+          "lng": 18.46594
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-193-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-193-4",
+        "name": "WC CCTV N1 145A",
+        "url": "https://www.i-traffic.co.za/map/Cctv/193--4",
+        "city": "Cape Winelands",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.726167,
+          "lng": 19.129603
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-46-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-46-4",
+        "name": "WC CCTV N1 136",
+        "url": "https://www.i-traffic.co.za/map/Cctv/46--4",
+        "city": "Cape Winelands",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.784327,
+          "lng": 18.943164
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-188-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-188-4",
+        "name": "WC CCTV N1 153A",
+        "url": "https://www.i-traffic.co.za/map/Cctv/188--4",
+        "city": "Cape Winelands",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.702129,
+          "lng": 19.204081
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-189-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-189-4",
+        "name": "WC CCTV R300 306A",
+        "url": "https://www.i-traffic.co.za/map/Cctv/189--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "R300, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.967543,
+          "lng": 18.654607
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-196-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-196-4",
+        "name": "WC CCTV N1 109C",
+        "url": "https://www.i-traffic.co.za/map/Cctv/196--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.886705,
+          "lng": 18.576213
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-211-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-211-4",
+        "name": "WC CCTV N7 705T2",
+        "url": "https://www.i-traffic.co.za/map/Cctv/211--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N7, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.81781,
+          "lng": 18.54448
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-291-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-291-4",
+        "name": "WC CCTV N1 C195",
+        "url": "https://www.i-traffic.co.za/map/Cctv/291--4",
+        "city": "Cape Winelands",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.48347,
+          "lng": 19.67379
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-301-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-301-4",
+        "name": "WC CCTV N2 230T",
+        "url": "https://www.i-traffic.co.za/map/Cctv/301--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -34.05731,
+          "lng": 18.77191
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-302-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-302-4",
+        "name": "WC CCTV N2 231T",
+        "url": "https://www.i-traffic.co.za/map/Cctv/302--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -34.05906,
+          "lng": 18.78142
+        },
+        "verified": true,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-90-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-90-4",
+        "name": "WC CCTV N2 208",
+        "url": "https://www.i-traffic.co.za/map/Cctv/90--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.95005,
+          "lng": 18.52227
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-124-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-124-4",
+        "name": "WC CCTV N2 917",
+        "url": "https://www.i-traffic.co.za/map/Cctv/124--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -34.12962,
+          "lng": 18.9062
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-69-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-69-4",
+        "name": "WC CCTV N2 287",
+        "url": "https://www.i-traffic.co.za/map/Cctv/69--4",
+        "city": "City Of Cape Town",
+        "country": "ZA",
+        "location": "N2, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -34.04305,
+          "lng": 18.73433
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "za-94-4",
+      "provider": "za-itraffic",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "za-94-4",
+        "name": "WC CCTV N1 137",
+        "url": "https://www.i-traffic.co.za/map/Cctv/94--4",
+        "city": "Cape Winelands",
+        "country": "ZA",
+        "location": "N1, South Africa",
+        "category": "highway",
+        "timezone": "Africa/Johannesburg",
+        "coordinates": {
+          "lat": -33.776985,
+          "lng": 18.955835
+        },
+        "verified": false,
+        "auth": false,
+        "source_id": "za-itraffic",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-minnesota-mndot-C30248",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C30248",
+        "name": "Hudson Rd WB @ 4th St",
+        "url": "https://public.carsprogram.org/cameras/MN/C30248",
+        "city": "Maplewood",
+        "country": "US",
+        "location": "I-94, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 44.949819,
+          "lng": -93.001986
+        },
+        "verified": true,
+        "auth": {
+          "required": false
+        },
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "wa-pangborn-memorial-airport-12938e",
+      "provider": "cam.pangbornairport.com",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Rejected content-type: text/html",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "category": "airport",
+        "city": "Washington",
+        "country": "US",
+        "id": "wa-pangborn-memorial-airport-12938e",
+        "location": "Pangborn Memorial Airport, Washington, USA",
+        "name": "Pangborn Memorial Airport",
+        "timezone": "America/Los_Angeles",
+        "url": "https://cam.pangbornairport.com/webcam/pawebcam.jpg",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 47.399,
+          "lng": -120.2065
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "us-minnesota-mndot-C30215",
+      "provider": "us-minnesota-mndot",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 403",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "us-minnesota-mndot-C30215",
+        "name": "T.H.14 EB @ C.S.A.H.16 (84th Av)",
+        "url": "https://public.carsprogram.org/cameras/MN/C30215",
+        "city": "3 miles west of Claremont",
+        "country": "US",
+        "location": "US 14, Minnesota",
+        "category": "highway",
+        "timezone": "America/Chicago",
+        "coordinates": {
+          "lat": 44.048951,
+          "lng": -93.064434
+        },
+        "verified": true,
+        "auth": {
+          "required": false
+        },
+        "source_id": "us-minnesota-mndot",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "nc-336-i-85-statesville-ave",
+      "provider": "us-north-carolina",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Security/HTTP: HTTP 404",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "nc-336-i-85-statesville-ave",
+        "name": "I-85 @ Statesville Ave.",
+        "url": "https://cfms.services.ncdot.gov/snapshots/chan-5161_h.jpg",
+        "category": "highway",
+        "location": "North Carolina, USA",
+        "timezone": "America/New_York",
+        "country": "US",
+        "city": "Charlotte",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 35.273793,
+          "lng": -80.83075
+        },
+        "source_id": "us-north-carolina",
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ut-123659",
+      "provider": "udottraffic.utah.gov",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-123659",
+        "name": "SR-14 RWIS EB @ Summit / MP 17.3, RN",
+        "url": "https://udottraffic.utah.gov/map/Cctv/123659",
+        "category": "highway",
+        "location": "Roy, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Roy",
+        "verified": true,
+        "auth": false,
+        "coordinates": {
+          "lat": 37.56805,
+          "lng": -112.85013
+        },
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
+    },
+    {
+      "id": "ut-178522-sr-30-rwis-wb-cutler-marsh-mp-103-8-ca",
+      "provider": "us-utah-udot",
+      "removed_at": "2027-01-01T10:51:48.532Z",
+      "reason": "Rejected content-type: image/gif",
+      "recheck_failures": 0,
+      "last_rechecked": null,
+      "camera": {
+        "id": "ut-178522-sr-30-rwis-wb-cutler-marsh-mp-103-8-ca",
+        "name": "SR-30 RWIS WB @ Cutler Marsh / MP 103.8, CA",
+        "url": "https://udottraffic.utah.gov/map/Cctv/178522",
+        "category": "highway",
+        "location": "SR-30, Utah, USA",
+        "timezone": "America/Denver",
+        "country": "US",
+        "city": "Mendon",
+        "coordinates": {
+          "lat": 41.74636,
+          "lng": -111.95308
+        },
+        "source_id": "us-utah-udot",
+        "verified": true,
+        "auth": false,
+        "completeness": {
+          "level": "full",
+          "missing": []
+        }
+      }
     }
   ]
 }
