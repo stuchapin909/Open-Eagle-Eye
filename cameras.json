@@ -332478,27 +332478,6 @@
     }
   },
   {
-    "id": "za-140-2",
-    "name": "GP CCTV N3 304A",
-    "url": "https://www.i-traffic.co.za/map/Cctv/140--2",
-    "city": "City Of Johannesburg",
-    "country": "ZA",
-    "location": "N3, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -26.11228,
-      "lng": 28.13119
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "za-140-3",
     "name": "N2-CCTV-051A",
     "url": "https://www.i-traffic.co.za/map/Cctv/140--3",
@@ -332993,27 +332972,6 @@
     "coordinates": {
       "lat": -29.54293,
       "lng": 31.185985
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-148-4",
-    "name": "WC CCTV R300 313",
-    "url": "https://www.i-traffic.co.za/map/Cctv/148--4",
-    "city": "City Of Cape Town",
-    "country": "ZA",
-    "location": "R300, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -33.88856,
-      "lng": 18.67573
     },
     "verified": false,
     "auth": false,
@@ -333791,216 +333749,6 @@
     "coordinates": {
       "lat": -29.946886,
       "lng": 30.948142
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-16-4",
-    "name": "WC CCTV N2 902",
-    "url": "https://www.i-traffic.co.za/map/Cctv/16--4",
-    "city": "City Of Cape Town",
-    "country": "ZA",
-    "location": "AA, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -33.96863,
-      "lng": 18.59004
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-160-2",
-    "name": "GP CCTV R21 810",
-    "url": "https://www.i-traffic.co.za/map/Cctv/160--2",
-    "city": "Ekurhuleni",
-    "country": "ZA",
-    "location": "R21, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -26.018412,
-      "lng": 28.260039
-    },
-    "verified": true,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-160-3",
-    "name": "N2-CCTV-310",
-    "url": "https://www.i-traffic.co.za/map/Cctv/160--3",
-    "city": "Ballitoville",
-    "country": "ZA",
-    "location": "N2, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -29.508177,
-      "lng": 31.206111
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-160-4",
-    "name": "WC CCTV N2 266",
-    "url": "https://www.i-traffic.co.za/map/Cctv/160--4",
-    "city": "City Of Cape Town",
-    "country": "ZA",
-    "location": "N2, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -34.14316,
-      "lng": 18.92982
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-161-2",
-    "name": "GP CCTV N12 407",
-    "url": "https://www.i-traffic.co.za/map/Cctv/161--2",
-    "city": "Ekurhuleni",
-    "country": "ZA",
-    "location": "N12, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -26.165932,
-      "lng": 28.187571
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-161-3",
-    "name": "N2-CCTV-311",
-    "url": "https://www.i-traffic.co.za/map/Cctv/161--3",
-    "city": "Ballitoville",
-    "country": "ZA",
-    "location": "N2, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -29.502222,
-      "lng": 31.209873
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-161-4",
-    "name": "WC CCTV N2 215T",
-    "url": "https://www.i-traffic.co.za/map/Cctv/161--4",
-    "city": "City Of Cape Town",
-    "country": "ZA",
-    "location": "N2, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -33.97523,
-      "lng": 18.5806
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-162-2",
-    "name": "GP CCTV 708A",
-    "url": "https://www.i-traffic.co.za/map/Cctv/162--2",
-    "city": "City Of Johannesburg",
-    "country": "ZA",
-    "location": "N12, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -26.267826,
-      "lng": 28.03395
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-162-3",
-    "name": "N2-CCTV-311A",
-    "url": "https://www.i-traffic.co.za/map/Cctv/162--3",
-    "city": "Ballitoville",
-    "country": "ZA",
-    "location": "N2, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -29.502222,
-      "lng": 31.209873
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "za-162-4",
-    "name": "WC CCTV N2 286",
-    "url": "https://www.i-traffic.co.za/map/Cctv/162--4",
-    "city": "City Of Cape Town",
-    "country": "ZA",
-    "location": "N2, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -34.03901,
-      "lng": 18.7233
     },
     "verified": false,
     "auth": false,
@@ -493995,27 +493743,6 @@
     }
   },
   {
-    "id": "za-128-4",
-    "name": "WC CCTV N2 911",
-    "url": "https://www.i-traffic.co.za/map/Cctv/128--4",
-    "city": "City Of Cape Town",
-    "country": "ZA",
-    "location": "N2, South Africa",
-    "category": "highway",
-    "timezone": "Africa/Johannesburg",
-    "coordinates": {
-      "lat": -34.08976,
-      "lng": 18.84019
-    },
-    "verified": false,
-    "auth": false,
-    "source_id": "za-itraffic",
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
     "id": "za-229-4",
     "name": "WC CCTV N1 104C",
     "url": "https://www.i-traffic.co.za/map/Cctv/229--4",
@@ -499189,24 +498916,6 @@
     "completeness": {
       "level": "full",
       "missing": []
-    }
-  },
-  {
-    "id": "de-flensburg-all-sky-camera",
-    "name": "Flensburg All-Sky Camera",
-    "url": "https://www.hrubes.info/meteo/ipcamera/srch.jpg",
-    "country": "DE",
-    "city": "Flensburg",
-    "category": "aurora",
-    "location": "Flensburg All-Sky Camera",
-    "timezone": "Europe/Berlin",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "partial",
-      "missing": [
-        "coordinates"
-      ]
     }
   },
   {
@@ -538661,27 +538370,6 @@
     "coordinates": {
       "lat": 40.71597,
       "lng": -73.986695
-    },
-    "source_id": "us-nyc-dot",
-    "verified": true,
-    "auth": false,
-    "completeness": {
-      "level": "full",
-      "missing": []
-    }
-  },
-  {
-    "id": "nyc-flatbush-ave-6-ave",
-    "name": "Flatbush Ave@ 6 Ave",
-    "url": "https://nyctmc.org/api/cameras/90f5542f-c3cf-4df2-a9b0-27a85606d659/image",
-    "category": "city",
-    "location": "New York City, New York, USA",
-    "timezone": "America/New_York",
-    "country": "US",
-    "city": "New York",
-    "coordinates": {
-      "lat": 40.679304,
-      "lng": -73.974552
     },
     "source_id": "us-nyc-dot",
     "verified": true,
